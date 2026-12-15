@@ -1,0 +1,395 @@
+{
+ "version": 1,
+ "repo": "Nakshatra-Karm-Chakra/nkc-assets",
+ "updatedAt": "2026-12-15T05:49:16.709Z",
+ "count": 15,
+ "tracks": [
+  {
+   "id": "om_gan_ganapataye_namah__calm",
+   "title": {
+    "en": "Om Gan Ganapataye Namah",
+    "hi": "ॐ गं गणपतये नमः"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "ta",
+    "prob": 0.309
+   },
+   "path": "mantra/ganesha/om_gan_ganapataye_namah__calm.m4a",
+   "release": "audio-mantra",
+   "durationSec": 150.1,
+   "bytes": 3097134,
+   "sha256": "76a4cc6160f367cb84f0bafbee0d06fa1a18a7fd555850ec9157ea5d27d5e66a",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__ganesha__om_gan_ganapataye_namah__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_gan_ganapataye_namah__energy",
+   "title": {
+    "en": "Om Gan Ganapataye Namah",
+    "hi": "ॐ गं गणपतये नमः"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "ta",
+    "prob": 0.498
+   },
+   "path": "mantra/ganesha/om_gan_ganapataye_namah__energy.m4a",
+   "release": "audio-mantra",
+   "durationSec": 180.6,
+   "bytes": 3708018,
+   "sha256": "a2a3d285f0e42aebd6b8591597364e2a35770ea9b3ff213170045ddb6f268ff1",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__ganesha__om_gan_ganapataye_namah__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "hare_krishna_mahamantra__calm",
+   "title": {
+    "en": "Hare Krishna Mahamantra",
+    "hi": "हरे कृष्ण महामंत्र"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.527
+   },
+   "path": "mantra/krishna/hare_krishna_mahamantra__calm.m4a",
+   "release": "audio-mantra",
+   "durationSec": 178.2,
+   "bytes": 3620776,
+   "sha256": "ccf7afde2c16bd845d77ae122f8192efce3bbee2c172dfac605a4f22826b0e11",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__krishna__hare_krishna_mahamantra__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "hare_krishna_mahamantra__energy",
+   "title": {
+    "en": "Hare Krishna Mahamantra",
+    "hi": "हरे कृष्ण महामंत्र"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.806
+   },
+   "path": "mantra/krishna/hare_krishna_mahamantra__energy.m4a",
+   "release": "audio-mantra",
+   "durationSec": 174.9,
+   "bytes": 3553433,
+   "sha256": "e276463766d3bf538eedbba658f4b2cf297d9071d0a15d42e05ec32399ce1ce9",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__krishna__hare_krishna_mahamantra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shri_ram_jai_ram__calm",
+   "title": {
+    "en": "Shri Ram Jai Ram",
+    "hi": "श्री राम जय राम"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "ram",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "en",
+    "prob": 0.379
+   },
+   "path": "mantra/ram/shri_ram_jai_ram__calm.m4a",
+   "release": "audio-mantra",
+   "durationSec": 120.6,
+   "bytes": 2437069,
+   "sha256": "8a9419a227fcf95243d1a1cd7e00122827d41665b666f7272bc6709b28f1f2b4",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__ram__shri_ram_jai_ram__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shri_ram_jai_ram__energy",
+   "title": {
+    "en": "Shri Ram Jai Ram",
+    "hi": "श्री राम जय राम"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "ram",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.705
+   },
+   "path": "mantra/ram/shri_ram_jai_ram__energy.m4a",
+   "release": "audio-mantra",
+   "durationSec": 181.3,
+   "bytes": 3686598,
+   "sha256": "c2692447d020877a08cf6a6f4b8b746f9fbd8163970df3839a72ca172bb04e68",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__ram__shri_ram_jai_ram__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_shan_shanaishcharaya_namah__calm",
+   "title": {
+    "en": "Om Shan Shanaishcharaya Namah",
+    "hi": "ॐ शं शनैश्चराय नमः"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "en",
+    "prob": 0.384
+   },
+   "path": "mantra/shani/om_shan_shanaishcharaya_namah__calm.m4a",
+   "release": "audio-mantra",
+   "durationSec": 167.3,
+   "bytes": 3395469,
+   "sha256": "d04d5758136c699dbc4f53b514f0c420ba5a47f74c94a66774afcd30abdb4837",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__shani__om_shan_shanaishcharaya_namah__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "mahamrityunjaya_mantra__calm",
+   "title": {
+    "en": "Mahamrityunjaya Mantra",
+    "hi": "महामृत्युंजय मंत्र"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.343
+   },
+   "path": "mantra/shiva/mahamrityunjaya_mantra__calm.m4a",
+   "release": "audio-mantra",
+   "durationSec": 182.4,
+   "bytes": 3677225,
+   "sha256": "0af4ce13a7ffdf678c2a9f50859bd8dce7f054a9d9f146ac613edf6708ef41cc",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__shiva__mahamrityunjaya_mantra__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "mahamrityunjaya_mantra__energy",
+   "title": {
+    "en": "Mahamrityunjaya Mantra",
+    "hi": "महामृत्युंजय मंत्र"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.493
+   },
+   "path": "mantra/shiva/mahamrityunjaya_mantra__energy.m4a",
+   "release": "audio-mantra",
+   "durationSec": 171.6,
+   "bytes": 3503586,
+   "sha256": "b95fd91bb93b18532dfa430d3c3481b78b89c10add286ea8c4be3dcd9c849515",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__shiva__mahamrityunjaya_mantra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_namah_shivaya__calm",
+   "title": {
+    "en": "Om Namah Shivaya",
+    "hi": "ॐ नमः शिवाय"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "en",
+    "prob": 0.516
+   },
+   "path": "mantra/shiva/om_namah_shivaya__calm.m4a",
+   "release": "audio-mantra",
+   "durationSec": 170.1,
+   "bytes": 3411013,
+   "sha256": "e51c61f7bc0dd61455bbd49a5dedd244b3a1e97cc0c0c968b13c2f301fa51b4b",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__shiva__om_namah_shivaya__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_namah_shivaya__energy",
+   "title": {
+    "en": "Om Namah Shivaya",
+    "hi": "ॐ नमः शिवाय"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.732
+   },
+   "path": "mantra/shiva/om_namah_shivaya__energy.m4a",
+   "release": "audio-mantra",
+   "durationSec": 171.5,
+   "bytes": 3462151,
+   "sha256": "ff25e6e60d2dc819967d7f1ae7b31bca9afab7ca0b4395fb8f987cb2fc8c34b6",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__shiva__om_namah_shivaya__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "gayatri_mantra__calm",
+   "title": {
+    "en": "Gayatri Mantra",
+    "hi": "गायत्री मंत्र"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": null,
+   "path": "mantra/surya/gayatri_mantra__calm.m4a",
+   "release": "audio-mantra",
+   "durationSec": 118.8,
+   "bytes": 2425342,
+   "sha256": "e948acd4f26bc3072fc53c19f6c4c454f6fd526bc516897130fb02487c349081",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__surya__gayatri_mantra__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "gayatri_mantra__energy",
+   "title": {
+    "en": "Gayatri Mantra",
+    "hi": "गायत्री मंत्र"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.437
+   },
+   "path": "mantra/surya/gayatri_mantra__energy.m4a",
+   "release": "audio-mantra",
+   "durationSec": 166.6,
+   "bytes": 3425000,
+   "sha256": "bf67190614e03a7a83174b595f1a3b444aabe7bd58d665e461ffc29d53a9d264",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__surya__gayatri_mantra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_namo_bhagavate_vasudevaya__calm",
+   "title": {
+    "en": "Om Namo Bhagavate Vasudevaya",
+    "hi": "ॐ नमो भगवते वासुदेवाय"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.51
+   },
+   "path": "mantra/vishnu/om_namo_bhagavate_vasudevaya__calm.m4a",
+   "release": "audio-mantra",
+   "durationSec": 176.7,
+   "bytes": 3588256,
+   "sha256": "4eace2736581ac8d2c0227093509e927272a9c0c094d951681e439aa64efe659",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__vishnu__om_namo_bhagavate_vasudevaya__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_namo_bhagavate_vasudevaya__energy",
+   "title": {
+    "en": "Om Namo Bhagavate Vasudevaya",
+    "hi": "ॐ नमो भगवते वासुदेवाय"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.465
+   },
+   "path": "mantra/vishnu/om_namo_bhagavate_vasudevaya__energy.m4a",
+   "release": "audio-mantra",
+   "durationSec": 178.9,
+   "bytes": 3674062,
+   "sha256": "dcc78547b18d90b932d7fce83f1bb047651d219a3c73a656beb9fee06e33a2dd",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__vishnu__om_namo_bhagavate_vasudevaya__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  }
+ ]
+}
