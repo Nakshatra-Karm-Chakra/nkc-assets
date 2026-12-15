@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T08:02:46.878Z",
- "count": 428,
+ "updatedAt": "2026-12-15T09:45:10.605Z",
+ "count": 429,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -8500,6 +8500,29 @@
    "bytes": 3634040,
    "sha256": "9630ebf41cc388f2e7232dac26a7e6e8e8acf014854c357187a1ded2300ebd99",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__mangal__mangal_bhajan_mangal_karo__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "mangal_bhajan_mangal_karo__energy",
+   "title": {
+    "en": "Mangal Karo, Hey Mangal Dev",
+    "hi": "मंगल करो, हे मंगल देव"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": null,
+   "path": "planets/mangal/mangal_bhajan_mangal_karo__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 240.3,
+   "bytes": 5032541,
+   "sha256": "d99d1bd1f1ee6fcb9af96d2de28a96e3c6a1bc936fc86ff48b620e31d5c68071",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__mangal__mangal_bhajan_mangal_karo__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
