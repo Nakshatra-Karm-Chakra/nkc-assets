@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:44:51.222Z",
- "count": 419,
+ "updatedAt": "2026-12-15T07:46:57.724Z",
+ "count": 420,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -9488,6 +9488,32 @@
    "bytes": 3068081,
    "sha256": "10532ca5df77c0ad5e789ca7898b6bfa57e327265c75e91b5c88c7aaed523dfa",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__surya__wk_sun_suraj_ki_pehli_kiran__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "wk_sun_suraj_ki_pehli_kiran__energy",
+   "title": {
+    "en": "Suraj Ki Pehli Kiran · Sunday song",
+    "hi": "सूरज की पहली किरण"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.771
+   },
+   "path": "planets/surya/wk_sun_suraj_ki_pehli_kiran__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 179.6,
+   "bytes": 3660674,
+   "sha256": "db55f1ced5a94c366d54841cdfe0339635f7a5f0f684c75ee465e54ab49dd72a",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__surya__wk_sun_suraj_ki_pehli_kiran__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
