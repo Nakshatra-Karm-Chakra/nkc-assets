@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:20:39.503Z",
- "count": 255,
+ "updatedAt": "2026-12-15T06:22:20.582Z",
+ "count": 270,
  "tracks": [
   {
    "id": "jai_ambe_gauri__calm",
@@ -1290,6 +1290,29 @@
    "tag": null
   },
   {
+   "id": "budh_meditation",
+   "title": {
+    "en": "Budh Dhyan · Clear Mind",
+    "hi": "बुध ध्यान"
+   },
+   "type": "instrumental*",
+   "group": "instrumental",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/ganesha/budh_meditation.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 175.9,
+   "bytes": 3638968,
+   "sha256": "1f198a7aaae1ad03671668beafa25bef3d0af509e9370e194bcbdb3af6d222b5",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__ganesha__budh_meditation.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "ins_ganesha_01_turmeric",
    "title": {
     "en": "Shaped from Turmeric",
@@ -1998,6 +2021,29 @@
    "bytes": 3690279,
    "sha256": "85b56511736c11ea489050a1c9ccf6aaaf06e390165785f074240995ae9be588",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__lakshmi__ins_lakshmi_07_ghar_ghar_deep.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shukra_meditation",
+   "title": {
+    "en": "Shukra Dhyan · Grace",
+    "hi": "शुक्र ध्यान"
+   },
+   "type": "instrumental*",
+   "group": "instrumental",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/lakshmi/shukra_meditation.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 151,
+   "bytes": 3114875,
+   "sha256": "52ee63df74830d0e577f7c53e792ce1e0692ef06e9c76bcee623c6fbb294c54d",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__lakshmi__shukra_meditation.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -3015,6 +3061,29 @@
    "tag": null
   },
   {
+   "id": "guru_meditation",
+   "title": {
+    "en": "Guru Dhyan · Golden Wisdom",
+    "hi": "गुरु ध्यान"
+   },
+   "type": "instrumental*",
+   "group": "instrumental",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/vishnu/guru_meditation.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 154,
+   "bytes": 3121301,
+   "sha256": "232edc50441b3e9579d4826e42bac2f9f6e3fa6c8560459f98d1e2f551ad0c2c",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__vishnu__guru_meditation.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "ins_brahma_02_tulsi_dew",
    "title": {
     "en": "Dew on the Tulsi",
@@ -3889,6 +3958,32 @@
    "tag": null
   },
   {
+   "id": "budh_bhajan_meethi_vani__calm",
+   "title": {
+    "en": "Budh Dev, Buddhi Do",
+    "hi": "बुध देव, बुद्धि दो"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.536
+   },
+   "path": "planets/budh/budh_bhajan_meethi_vani__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 182.1,
+   "bytes": 3676617,
+   "sha256": "bb7a4a9ab5c79c5141c4e9e39c6b2f17caf77787304baf00a5df9fa96fcfc4d6",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__budh__budh_bhajan_meethi_vani__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "budh_graha_vandana__calm",
    "title": {
     "en": "Budh Graha Vandana",
@@ -4227,6 +4322,136 @@
    "tag": null
   },
   {
+   "id": "guru_beej_mantra",
+   "title": {
+    "en": "Guru Beej Mantra",
+    "hi": "गुरु बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "loop",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "en",
+    "prob": 0.384
+   },
+   "path": "planets/guru/guru_beej_mantra.m4a",
+   "release": "audio-planets",
+   "durationSec": 112.9,
+   "bytes": 2272549,
+   "sha256": "5c41478b5cf731db86962b47111b71fccfb504eccc2bba19e52557298b0667bb",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__guru__guru_beej_mantra.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "guru_beej_mantra__energy",
+   "title": {
+    "en": "Guru Beej Mantra",
+    "hi": "गुरु बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.365
+   },
+   "path": "planets/guru/guru_beej_mantra__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 181.8,
+   "bytes": 3683916,
+   "sha256": "9e13e4d1dd51012f50d08fed6b6da083cb8ce4027ac53bd5d04f7d540b1d604d",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__guru__guru_beej_mantra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "guru_bhajan_gurudev_gyan_do__calm",
+   "title": {
+    "en": "Gurudev, Gyan Do",
+    "hi": "गुरुदेव, ज्ञान दो"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.746
+   },
+   "path": "planets/guru/guru_bhajan_gurudev_gyan_do__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 184.3,
+   "bytes": 3766876,
+   "sha256": "98798cdd8a84a334a659b3fceb40e0e98057d6b284d3f20473898261341e9592",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__guru__guru_bhajan_gurudev_gyan_do__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "guru_graha_vandana__calm",
+   "title": {
+    "en": "Guru Graha Vandana",
+    "hi": "गुरु ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.4
+   },
+   "path": "planets/guru/guru_graha_vandana__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 176.6,
+   "bytes": 3599195,
+   "sha256": "abdd3a34de86cc4cd92f11ddf14afd053c3142cd18519cd5cd6d02139ab63cce",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__guru__guru_graha_vandana__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "guru_graha_vandana__energy",
+   "title": {
+    "en": "Guru Graha Vandana",
+    "hi": "गुरु ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.434
+   },
+   "path": "planets/guru/guru_graha_vandana__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 181.5,
+   "bytes": 3698908,
+   "sha256": "0c10facad1b2754f9727e95c74955840c7d946b741cdedeefbf4e19566d84155",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__guru__guru_graha_vandana__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "wk_thu_gyan_ka_deepak__calm",
    "title": {
     "en": "Gyan Ka Deepak · Thursday song",
@@ -4513,6 +4738,32 @@
    "tag": null
   },
   {
+   "id": "shani_beej_mantra",
+   "title": {
+    "en": "Shani Beej Mantra",
+    "hi": "शनि बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "loop",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.493
+   },
+   "path": "planets/shani/shani_beej_mantra.m4a",
+   "release": "audio-planets",
+   "durationSec": 120.1,
+   "bytes": 2457989,
+   "sha256": "8828bdfcc79465d8a163b47a02785083ade86def6162b4bba31e8b6c55a01d94",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shani__shani_beej_mantra.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "wk_sat_om_shri_hanumate_namah",
    "title": {
     "en": "Om Shri Hanumate Namah · Saturday japa",
@@ -4586,6 +4837,136 @@
    "bytes": 3665941,
    "sha256": "42c082f84a006637b8bf29394b079a65dfb628da3544ca9ba03363d7088996fc",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shani__wk_sat_shanidev_bajrangi__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shukra_beej_mantra",
+   "title": {
+    "en": "Shukra Beej Mantra",
+    "hi": "शुक्र बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "loop",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.517
+   },
+   "path": "planets/shukra/shukra_beej_mantra.m4a",
+   "release": "audio-planets",
+   "durationSec": 122.6,
+   "bytes": 2451718,
+   "sha256": "7b22a0dc658710686e4ba3ab9cc700cddd5d5a8fe023ce16b9fa4dffd64af328",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shukra__shukra_beej_mantra.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shukra_beej_mantra__energy",
+   "title": {
+    "en": "Shukra Beej Mantra",
+    "hi": "शुक्र बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.277
+   },
+   "path": "planets/shukra/shukra_beej_mantra__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 175.6,
+   "bytes": 3587052,
+   "sha256": "d121e545837814a951591788d25a60be8956fdd05b5e34014d1eeb7674d92259",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shukra__shukra_beej_mantra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shukra_bhajan_shukra_tara__calm",
+   "title": {
+    "en": "Shukra Tara, Prem Ka Tara",
+    "hi": "शुक्र तारा, प्रेम का तारा"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.643
+   },
+   "path": "planets/shukra/shukra_bhajan_shukra_tara__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 172.8,
+   "bytes": 3501038,
+   "sha256": "bb1b89e3993f051f19c62de03a413af6fef5dca8305f3d3c14c419eb5fddfbda",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shukra__shukra_bhajan_shukra_tara__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shukra_graha_vandana__calm",
+   "title": {
+    "en": "Shukra Graha Vandana",
+    "hi": "शुक्र ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.447
+   },
+   "path": "planets/shukra/shukra_graha_vandana__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 181.2,
+   "bytes": 3670036,
+   "sha256": "bc9b3669062b40e6132fda0711bac38ce7f8334000cd59e30f5c9b14b4655bca",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shukra__shukra_graha_vandana__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shukra_graha_vandana__energy",
+   "title": {
+    "en": "Shukra Graha Vandana",
+    "hi": "शुक्र ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.367
+   },
+   "path": "planets/shukra/shukra_graha_vandana__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 182.1,
+   "bytes": 3745654,
+   "sha256": "f187f885b69717fe6fa0c3de4715971dbd647bf0927e7be231fc57c06e5678f3",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shukra__shukra_graha_vandana__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
