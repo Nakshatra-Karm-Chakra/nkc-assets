@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:58:09.186Z",
- "count": 425,
+ "updatedAt": "2026-12-15T08:00:32.150Z",
+ "count": 427,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -9155,6 +9155,32 @@
    "tag": null
   },
   {
+   "id": "wk_sat_shanidev_bajrangi__energy",
+   "title": {
+    "en": "Jai Shanidev, Jai Bajrangi · Saturday song",
+    "hi": "जय शनिदेव, जय बजरंगी"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.696
+   },
+   "path": "planets/shani/wk_sat_shanidev_bajrangi__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 181.9,
+   "bytes": 3706179,
+   "sha256": "e9e3c5ad053977cebb0dc0b54e28dd3476f13f76c179c8a767fe259c498b9ebb",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shani__wk_sat_shanidev_bajrangi__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "shukra_beej_mantra",
    "title": {
     "en": "Shukra Beej Mantra",
@@ -9488,6 +9514,32 @@
    "bytes": 3672968,
    "sha256": "2c9b3937e2e3216f36e125ffd216eebebaa94d5c3115dd734cb438611c43203c",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__surya__surya_bhajan_uth_ja_man__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "surya_bhajan_uth_ja_man__energy",
+   "title": {
+    "en": "Uth Ja Mere Man, Suraj Aaya",
+    "hi": "उठ जा मेरे मन, सूरज आया"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.692
+   },
+   "path": "planets/surya/surya_bhajan_uth_ja_man__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 180.5,
+   "bytes": 3684085,
+   "sha256": "20276e248f68e7bcff5e7c3c367a5907bb23dbd783470c2c4eeca77c9d20f9ef",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__surya__surya_bhajan_uth_ja_man__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
