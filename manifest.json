@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:52:28.818Z",
- "count": 394,
+ "updatedAt": "2026-12-15T06:58:50.292Z",
+ "count": 396,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1003,6 +1003,51 @@
    "tag": null
   },
   {
+   "id": "jai_ambe_gauri__energy",
+   "title": {
+    "en": "Jai Ambe Gauri",
+    "hi": "जय अम्बे गौरी"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.338
+   },
+   "path": "aarti/durga/jai_ambe_gauri__energy",
+   "release": "audio-aarti",
+   "durationSec": 334.3,
+   "bytes": 6847732,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "aarti/durga/jai_ambe_gauri__energy__p1of2.m4a",
+     "asset": "aarti__durga__jai_ambe_gauri__energy__p1of2.m4a",
+     "durationSec": 179,
+     "bytes": 3683759,
+     "sha256": "fd40c57aa44cfd6c9293c857e3634a0f98e71eabc2e7bcc280653828a2107d29",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__durga__jai_ambe_gauri__energy__p1of2.m4a"
+    },
+    {
+     "part": 2,
+     "path": "aarti/durga/jai_ambe_gauri__energy__p2of2.m4a",
+     "asset": "aarti__durga__jai_ambe_gauri__energy__p2of2.m4a",
+     "durationSec": 155.3,
+     "bytes": 3163973,
+     "sha256": "4b2242f881b873f03c3ec97687a20ef5fc32fb88cf6bd30fe35350dd4cf4b1e9",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__durga__jai_ambe_gauri__energy__p2of2.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "jai_ganesh_deva__calm",
    "title": {
     "en": "Jai Ganesh Deva",
@@ -1180,6 +1225,32 @@
    "bytes": 3679037,
    "sha256": "b076704f7e71727580d7d61fd3820e37afab6db401dba221f4e939d63552c4ee",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__lakshmi__om_jai_lakshmi_mata__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_jai_lakshmi_mata__energy",
+   "title": {
+    "en": "Om Jai Lakshmi Mata",
+    "hi": "ॐ जय लक्ष्मी माता"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.646
+   },
+   "path": "aarti/lakshmi/om_jai_lakshmi_mata__energy.m4a",
+   "release": "audio-aarti",
+   "durationSec": 163.4,
+   "bytes": 3365243,
+   "sha256": "c9912e07f17f0387ce8cec720459ffa196a07622dc19ed8a143bfdbb17508c7f",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__lakshmi__om_jai_lakshmi_mata__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
