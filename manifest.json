@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:42:32.893Z",
- "count": 417,
+ "updatedAt": "2026-12-15T07:44:51.222Z",
+ "count": 419,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1178,6 +1178,32 @@
    "tag": null
   },
   {
+   "id": "om_jai_gange_mata__energy",
+   "title": {
+    "en": "Om Jai Gange Mata",
+    "hi": "ॐ जय गंगे माता (आरती)"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "ganga",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.72
+   },
+   "path": "aarti/ganga/om_jai_gange_mata__energy.m4a",
+   "release": "audio-aarti",
+   "durationSec": 153.6,
+   "bytes": 3128267,
+   "sha256": "21c2cf05b1990f924ce0fdc092690b8557b80eafea8079c0d3479fbb01e36c10",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__ganga__om_jai_gange_mata__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "aarti_kije_hanuman_lala_ki__calm",
    "title": {
     "en": "Aarti Kije Hanuman Lala Ki",
@@ -1601,6 +1627,32 @@
    "bytes": 3247543,
    "sha256": "97401e3e92fe70271a56541529e5232b1a4a9c834a58c0f63f6e179d174191b6",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__tulsi__tulsi_vandana_aarti__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "tulsi_vandana_aarti__energy",
+   "title": {
+    "en": "Tulsi Vandana and Aarti",
+    "hi": "तुलसी वन्दना और आरती (जय जय तुलसी माता)"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "tulsi",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.743
+   },
+   "path": "aarti/tulsi/tulsi_vandana_aarti__energy.m4a",
+   "release": "audio-aarti",
+   "durationSec": 175.3,
+   "bytes": 3560934,
+   "sha256": "88bdec34b29390f2457bebcf0b883a60eb63a947facc790c9459f1688e654aa9",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__tulsi__tulsi_vandana_aarti__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
