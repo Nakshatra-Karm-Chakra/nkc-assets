@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:07:30.186Z",
- "count": 400,
+ "updatedAt": "2026-12-15T07:09:32.708Z",
+ "count": 401,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1873,6 +1873,32 @@
    "bytes": 3673073,
    "sha256": "c05a30aef8e8de75dc9eedc00f8e6fbe6e92152dd43fae95808915ae4defc9dc",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__ram__aangan_aaye_raghurai__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "aangan_aaye_raghurai__energy",
+   "title": {
+    "en": "Aangan Aaye Raghurai",
+    "hi": "आँगन आए रघुराई"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "ram",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.858
+   },
+   "path": "bhajan/ram/aangan_aaye_raghurai__energy.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 180.6,
+   "bytes": 3700651,
+   "sha256": "dc3e3ca13907ccda7044a4124d0c1e1558627899b48f697e289a295991a3b0de",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__ram__aangan_aaye_raghurai__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
