@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:18:58.878Z",
- "count": 240,
+ "updatedAt": "2026-12-15T06:20:39.503Z",
+ "count": 255,
  "tracks": [
   {
    "id": "jai_ambe_gauri__calm",
@@ -1566,6 +1566,29 @@
    "tag": null
   },
   {
+   "id": "mangal_meditation",
+   "title": {
+    "en": "Mangal Dhyan · Focused Fire",
+    "hi": "मंगल ध्यान"
+   },
+   "type": "instrumental*",
+   "group": "instrumental",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/hanuman/mangal_meditation.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 146.9,
+   "bytes": 3086053,
+   "sha256": "c428ee6fedf9716a9a45a8caaf9abe1dba8431e64913f09c00385908410a3bc4",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__hanuman__mangal_meditation.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "ins_krishna_01_midnight_yamuna",
    "title": {
     "en": "Midnight Across the Yamuna",
@@ -2343,6 +2366,29 @@
    "bytes": 3592657,
    "sha256": "913045f18d892d6602b366d32cb85d525ff8a273f38587735e63f3d14193b7df",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__saraswati__ins_study_05_lamp_desk.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "chandra_meditation",
+   "title": {
+    "en": "Chandra Dhyan · Moonlight Meditation",
+    "hi": "चन्द्र ध्यान"
+   },
+   "type": "instrumental*",
+   "group": "instrumental",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/shiva/chandra_meditation.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 160.3,
+   "bytes": 3256194,
+   "sha256": "e539726555229a8097157f8f08cf8d04d4cfae1fc98fe69b532ff9614f1859d7",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__shiva__chandra_meditation.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -3791,6 +3837,110 @@
    "tag": null
   },
   {
+   "id": "budh_beej_mantra",
+   "title": {
+    "en": "Budh Beej Mantra",
+    "hi": "बुध बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "loop",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.586
+   },
+   "path": "planets/budh/budh_beej_mantra.m4a",
+   "release": "audio-planets",
+   "durationSec": 127.2,
+   "bytes": 2613124,
+   "sha256": "0df67cf71997620582c9d4796839ab59071c119683d22fe56494ee8e829d21b2",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__budh__budh_beej_mantra.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "budh_beej_mantra__energy",
+   "title": {
+    "en": "Budh Beej Mantra",
+    "hi": "बुध बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.342
+   },
+   "path": "planets/budh/budh_beej_mantra__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 174.5,
+   "bytes": 3605715,
+   "sha256": "05af05598ecbf7a2f1abe436f2f4587093572bb1c6b0c23123a69a9d88d95cf1",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__budh__budh_beej_mantra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "budh_graha_vandana__calm",
+   "title": {
+    "en": "Budh Graha Vandana",
+    "hi": "बुध ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "en",
+    "prob": 0.285
+   },
+   "path": "planets/budh/budh_graha_vandana__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 176.2,
+   "bytes": 3586784,
+   "sha256": "cab641f4fecf0229d57ec0e37bcd5553c6557fe2f8b95391b8308c05d81d9ab6",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__budh__budh_graha_vandana__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "budh_graha_vandana__energy",
+   "title": {
+    "en": "Budh Graha Vandana",
+    "hi": "बुध ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.574
+   },
+   "path": "planets/budh/budh_graha_vandana__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 175.4,
+   "bytes": 3547640,
+   "sha256": "991ea331dcf43bf9f78d5b646417b070f0c9fbb845935770cacd43f8c7f96da9",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__budh__budh_graha_vandana__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "wk_wed_ganpati_buddhi_vidhata__calm",
    "title": {
     "en": "Ganpati Deva, Buddhi Vidhata · Wednesday song",
@@ -3890,6 +4040,110 @@
    "bytes": 2434489,
    "sha256": "986a3bf3d2613a74f56999e2dcce67f921774eaa6010fd65127fe4d6b39221d9",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__chandra__chandra_beej_mantra.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "chandra_beej_mantra__energy",
+   "title": {
+    "en": "Chandra Beej Mantra",
+    "hi": "चन्द्र बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.292
+   },
+   "path": "planets/chandra/chandra_beej_mantra__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 179.8,
+   "bytes": 3681664,
+   "sha256": "83d54213a2e75bbe867c9d42ea641e1ae16fefcc2ff473482b7dfb146e292de1",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__chandra__chandra_beej_mantra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "chandra_bhajan_sheetal_chanda__calm",
+   "title": {
+    "en": "Chanda Re, Sheetal Chanda",
+    "hi": "चंदा रे, शीतल चंदा"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.62
+   },
+   "path": "planets/chandra/chandra_bhajan_sheetal_chanda__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 173.4,
+   "bytes": 3533727,
+   "sha256": "06ffd7ad02f1abd673e6482f87fbd3fc2eace23106898b4c1788c8be386144c4",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__chandra__chandra_bhajan_sheetal_chanda__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "chandra_graha_vandana__calm",
+   "title": {
+    "en": "Chandra Graha Vandana",
+    "hi": "चन्द्र ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.677
+   },
+   "path": "planets/chandra/chandra_graha_vandana__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 175.2,
+   "bytes": 3571684,
+   "sha256": "174c4a9391b5ac4d59ccd1007047b8836eb85015608445418ec66b8dff56c772",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__chandra__chandra_graha_vandana__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "chandra_graha_vandana__energy",
+   "title": {
+    "en": "Chandra Graha Vandana",
+    "hi": "चन्द्र ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.347
+   },
+   "path": "planets/chandra/chandra_graha_vandana__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 174,
+   "bytes": 3563694,
+   "sha256": "8ba66d1c20c6eaa69ae956dc89bc884cce8315e8300189d3bafcaeb5748e2521",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__chandra__chandra_graha_vandana__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -4046,6 +4300,136 @@
    "bytes": 3339751,
    "sha256": "50b81157c7999e444586de25f152934f00d2a81bcc11e2620c173280e1ebe451",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__guru__wk_thu_om_namo_narayanaya__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "mangal_beej_mantra",
+   "title": {
+    "en": "Mangal Beej Mantra",
+    "hi": "मंगल बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "loop",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "en",
+    "prob": 0.515
+   },
+   "path": "planets/mangal/mangal_beej_mantra.m4a",
+   "release": "audio-planets",
+   "durationSec": 162.1,
+   "bytes": 3279935,
+   "sha256": "88f18a914a0d0c19f14cc0e904f8de240c106a2b2e7cb83c2a37512edaea1971",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__mangal__mangal_beej_mantra.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "mangal_beej_mantra__energy",
+   "title": {
+    "en": "Mangal Beej Mantra",
+    "hi": "मंगल बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.401
+   },
+   "path": "planets/mangal/mangal_beej_mantra__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 177.7,
+   "bytes": 3650402,
+   "sha256": "45eceb9c768efd134f6f8e703783a560011e63d727cafc57e9335479e64c75d0",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__mangal__mangal_beej_mantra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "mangal_bhajan_mangal_karo__calm",
+   "title": {
+    "en": "Mangal Karo, Hey Mangal Dev",
+    "hi": "मंगल करो, हे मंगल देव"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.709
+   },
+   "path": "planets/mangal/mangal_bhajan_mangal_karo__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 178.1,
+   "bytes": 3634040,
+   "sha256": "9630ebf41cc388f2e7232dac26a7e6e8e8acf014854c357187a1ded2300ebd99",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__mangal__mangal_bhajan_mangal_karo__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "mangal_graha_vandana__calm",
+   "title": {
+    "en": "Mangal Graha Vandana",
+    "hi": "मंगल ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.43
+   },
+   "path": "planets/mangal/mangal_graha_vandana__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 175.2,
+   "bytes": 3580716,
+   "sha256": "b8783c41f5d9137bb1db8d0e0323b91a32154ffa714f5848cca0229e56354093",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__mangal__mangal_graha_vandana__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "mangal_graha_vandana__energy",
+   "title": {
+    "en": "Mangal Graha Vandana",
+    "hi": "मंगल ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.596
+   },
+   "path": "planets/mangal/mangal_graha_vandana__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 174.2,
+   "bytes": 3601285,
+   "sha256": "26b8fa604677556ffbdcde91db08931bc0658c0281fdce2e23566788814f5cec",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__mangal__mangal_graha_vandana__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
