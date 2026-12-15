@@ -1,9 +1,447 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T05:49:16.709Z",
- "count": 15,
+ "updatedAt": "2026-12-15T05:52:22.572Z",
+ "count": 30,
  "tracks": [
+  {
+   "id": "jai_ganesh_deva__calm",
+   "title": {
+    "en": "Jai Ganesh Deva",
+    "hi": "जय गणेश देवा"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.404
+   },
+   "path": "aarti/ganesha/jai_ganesh_deva__calm.m4a",
+   "release": "audio-aarti",
+   "durationSec": 178.6,
+   "bytes": 3660955,
+   "sha256": "603e34615271e54dc1e156c24b244af2b36fc63723774062d2d5b0de53e947b6",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__ganesha__jai_ganesh_deva__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_jai_shiv_omkara__calm",
+   "title": {
+    "en": "Om Jai Shiv Omkara",
+    "hi": "ॐ जय शिव ओंकारा"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.458
+   },
+   "path": "aarti/shiva/om_jai_shiv_omkara__calm",
+   "release": "audio-aarti",
+   "durationSec": 350.6,
+   "bytes": 7092528,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "aarti/shiva/om_jai_shiv_omkara__calm__p1of2.m4a",
+     "asset": "aarti__shiva__om_jai_shiv_omkara__calm__p1of2.m4a",
+     "durationSec": 170.6,
+     "bytes": 3423475,
+     "sha256": "0887938e5976fe41ccb483f3b364136e916e963772d88142e123f21b9b7a3797",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__shiva__om_jai_shiv_omkara__calm__p1of2.m4a"
+    },
+    {
+     "part": 2,
+     "path": "aarti/shiva/om_jai_shiv_omkara__calm__p2of2.m4a",
+     "asset": "aarti__shiva__om_jai_shiv_omkara__calm__p2of2.m4a",
+     "durationSec": 180,
+     "bytes": 3669053,
+     "sha256": "a857d6665ec1ec69bc252612143fd54933e8d47f7bc85526c908168eaaf5fcc4",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__shiva__om_jai_shiv_omkara__calm__p2of2.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_jai_jagdish_hare__calm",
+   "title": {
+    "en": "Om Jai Jagdish Hare",
+    "hi": "ॐ जय जगदीश हरे"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.728
+   },
+   "path": "aarti/vishnu/om_jai_jagdish_hare__calm",
+   "release": "audio-aarti",
+   "durationSec": 320.8,
+   "bytes": 6537661,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "aarti/vishnu/om_jai_jagdish_hare__calm__p1of2.m4a",
+     "asset": "aarti__vishnu__om_jai_jagdish_hare__calm__p1of2.m4a",
+     "durationSec": 160.1,
+     "bytes": 3264749,
+     "sha256": "c53387c435c736f66a5478d968d18d7caf39e8bec906309e1b6fde39766d47ce",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__vishnu__om_jai_jagdish_hare__calm__p1of2.m4a"
+    },
+    {
+     "part": 2,
+     "path": "aarti/vishnu/om_jai_jagdish_hare__calm__p2of2.m4a",
+     "asset": "aarti__vishnu__om_jai_jagdish_hare__calm__p2of2.m4a",
+     "durationSec": 160.7,
+     "bytes": 3272912,
+     "sha256": "5cf7b78acdf13149d2fc32722c62607d2a258fba6243afcb2f16676c9f53e1ad",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__vishnu__om_jai_jagdish_hare__calm__p2of2.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "durga_chalisa__calm",
+   "title": {
+    "en": "Durga Chalisa",
+    "hi": "दुर्गा चालीसा"
+   },
+   "type": "chalisa",
+   "group": "chalisa",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.445
+   },
+   "path": "chalisa/durga/durga_chalisa__calm",
+   "release": "audio-chalisa",
+   "durationSec": 519.8,
+   "bytes": 10584981,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "chalisa/durga/durga_chalisa__calm__p1of3.m4a",
+     "asset": "chalisa__durga__durga_chalisa__calm__p1of3.m4a",
+     "durationSec": 178.8,
+     "bytes": 3652437,
+     "sha256": "eea549175bc6e2da3d6a97f21cdad6cc1c303eeb90ce6e768d7eac46d85c894d",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__durga__durga_chalisa__calm__p1of3.m4a"
+    },
+    {
+     "part": 2,
+     "path": "chalisa/durga/durga_chalisa__calm__p2of3.m4a",
+     "asset": "chalisa__durga__durga_chalisa__calm__p2of3.m4a",
+     "durationSec": 161.3,
+     "bytes": 3258593,
+     "sha256": "364f866fc085951d8bdac6b807893ae70436e6c5ad4110c6a3fb2a2c09e02437",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__durga__durga_chalisa__calm__p2of3.m4a"
+    },
+    {
+     "part": 3,
+     "path": "chalisa/durga/durga_chalisa__calm__p3of3.m4a",
+     "asset": "chalisa__durga__durga_chalisa__calm__p3of3.m4a",
+     "durationSec": 179.7,
+     "bytes": 3673951,
+     "sha256": "cdda92a83f2ea90f9901f8dc7fd7f0cbcc82d186b1d01cec13f6ccef35f253f3",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__durga__durga_chalisa__calm__p3of3.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ganesh_chalisa__calm",
+   "title": {
+    "en": "Ganesh Chalisa",
+    "hi": "गणेश चालीसा"
+   },
+   "type": "chalisa",
+   "group": "chalisa",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.311
+   },
+   "path": "chalisa/ganesha/ganesh_chalisa__calm",
+   "release": "audio-chalisa",
+   "durationSec": 538.3,
+   "bytes": 10984866,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "chalisa/ganesha/ganesh_chalisa__calm__p1of3.m4a",
+     "asset": "chalisa__ganesha__ganesh_chalisa__calm__p1of3.m4a",
+     "durationSec": 181.7,
+     "bytes": 3678458,
+     "sha256": "13179a4c3bbda3f6123d08b1c1f03c579cbf54e2b18ad8d613b3b62a2c44b599",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__ganesha__ganesh_chalisa__calm__p1of3.m4a"
+    },
+    {
+     "part": 2,
+     "path": "chalisa/ganesha/ganesh_chalisa__calm__p2of3.m4a",
+     "asset": "chalisa__ganesha__ganesh_chalisa__calm__p2of3.m4a",
+     "durationSec": 179.4,
+     "bytes": 3677098,
+     "sha256": "afcaa50a7b496d31076c599d0771fe1e905140dd688fa94b2485b90b26488303",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__ganesha__ganesh_chalisa__calm__p2of3.m4a"
+    },
+    {
+     "part": 3,
+     "path": "chalisa/ganesha/ganesh_chalisa__calm__p3of3.m4a",
+     "asset": "chalisa__ganesha__ganesh_chalisa__calm__p3of3.m4a",
+     "durationSec": 177.2,
+     "bytes": 3629310,
+     "sha256": "bcb4891b3fac78d2c4dcb3b65d8e5cfb976bcf643e71ece15caa383cca10f4d8",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__ganesha__ganesh_chalisa__calm__p3of3.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "hanuman_chalisa__calm",
+   "title": {
+    "en": "Hanuman Chalisa",
+    "hi": "हनुमान चालीसा"
+   },
+   "type": "chalisa",
+   "group": "chalisa",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.481
+   },
+   "path": "chalisa/hanuman/hanuman_chalisa__calm",
+   "release": "audio-chalisa",
+   "durationSec": 542,
+   "bytes": 10995524,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "chalisa/hanuman/hanuman_chalisa__calm__p1of3.m4a",
+     "asset": "chalisa__hanuman__hanuman_chalisa__calm__p1of3.m4a",
+     "durationSec": 180.6,
+     "bytes": 3659075,
+     "sha256": "6845338138221cc91cd3aa1bfa1b6ca2b8ea0b9523cd76fcc5e142c09af4a6e7",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__hanuman__hanuman_chalisa__calm__p1of3.m4a"
+    },
+    {
+     "part": 2,
+     "path": "chalisa/hanuman/hanuman_chalisa__calm__p2of3.m4a",
+     "asset": "chalisa__hanuman__hanuman_chalisa__calm__p2of3.m4a",
+     "durationSec": 181.7,
+     "bytes": 3664086,
+     "sha256": "39b39d6695f39cbe29308a2a2797c46adb126985010020aa05b74a3100fdb09d",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__hanuman__hanuman_chalisa__calm__p2of3.m4a"
+    },
+    {
+     "part": 3,
+     "path": "chalisa/hanuman/hanuman_chalisa__calm__p3of3.m4a",
+     "asset": "chalisa__hanuman__hanuman_chalisa__calm__p3of3.m4a",
+     "durationSec": 179.7,
+     "bytes": 3672363,
+     "sha256": "1c528da60f484ffd7de33e37d4c8b6483c656d76834e1371aacd36c244faab1c",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__hanuman__hanuman_chalisa__calm__p3of3.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shani_chalisa__calm",
+   "title": {
+    "en": "Shani Chalisa",
+    "hi": "शनि चालीसा"
+   },
+   "type": "chalisa",
+   "group": "chalisa",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.446
+   },
+   "path": "chalisa/shani/shani_chalisa__calm",
+   "release": "audio-chalisa",
+   "durationSec": 533.8,
+   "bytes": 10815099,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "chalisa/shani/shani_chalisa__calm__p1of3.m4a",
+     "asset": "chalisa__shani__shani_chalisa__calm__p1of3.m4a",
+     "durationSec": 169,
+     "bytes": 3454415,
+     "sha256": "852ca811994d7801c069180085d3736a6fe8a255d13d052d0850462160ee505d",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__shani__shani_chalisa__calm__p1of3.m4a"
+    },
+    {
+     "part": 2,
+     "path": "chalisa/shani/shani_chalisa__calm__p2of3.m4a",
+     "asset": "chalisa__shani__shani_chalisa__calm__p2of3.m4a",
+     "durationSec": 182.7,
+     "bytes": 3686645,
+     "sha256": "26e3bdf921a75e382654e873bc561b47d38fda3665032fc7affcc942aa2a3959",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__shani__shani_chalisa__calm__p2of3.m4a"
+    },
+    {
+     "part": 3,
+     "path": "chalisa/shani/shani_chalisa__calm__p3of3.m4a",
+     "asset": "chalisa__shani__shani_chalisa__calm__p3of3.m4a",
+     "durationSec": 182.1,
+     "bytes": 3674039,
+     "sha256": "764579e84021c03867e7fe667ed522d533206e50401a4e28da3af59e19d97d36",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__shani__shani_chalisa__calm__p3of3.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shiv_chalisa__calm",
+   "title": {
+    "en": "Shiv Chalisa",
+    "hi": "शिव चालीसा"
+   },
+   "type": "chalisa",
+   "group": "chalisa",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.582
+   },
+   "path": "chalisa/shiva/shiv_chalisa__calm",
+   "release": "audio-chalisa",
+   "durationSec": 542.1,
+   "bytes": 11024247,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "chalisa/shiva/shiv_chalisa__calm__p1of3.m4a",
+     "asset": "chalisa__shiva__shiv_chalisa__calm__p1of3.m4a",
+     "durationSec": 181.1,
+     "bytes": 3671627,
+     "sha256": "8eca37ec88843329dd7a8d1cd90266b326263f6d606ea679123f33f5e10be77a",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__shiva__shiv_chalisa__calm__p1of3.m4a"
+    },
+    {
+     "part": 2,
+     "path": "chalisa/shiva/shiv_chalisa__calm__p2of3.m4a",
+     "asset": "chalisa__shiva__shiv_chalisa__calm__p2of3.m4a",
+     "durationSec": 179.3,
+     "bytes": 3676369,
+     "sha256": "9ce9326cf15db112654441036ba2baba221180f8e1820065ce9fe6f0486e5915",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__shiva__shiv_chalisa__calm__p2of3.m4a"
+    },
+    {
+     "part": 3,
+     "path": "chalisa/shiva/shiv_chalisa__calm__p3of3.m4a",
+     "asset": "chalisa__shiva__shiv_chalisa__calm__p3of3.m4a",
+     "durationSec": 181.7,
+     "bytes": 3676251,
+     "sha256": "d094680f8cf11911bba378990df7425ebf0f41e6aa4d9228f25b4307e120f597",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__shiva__shiv_chalisa__calm__p3of3.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_dum_durgayai_namah__calm",
+   "title": {
+    "en": "Om Dum Durgayai Namah",
+    "hi": "ॐ दुं दुर्गायै नमः"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.273
+   },
+   "path": "mantra/durga/om_dum_durgayai_namah__calm.m4a",
+   "release": "audio-mantra",
+   "durationSec": 119.6,
+   "bytes": 2432866,
+   "sha256": "56c93ac4b79dff8d889ca6fc43552a6144ec12bcc7e69f3b84ab16e5e8311ba8",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__durga__om_dum_durgayai_namah__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_dum_durgayai_namah__energy",
+   "title": {
+    "en": "Om Dum Durgayai Namah",
+    "hi": "ॐ दुं दुर्गायै नमः"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.325
+   },
+   "path": "mantra/durga/om_dum_durgayai_namah__energy.m4a",
+   "release": "audio-mantra",
+   "durationSec": 170.6,
+   "bytes": 3495649,
+   "sha256": "8017121467c4f815d4d1345ca8bbe80892c64fbd561782b1ad4f09b2f124e817",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__durga__om_dum_durgayai_namah__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
   {
    "id": "om_gan_ganapataye_namah__calm",
    "title": {
@@ -109,6 +547,58 @@
    "tag": null
   },
   {
+   "id": "om_shreem_mahalakshmyai_namah__calm",
+   "title": {
+    "en": "Om Shreem Mahalakshmyai Namah",
+    "hi": "ॐ श्रीं महालक्ष्म्यै नमः"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "zh",
+    "prob": 0.338
+   },
+   "path": "mantra/lakshmi/om_shreem_mahalakshmyai_namah__calm.m4a",
+   "release": "audio-mantra",
+   "durationSec": 177.6,
+   "bytes": 3604631,
+   "sha256": "aec1862bb6e4201248be102ddc100936c8c8fa9aaf88833faa0b330068a9acab",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__lakshmi__om_shreem_mahalakshmyai_namah__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_shreem_mahalakshmyai_namah__energy",
+   "title": {
+    "en": "Om Shreem Mahalakshmyai Namah",
+    "hi": "ॐ श्रीं महालक्ष्म्यै नमः"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.39
+   },
+   "path": "mantra/lakshmi/om_shreem_mahalakshmyai_namah__energy.m4a",
+   "release": "audio-mantra",
+   "durationSec": 178.1,
+   "bytes": 3650465,
+   "sha256": "43f057e54e1ccc764ba72f56a9dba46dd8656dbe2ce66f2cca3e1cf153f6661d",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__lakshmi__om_shreem_mahalakshmyai_namah__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "shri_ram_jai_ram__calm",
    "title": {
     "en": "Shri Ram Jai Ram",
@@ -182,6 +672,32 @@
    "bytes": 3395469,
    "sha256": "d04d5758136c699dbc4f53b514f0c420ba5a47f74c94a66774afcd30abdb4837",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__shani__om_shan_shanaishcharaya_namah__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_shan_shanaishcharaya_namah__energy",
+   "title": {
+    "en": "Om Shan Shanaishcharaya Namah",
+    "hi": "ॐ शं शनैश्चराय नमः"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.261
+   },
+   "path": "mantra/shani/om_shan_shanaishcharaya_namah__energy.m4a",
+   "release": "audio-mantra",
+   "durationSec": 152,
+   "bytes": 3133492,
+   "sha256": "ecfc74ecce5bcee09955093d52f1e9ee15988cccab071afb1e3104ad0958c891",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__shani__om_shan_shanaishcharaya_namah__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -335,6 +851,58 @@
    "bytes": 3425000,
    "sha256": "bf67190614e03a7a83174b595f1a3b444aabe7bd58d665e461ffc29d53a9d264",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__surya__gayatri_mantra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_ghrini_suryaya_namah__calm",
+   "title": {
+    "en": "Om Ghrini Suryaya Namah",
+    "hi": "ॐ घृणि सूर्याय नमः"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "ta",
+    "prob": 0.298
+   },
+   "path": "mantra/surya/om_ghrini_suryaya_namah__calm.m4a",
+   "release": "audio-mantra",
+   "durationSec": 154.3,
+   "bytes": 3163748,
+   "sha256": "07c0af327922f20a74dda21a24cdeb68a607b24ea1bf55f4e802eec29830241c",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__surya__om_ghrini_suryaya_namah__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_ghrini_suryaya_namah__energy",
+   "title": {
+    "en": "Om Ghrini Suryaya Namah",
+    "hi": "ॐ घृणि सूर्याय नमः"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "ta",
+    "prob": 0.306
+   },
+   "path": "mantra/surya/om_ghrini_suryaya_namah__energy.m4a",
+   "release": "audio-mantra",
+   "durationSec": 179.3,
+   "bytes": 3678220,
+   "sha256": "49a5abbca34f336403485235744b9101e46b72980f729094a20e07f9ff2142d3",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__surya__om_ghrini_suryaya_namah__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
