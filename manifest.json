@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:29:36.860Z",
- "count": 411,
+ "updatedAt": "2026-12-15T07:33:52.792Z",
+ "count": 412,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1717,6 +1717,32 @@
    "bytes": 3614799,
    "sha256": "8a59a4d27af4aca9dff09fbd2a16a15e7cd8658b8d40aa64936c4a4a222f2fc2",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__khatu_shyam_naam_dhun__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "khatu_shyam_naam_dhun__energy",
+   "title": {
+    "en": "Jai Shri Shyam: Khatu Naam Dhun",
+    "hi": "जय श्री श्याम: खाटू नाम धुन"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.603
+   },
+   "path": "bhajan/krishna/khatu_shyam_naam_dhun__energy.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 180.3,
+   "bytes": 3681358,
+   "sha256": "595e089017980463bf98507ccfa6ccb6b6e50bb681f69c9761c6d61435567a8a",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__khatu_shyam_naam_dhun__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
