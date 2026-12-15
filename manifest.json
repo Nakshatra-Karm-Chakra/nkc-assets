@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:01:29.521Z",
- "count": 90,
+ "updatedAt": "2026-12-15T06:03:05.694Z",
+ "count": 105,
  "tracks": [
   {
    "id": "jai_ambe_gauri__calm",
@@ -270,6 +270,84 @@
    "tag": null
   },
   {
+   "id": "satyanarayan_aarti__calm",
+   "title": {
+    "en": "Satyanarayan Aarti (Om Jai Lakshmi Ramana)",
+    "hi": "सत्यनारायण आरती (ॐ जय लक्ष्मी रमणा)"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.337
+   },
+   "path": "aarti/vishnu/satyanarayan_aarti__calm.m4a",
+   "release": "audio-aarti",
+   "durationSec": 180.4,
+   "bytes": 3674804,
+   "sha256": "8ee56bf5ae976320019052730312283f9c36aa4ffe5ae6f9a2aad8d657fbe479",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__vishnu__satyanarayan_aarti__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "govind_bolo_hari_gopal_bolo__calm",
+   "title": {
+    "en": "Govind Bolo Hari Gopal Bolo",
+    "hi": "गोविन्द बोलो हरि गोपाल बोलो"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.286
+   },
+   "path": "bhajan/krishna/govind_bolo_hari_gopal_bolo__calm.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 181.7,
+   "bytes": 3674645,
+   "sha256": "e12a6f9328a6a1cb22665ced64b11591ad0618ea4dda36a50bd7eca98b54517d",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__govind_bolo_hari_gopal_bolo__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "khatu_shyam_naam_dhun__calm",
+   "title": {
+    "en": "Jai Shri Shyam: Khatu Naam Dhun",
+    "hi": "जय श्री श्याम: खाटू नाम धुन"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.357
+   },
+   "path": "bhajan/krishna/khatu_shyam_naam_dhun__calm.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 177.7,
+   "bytes": 3614799,
+   "sha256": "8a59a4d27af4aca9dff09fbd2a16a15e7cd8658b8d40aa64936c4a4a222f2fc2",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__khatu_shyam_naam_dhun__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "maiya_mori_makhan__calm",
    "title": {
     "en": "Maiya Mori Main Nahi Makhan Khayo",
@@ -343,6 +421,58 @@
    "bytes": 3380088,
    "sha256": "9f765e800fc70c9fe80e34ddbae7c8ece694de8594157485b310d89cd69a2c0b",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__payo_ji_maine_ram_ratan__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "radhe_krishna_naam_dhun__calm",
+   "title": {
+    "en": "Radhe Krishna Radhe Shyam Dhun",
+    "hi": "राधे कृष्ण राधे श्याम धुन"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "en",
+    "prob": 0.302
+   },
+   "path": "bhajan/krishna/radhe_krishna_naam_dhun__calm.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 177.8,
+   "bytes": 3605161,
+   "sha256": "43a5c7a13bc8a2186b1994fc11c3fb35bd1d698dfa00eb31857b66361e16a168",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__radhe_krishna_naam_dhun__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shri_krishna_govinda_dhun__calm",
+   "title": {
+    "en": "Shri Krishna Govinda Hare Murare",
+    "hi": "श्री कृष्ण गोविन्द हरे मुरारे"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "ta",
+    "prob": 0.394
+   },
+   "path": "bhajan/krishna/shri_krishna_govinda_dhun__calm.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 180.5,
+   "bytes": 3682810,
+   "sha256": "9ba5995d2494586219940c163a1379b625389a45eb45a484050bea6d3295af3a",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__shri_krishna_govinda_dhun__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -473,6 +603,32 @@
    "bytes": 3666754,
    "sha256": "b612d18abd1d4bb06293151424830516f1d8c3b9c1688b304be15c338049b913",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__shiva__om_namah_shivay_dhun__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "govinda_namalu__calm",
+   "title": {
+    "en": "Govinda Namalu (Srinivasa Govinda)",
+    "hi": "गोविन्द नामालु (श्रीनिवासा गोविन्दा)"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "venkateswara",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "te",
+    "prob": 0.312
+   },
+   "path": "bhajan/venkateswara/govinda_namalu__calm.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 164.5,
+   "bytes": 3352633,
+   "sha256": "4974fb232cf6866d9ebdbe36a1bf5f1c8ed0955822dc77c378fbb22d3e281e40",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__venkateswara__govinda_namalu__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -1447,6 +1603,32 @@
    "tag": null
   },
   {
+   "id": "argala_stotram_select__calm",
+   "title": {
+    "en": "Argala Stotram (selected verses)",
+    "hi": "अर्गला स्तोत्रम् (चयनित श्लोक)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.316
+   },
+   "path": "stotra/durga/argala_stotram_select__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 178.7,
+   "bytes": 3658310,
+   "sha256": "3b69a4c8cc645ae097dfc05b6a883b768154b36b2f93211a5b5787ce632310e9",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__durga__argala_stotram_select__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "mahishasura_mardini_stotram__calm",
    "title": {
     "en": "Aigiri Nandini (Mahishasura Mardini Stotram)",
@@ -1494,6 +1676,58 @@
    "bytes": 3677521,
    "sha256": "0e56b01906e848ab807270b5ec5deaae7367baf11066ec7bfb08d06ff9922a5b",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__durga__mahishasura_mardini_stotram__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ya_devi_sarvabhuteshu__calm",
+   "title": {
+    "en": "Ya Devi Sarvabhuteshu",
+    "hi": "या देवी सर्वभूतेषु"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.67
+   },
+   "path": "stotra/durga/ya_devi_sarvabhuteshu__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 182,
+   "bytes": 3673689,
+   "sha256": "af5a67f08339e4e2aa5b0cce54b6d2b36548872449e93a1c7d1fbdb387acf4bd",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__durga__ya_devi_sarvabhuteshu__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ya_devi_sarvabhuteshu__energy",
+   "title": {
+    "en": "Ya Devi Sarvabhuteshu",
+    "hi": "या देवी सर्वभूतेषु"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "te",
+    "prob": 0.551
+   },
+   "path": "stotra/durga/ya_devi_sarvabhuteshu__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 151.8,
+   "bytes": 3093015,
+   "sha256": "4d326772324122c838015065d54066941e9fe5471910999d147ffa0dce885093",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__durga__ya_devi_sarvabhuteshu__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -2619,6 +2853,110 @@
    "tag": null
   },
   {
+   "id": "achyutashtakam__calm",
+   "title": {
+    "en": "Achyutashtakam (Achyutam Keshavam)",
+    "hi": "अच्युताष्टकम् (अच्युतं केशवं)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.46
+   },
+   "path": "stotra/vishnu/achyutashtakam__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 182.3,
+   "bytes": 3684434,
+   "sha256": "51ff1ed66ee631b9df7f487ae955b38268e1a352e2a66f814bc5b7cfd77be7b7",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__achyutashtakam__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "achyutashtakam__energy",
+   "title": {
+    "en": "Achyutashtakam (Achyutam Keshavam)",
+    "hi": "अच्युताष्टकम् (अच्युतं केशवं)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.501
+   },
+   "path": "stotra/vishnu/achyutashtakam__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 178.4,
+   "bytes": 3614502,
+   "sha256": "2520d10c9cc903f734c0327f598ebfb6059b48a9e7e9a67d05b17bceaecd1ea6",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__achyutashtakam__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shri_hari_stotram__calm",
+   "title": {
+    "en": "Shri Hari Stotram (Jagajjala Palam)",
+    "hi": "श्री हरि स्तोत्रम् (जगज्जालपालं)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.611
+   },
+   "path": "stotra/vishnu/shri_hari_stotram__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 181.6,
+   "bytes": 3671468,
+   "sha256": "5af8552b913b98a8620209933d0317324f5eaf5129ce4b13c2d5fb5480d11b1d",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__shri_hari_stotram__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shri_hari_stotram__energy",
+   "title": {
+    "en": "Shri Hari Stotram (Jagajjala Palam)",
+    "hi": "श्री हरि स्तोत्रम् (जगज्जालपालं)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.486
+   },
+   "path": "stotra/vishnu/shri_hari_stotram__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 152.5,
+   "bytes": 3107121,
+   "sha256": "600999cad51be36601b5cfb87366c03a71eb220553574f63ef5c7908d033ffbd",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__shri_hari_stotram__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "vishnu_sahasranama__calm",
    "title": {
     "en": "Vishnu Sahasranama",
@@ -2831,6 +3169,58 @@
      "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__energy__p9of9.m4a"
     }
    ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "vishnu_shodasha_nama__calm",
+   "title": {
+    "en": "Vishnu Shodasha Nama Stotram",
+    "hi": "विष्णु षोडशनाम स्तोत्रम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.448
+   },
+   "path": "stotra/vishnu/vishnu_shodasha_nama__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 178,
+   "bytes": 3629773,
+   "sha256": "f5143da3199e3d95b23a530626cd6a76665b359b4b310c0b44670aad13e17d22",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_shodasha_nama__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "vishnu_shodasha_nama__energy",
+   "title": {
+    "en": "Vishnu Shodasha Nama Stotram",
+    "hi": "विष्णु षोडशनाम स्तोत्रम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.607
+   },
+   "path": "stotra/vishnu/vishnu_shodasha_nama__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 173.5,
+   "bytes": 3550187,
+   "sha256": "0b343a76ae81f455e0d88c1393bd33e03f733475765e9add71390e017a7099f2",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_shodasha_nama__energy.m4a",
+   "parts": null,
    "tier": "main",
    "tag": null
   }
