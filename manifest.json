@@ -1,9 +1,80 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:32:53.556Z",
- "count": 360,
+ "updatedAt": "2026-12-15T06:34:54.007Z",
+ "count": 375,
  "tracks": [
+  {
+   "id": "jai_ambe_gauri__energy",
+   "title": {
+    "en": "Jai Ambe Gauri",
+    "hi": "जय अम्बे गौरी"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.354
+   },
+   "path": "band-style/aarti/durga/jai_ambe_gauri__energy",
+   "release": "audio-band-style",
+   "durationSec": 353.6,
+   "bytes": 7230024,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "band-style/aarti/durga/jai_ambe_gauri__energy__p1of2.m4a",
+     "asset": "band-style__aarti__durga__jai_ambe_gauri__energy__p1of2.m4a",
+     "durationSec": 177.6,
+     "bytes": 3637526,
+     "sha256": "b4f96348cccd53b87271f32d00627d808960d456a36ca4e3e54bd9ac1512885c",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__aarti__durga__jai_ambe_gauri__energy__p1of2.m4a"
+    },
+    {
+     "part": 2,
+     "path": "band-style/aarti/durga/jai_ambe_gauri__energy__p2of2.m4a",
+     "asset": "band-style__aarti__durga__jai_ambe_gauri__energy__p2of2.m4a",
+     "durationSec": 176,
+     "bytes": 3592498,
+     "sha256": "b2513b9becf17d3e786991d5661f09e3cf7ab87bf0180806f417dfb53a7dc357",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__aarti__durga__jai_ambe_gauri__energy__p2of2.m4a"
+    }
+   ],
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "jai_ganesh_deva__energy",
+   "title": {
+    "en": "Jai Ganesh Deva",
+    "hi": "जय गणेश देवा"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.796
+   },
+   "path": "band-style/aarti/ganesha/jai_ganesh_deva__energy.m4a",
+   "release": "audio-band-style",
+   "durationSec": 180.3,
+   "bytes": 3672059,
+   "sha256": "c0ef06f449849ce5927eb851a5d4eaeb96d7ec01da1c9cb4c7fd4b1e47a6308e",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__aarti__ganesha__jai_ganesh_deva__energy.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
   {
    "id": "aarti_kije_hanuman_lala_ki__energy",
    "title": {
@@ -27,6 +98,122 @@
    "sha256": "1401fa101510fea683d9a2d791f2bf6033d322d81aee43299c4c5fceb00cc5e8",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__aarti__hanuman__aarti_kije_hanuman_lala_ki__energy.m4a",
    "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "om_jai_lakshmi_mata__energy",
+   "title": {
+    "en": "Om Jai Lakshmi Mata",
+    "hi": "ॐ जय लक्ष्मी माता"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.811
+   },
+   "path": "band-style/aarti/lakshmi/om_jai_lakshmi_mata__energy.m4a",
+   "release": "audio-band-style",
+   "durationSec": 175.4,
+   "bytes": 3628367,
+   "sha256": "1bc2ce3826d420d1fb187befdc7310165593fdafd9a3345f7a9f065212fabc56",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__aarti__lakshmi__om_jai_lakshmi_mata__energy.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "om_jai_shiv_omkara__energy",
+   "title": {
+    "en": "Om Jai Shiv Omkara",
+    "hi": "ॐ जय शिव ओंकारा"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.38
+   },
+   "path": "band-style/aarti/shiva/om_jai_shiv_omkara__energy",
+   "release": "audio-band-style",
+   "durationSec": 363,
+   "bytes": 7334593,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "band-style/aarti/shiva/om_jai_shiv_omkara__energy__p1of2.m4a",
+     "asset": "band-style__aarti__shiva__om_jai_shiv_omkara__energy__p1of2.m4a",
+     "durationSec": 181.9,
+     "bytes": 3663128,
+     "sha256": "079e63920c90adc41084ef243e768fd75594bfcc98c92e1da74235347a7d27f3",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__aarti__shiva__om_jai_shiv_omkara__energy__p1of2.m4a"
+    },
+    {
+     "part": 2,
+     "path": "band-style/aarti/shiva/om_jai_shiv_omkara__energy__p2of2.m4a",
+     "asset": "band-style__aarti__shiva__om_jai_shiv_omkara__energy__p2of2.m4a",
+     "durationSec": 181.1,
+     "bytes": 3671465,
+     "sha256": "4e09623e3698825892bdabd3c786f47caea938f1d3af67d30dc3143d87cac2eb",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__aarti__shiva__om_jai_shiv_omkara__energy__p2of2.m4a"
+    }
+   ],
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "om_jai_jagdish_hare__energy",
+   "title": {
+    "en": "Om Jai Jagdish Hare",
+    "hi": "ॐ जय जगदीश हरे"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.226
+   },
+   "path": "band-style/aarti/vishnu/om_jai_jagdish_hare__energy",
+   "release": "audio-band-style",
+   "durationSec": 361.1,
+   "bytes": 7337508,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "band-style/aarti/vishnu/om_jai_jagdish_hare__energy__p1of2.m4a",
+     "asset": "band-style__aarti__vishnu__om_jai_jagdish_hare__energy__p1of2.m4a",
+     "durationSec": 181.2,
+     "bytes": 3664638,
+     "sha256": "8d0a2fb7ad145c0ef66782438d8f1d2ad8d8d102679e242cbaf8a42f54cee94c",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__aarti__vishnu__om_jai_jagdish_hare__energy__p1of2.m4a"
+    },
+    {
+     "part": 2,
+     "path": "band-style/aarti/vishnu/om_jai_jagdish_hare__energy__p2of2.m4a",
+     "asset": "band-style__aarti__vishnu__om_jai_jagdish_hare__energy__p2of2.m4a",
+     "durationSec": 179.9,
+     "bytes": 3672870,
+     "sha256": "ebc9c3dffd46793f0d687261a85c36139d4778e402d5c743ec7c5ef5d40a3076",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__aarti__vishnu__om_jai_jagdish_hare__energy__p2of2.m4a"
+    }
+   ],
    "tier": "low",
    "tag": "band-style"
   },
@@ -262,6 +449,173 @@
    "tag": "band-style"
   },
   {
+   "id": "ins_ram_07_last_arrow",
+   "title": {
+    "en": "The Last Arrow",
+    "hi": "अंतिम बाण"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "ram",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "band-style/instrumental/ram/ins_ram_07_last_arrow.m4a",
+   "release": "audio-band-style",
+   "durationSec": 171.9,
+   "bytes": 3512846,
+   "sha256": "ae399c1e524f809ec2bcaee7f7175449ed885ce685fc40444bbc51240921f3a5",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__instrumental__ram__ins_ram_07_last_arrow.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "ins_saraswati_05_veena",
+   "title": {
+    "en": "The Veena Speaks",
+    "hi": "वीणावादिनी"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "saraswati",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "band-style/instrumental/saraswati/ins_saraswati_05_veena.m4a",
+   "release": "audio-band-style",
+   "durationSec": 178.3,
+   "bytes": 3684437,
+   "sha256": "9493d4f3dc3942c5fe56154169d878920f23af4c587483b04e38ae0820316f61",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__instrumental__saraswati__ins_saraswati_05_veena.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "ins_shiva_06_nataraja",
+   "title": {
+    "en": "Dance of Dissolution",
+    "hi": "नटराज"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "band-style/instrumental/shiva/ins_shiva_06_nataraja.m4a",
+   "release": "audio-band-style",
+   "durationSec": 174.4,
+   "bytes": 3612743,
+   "sha256": "dcde597dafc0de9c70bc123cca9fadeb0bc2ce8c0ae7afcdaa2366eb7d7cb9f2",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__instrumental__shiva__ins_shiva_06_nataraja.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "ins_vishnu_04_narasimha",
+   "title": {
+    "en": "Narasimha, at the Threshold",
+    "hi": "नरसिंह"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "band-style/instrumental/vishnu/ins_vishnu_04_narasimha.m4a",
+   "release": "audio-band-style",
+   "durationSec": 169.2,
+   "bytes": 3468888,
+   "sha256": "02dfbda934ad1179a851f8109125fcdec781a4f1bc5ba4132428b831dbb8c478",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__instrumental__vishnu__ins_vishnu_04_narasimha.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "ins_vishnu_06_parashurama",
+   "title": {
+    "en": "Parashurama, the Axe",
+    "hi": "परशुराम"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "band-style/instrumental/vishnu/ins_vishnu_06_parashurama.m4a",
+   "release": "audio-band-style",
+   "durationSec": 175.4,
+   "bytes": 3565939,
+   "sha256": "64ec643b402662b93e013dcb57ad81ae1c5feecb1dd3a634d88b20cef34631d9",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__instrumental__vishnu__ins_vishnu_06_parashurama.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "om_dum_durgayai_namah__energy",
+   "title": {
+    "en": "Om Dum Durgayai Namah",
+    "hi": "ॐ दुं दुर्गायै नमः"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.417
+   },
+   "path": "band-style/mantra/durga/om_dum_durgayai_namah__energy.m4a",
+   "release": "audio-band-style",
+   "durationSec": 169.8,
+   "bytes": 3472147,
+   "sha256": "9857b0d560f1a6954ab3055cc29959328b7cb45f317e1e01ce01fc14a038a8e8",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__mantra__durga__om_dum_durgayai_namah__energy.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "om_gan_ganapataye_namah__energy",
+   "title": {
+    "en": "Om Gan Ganapataye Namah",
+    "hi": "ॐ गं गणपतये नमः"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "ta",
+    "prob": 0.59
+   },
+   "path": "band-style/mantra/ganesha/om_gan_ganapataye_namah__energy.m4a",
+   "release": "audio-band-style",
+   "durationSec": 178.7,
+   "bytes": 3678437,
+   "sha256": "0d570488677d3d9cc1139594c212726b734cdf0d82c2e50bc1f109fa2533361f",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__mantra__ganesha__om_gan_ganapataye_namah__energy.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
    "id": "hare_krishna_mahamantra__energy",
    "title": {
     "en": "Hare Krishna Mahamantra",
@@ -288,6 +642,58 @@
    "tag": "band-style"
   },
   {
+   "id": "mahamrityunjaya_mantra__energy",
+   "title": {
+    "en": "Mahamrityunjaya Mantra",
+    "hi": "महामृत्युंजय मंत्र"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.669
+   },
+   "path": "band-style/mantra/shiva/mahamrityunjaya_mantra__energy.m4a",
+   "release": "audio-band-style",
+   "durationSec": 154.7,
+   "bytes": 3141666,
+   "sha256": "a5553c2be8d442dab4e31a235396edad61d075f5a45365305249d1d3a6e1ba6b",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__mantra__shiva__mahamrityunjaya_mantra__energy.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "om_namah_shivaya__energy",
+   "title": {
+    "en": "Om Namah Shivaya",
+    "hi": "ॐ नमः शिवाय"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "en",
+    "prob": 0.198
+   },
+   "path": "band-style/mantra/shiva/om_namah_shivaya__energy.m4a",
+   "release": "audio-band-style",
+   "durationSec": 152,
+   "bytes": 3079046,
+   "sha256": "502c6a7119f360f74f1d4100616b3d0e6b202c2ee2be2a02e0370be56877a3d8",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__mantra__shiva__om_namah_shivaya__energy.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
    "id": "gayatri_mantra__energy",
    "title": {
     "en": "Gayatri Mantra",
@@ -309,6 +715,32 @@
    "bytes": 3419084,
    "sha256": "fa1e23e377ceeda93dbde860f99f9f06bcaa695f823276f1d3e03953e536ee17",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__mantra__surya__gayatri_mantra__energy.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "om_ghrini_suryaya_namah__energy",
+   "title": {
+    "en": "Om Ghrini Suryaya Namah",
+    "hi": "ॐ घृणि सूर्याय नमः"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.788
+   },
+   "path": "band-style/mantra/surya/om_ghrini_suryaya_namah__energy.m4a",
+   "release": "audio-band-style",
+   "durationSec": 163.3,
+   "bytes": 3341783,
+   "sha256": "222e25c81f99140bcce0798fb081d9af5207b8d7d92667e5efd6e27c13c102c6",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__mantra__surya__om_ghrini_suryaya_namah__energy.m4a",
    "parts": null,
    "tier": "low",
    "tag": "band-style"
