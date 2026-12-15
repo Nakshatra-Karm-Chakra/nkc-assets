@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:09:32.708Z",
- "count": 401,
+ "updatedAt": "2026-12-15T07:13:50.228Z",
+ "count": 402,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1977,6 +1977,32 @@
    "bytes": 3666754,
    "sha256": "b612d18abd1d4bb06293151424830516f1d8c3b9c1688b304be15c338049b913",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__shiva__om_namah_shivay_dhun__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_namah_shivay_dhun__energy",
+   "title": {
+    "en": "Om Namah Shivay Dhun",
+    "hi": "ॐ नमः शिवाय धुन"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.319
+   },
+   "path": "bhajan/shiva/om_namah_shivay_dhun__energy.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 180.6,
+   "bytes": 3672075,
+   "sha256": "b5e9256bc4821044ef5c6f76fecb2ae1c1dfdab19c7a0b03a68cd960baf02fc0",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__shiva__om_namah_shivay_dhun__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
