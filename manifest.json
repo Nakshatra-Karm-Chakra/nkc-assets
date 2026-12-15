@@ -1,9 +1,318 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:30:42.850Z",
- "count": 345,
+ "updatedAt": "2026-12-15T06:32:53.556Z",
+ "count": 360,
  "tracks": [
+  {
+   "id": "aarti_kije_hanuman_lala_ki__energy",
+   "title": {
+    "en": "Aarti Kije Hanuman Lala Ki",
+    "hi": "आरती कीजै हनुमान लला की"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.704
+   },
+   "path": "band-style/aarti/hanuman/aarti_kije_hanuman_lala_ki__energy.m4a",
+   "release": "audio-band-style",
+   "durationSec": 182.3,
+   "bytes": 3691429,
+   "sha256": "1401fa101510fea683d9a2d791f2bf6033d322d81aee43299c4c5fceb00cc5e8",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__aarti__hanuman__aarti_kije_hanuman_lala_ki__energy.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "durga_chalisa__energy",
+   "title": {
+    "en": "Durga Chalisa",
+    "hi": "दुर्गा चालीसा"
+   },
+   "type": "chalisa",
+   "group": "chalisa",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.799
+   },
+   "path": "band-style/chalisa/durga/durga_chalisa__energy",
+   "release": "audio-band-style",
+   "durationSec": 542.2,
+   "bytes": 10992149,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "band-style/chalisa/durga/durga_chalisa__energy__p1of3.m4a",
+     "asset": "band-style__chalisa__durga__durga_chalisa__energy__p1of3.m4a",
+     "durationSec": 181.9,
+     "bytes": 3677902,
+     "sha256": "cf75dc050f4ee2a5223b800b6c09411e21b321532f86a83dfa521319d500c491",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__chalisa__durga__durga_chalisa__energy__p1of3.m4a"
+    },
+    {
+     "part": 2,
+     "path": "band-style/chalisa/durga/durga_chalisa__energy__p2of3.m4a",
+     "asset": "band-style__chalisa__durga__durga_chalisa__energy__p2of3.m4a",
+     "durationSec": 178.4,
+     "bytes": 3655313,
+     "sha256": "d9e1d2e34bc578f7873bab3099f17b68bbde5c157828841ea65a382328f5326c",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__chalisa__durga__durga_chalisa__energy__p2of3.m4a"
+    },
+    {
+     "part": 3,
+     "path": "band-style/chalisa/durga/durga_chalisa__energy__p3of3.m4a",
+     "asset": "band-style__chalisa__durga__durga_chalisa__energy__p3of3.m4a",
+     "durationSec": 181.9,
+     "bytes": 3658934,
+     "sha256": "4d9af627e35eff020e344c52eb1f0c42e01d46ea5eb8bc5f7fa445bc8e620d4b",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__chalisa__durga__durga_chalisa__energy__p3of3.m4a"
+    }
+   ],
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "ganesh_chalisa__energy",
+   "title": {
+    "en": "Ganesh Chalisa",
+    "hi": "गणेश चालीसा"
+   },
+   "type": "chalisa",
+   "group": "chalisa",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.614
+   },
+   "path": "band-style/chalisa/ganesha/ganesh_chalisa__energy",
+   "release": "audio-band-style",
+   "durationSec": 532.2,
+   "bytes": 10750928,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "band-style/chalisa/ganesha/ganesh_chalisa__energy__p1of3.m4a",
+     "asset": "band-style__chalisa__ganesha__ganesh_chalisa__energy__p1of3.m4a",
+     "durationSec": 181.5,
+     "bytes": 3682000,
+     "sha256": "f3b739e71711babf43f31d250382e3c01bda6e1e7add5cc979d2241a83922878",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__chalisa__ganesha__ganesh_chalisa__energy__p1of3.m4a"
+    },
+    {
+     "part": 2,
+     "path": "band-style/chalisa/ganesha/ganesh_chalisa__energy__p2of3.m4a",
+     "asset": "band-style__chalisa__ganesha__ganesh_chalisa__energy__p2of3.m4a",
+     "durationSec": 181.9,
+     "bytes": 3672784,
+     "sha256": "ff86435d5145fee3eea9493e4b9088431354a2fbc8db58b2ca78bae9afadab5e",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__chalisa__ganesha__ganesh_chalisa__energy__p2of3.m4a"
+    },
+    {
+     "part": 3,
+     "path": "band-style/chalisa/ganesha/ganesh_chalisa__energy__p3of3.m4a",
+     "asset": "band-style__chalisa__ganesha__ganesh_chalisa__energy__p3of3.m4a",
+     "durationSec": 168.8,
+     "bytes": 3396144,
+     "sha256": "76f72eff197805c722d70d1317c9422fdcf8f7e39ba02adcb34efa8607e59101",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__chalisa__ganesha__ganesh_chalisa__energy__p3of3.m4a"
+    }
+   ],
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "hanuman_chalisa__energy",
+   "title": {
+    "en": "Hanuman Chalisa",
+    "hi": "हनुमान चालीसा"
+   },
+   "type": "chalisa",
+   "group": "chalisa",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.512
+   },
+   "path": "band-style/chalisa/hanuman/hanuman_chalisa__energy",
+   "release": "audio-band-style",
+   "durationSec": 538.7,
+   "bytes": 10935554,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "band-style/chalisa/hanuman/hanuman_chalisa__energy__p1of3.m4a",
+     "asset": "band-style__chalisa__hanuman__hanuman_chalisa__energy__p1of3.m4a",
+     "durationSec": 177.2,
+     "bytes": 3613443,
+     "sha256": "eb865986e9fd272630de75742f6c47abe2fa32ded04658fc28a6b13b6d18bcf0",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__chalisa__hanuman__hanuman_chalisa__energy__p1of3.m4a"
+    },
+    {
+     "part": 2,
+     "path": "band-style/chalisa/hanuman/hanuman_chalisa__energy__p2of3.m4a",
+     "asset": "band-style__chalisa__hanuman__hanuman_chalisa__energy__p2of3.m4a",
+     "durationSec": 181.7,
+     "bytes": 3669577,
+     "sha256": "23129ece8c114ea2532cc2b121455b9d402affb3f50f907c3cf4b627dde96e7b",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__chalisa__hanuman__hanuman_chalisa__energy__p2of3.m4a"
+    },
+    {
+     "part": 3,
+     "path": "band-style/chalisa/hanuman/hanuman_chalisa__energy__p3of3.m4a",
+     "asset": "band-style__chalisa__hanuman__hanuman_chalisa__energy__p3of3.m4a",
+     "durationSec": 179.8,
+     "bytes": 3652534,
+     "sha256": "d3166128218938518c4fc66277a89e3d48cf46e252169138b5d9fd66b800a894",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__chalisa__hanuman__hanuman_chalisa__energy__p3of3.m4a"
+    }
+   ],
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "ins_durga_06_katyayani",
+   "title": {
+    "en": "Katyayani, the Warrior Daughter",
+    "hi": "कात्यायनी"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "band-style/instrumental/durga/ins_durga_06_katyayani.m4a",
+   "release": "audio-band-style",
+   "durationSec": 181.1,
+   "bytes": 3725098,
+   "sha256": "924c8dd00f04f9a9965ad61ce9cca001f1c337f29669dbec11a0f6c9064554a2",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__instrumental__durga__ins_durga_06_katyayani.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "ins_hanuman_03_great_leap",
+   "title": {
+    "en": "The Great Leap",
+    "hi": "महा-छलांग"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "band-style/instrumental/hanuman/ins_hanuman_03_great_leap.m4a",
+   "release": "audio-band-style",
+   "durationSec": 178.8,
+   "bytes": 3658782,
+   "sha256": "fbd6ffb07d355323191f9ad99ad786f3170d6719f501062d0b3b3cfe03b328c2",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__instrumental__hanuman__ins_hanuman_03_great_leap.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "ins_hanuman_05_dronagiri",
+   "title": {
+    "en": "The Healing Mountain",
+    "hi": "द्रोणगिरि"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "band-style/instrumental/hanuman/ins_hanuman_05_dronagiri.m4a",
+   "release": "audio-band-style",
+   "durationSec": 179.1,
+   "bytes": 3639444,
+   "sha256": "a6197c179842476b52f15afb80b64c6afd2eb8625f4538e1d8999dd19c547977",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__instrumental__hanuman__ins_hanuman_05_dronagiri.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "hare_krishna_mahamantra__energy",
+   "title": {
+    "en": "Hare Krishna Mahamantra",
+    "hi": "हरे कृष्ण महामंत्र"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.73
+   },
+   "path": "band-style/mantra/krishna/hare_krishna_mahamantra__energy.m4a",
+   "release": "audio-band-style",
+   "durationSec": 179.3,
+   "bytes": 3630020,
+   "sha256": "26181ad85c60467bcb333164c1112f05991100869fa0675ef4158067a4f1ad20",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__mantra__krishna__hare_krishna_mahamantra__energy.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "gayatri_mantra__energy",
+   "title": {
+    "en": "Gayatri Mantra",
+    "hi": "गायत्री मंत्र"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "la",
+    "prob": 0.451
+   },
+   "path": "band-style/mantra/surya/gayatri_mantra__energy.m4a",
+   "release": "audio-band-style",
+   "durationSec": 167.9,
+   "bytes": 3419084,
+   "sha256": "fa1e23e377ceeda93dbde860f99f9f06bcaa695f823276f1d3e03953e536ee17",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__mantra__surya__gayatri_mantra__energy.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
   {
    "id": "jai_ambe_gauri__calm",
    "title": {
@@ -1086,6 +1395,32 @@
    "tag": null
   },
   {
+   "id": "fest_amavasya__calm",
+   "title": {
+    "en": "One Lamp in the Dark",
+    "hi": "अँधेरे में एक दीया"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "kali",
+   "situation": "Amavasya, Shani Amavasya, Somvati Amavasya",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.512
+   },
+   "path": "festival/amavasya/fest_amavasya__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 177.5,
+   "bytes": 3624603,
+   "sha256": "22f79119c183f89baa62b08363594dc04feb5cfe60f23c7bed573bf9c25d351c",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__amavasya__fest_amavasya__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "fest_bhai_dooj__calm",
    "title": {
     "en": "The Tilak",
@@ -1294,6 +1629,32 @@
    "tag": null
   },
   {
+   "id": "fest_ekadashi__calm",
+   "title": {
+    "en": "Hari's Day",
+    "hi": "हरि का दिन"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "vishnu",
+   "situation": "Ekadashi vrat",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.4
+   },
+   "path": "festival/ekadashi/fest_ekadashi__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 179.5,
+   "bytes": 3655917,
+   "sha256": "d367ee5a23e805557cad2d071e010c800f0e69d556aff1fb941ebea1e456c2b5",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__ekadashi__fest_ekadashi__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "fest_ganesh_chaturthi__calm",
    "title": {
     "en": "Come Home, Bappa",
@@ -1445,6 +1806,32 @@
    "bytes": 3674412,
    "sha256": "2b6814a630128a43e77d430812fc2b1b2d98d6b948a17aa44a486ea2acabd9f7",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__janmashtami__fest_janmashtami__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_dev_deepawali__calm",
+   "title": {
+    "en": "The Gods Come Down to the Ghats",
+    "hi": "घाटों पे उतरे देवता"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "shiva",
+   "situation": "Kartik Purnima, Dev Deepawali, Tripurari Purnima",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.442
+   },
+   "path": "festival/kartik-purnima/fest_dev_deepawali__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 164.4,
+   "bytes": 3348406,
+   "sha256": "370caa4fe2abc48b45d898388d7f42a8fd0c6623a032c8553e19c436a1a213cb",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__kartik-purnima__fest_dev_deepawali__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -1606,6 +1993,58 @@
    "tag": null
   },
   {
+   "id": "fest_pradosh__calm",
+   "title": {
+    "en": "The Pradosh Hour",
+    "hi": "प्रदोष की बेला"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "shiva",
+   "situation": "Pradosh vrat, Som Pradosh, Shani Pradosh",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.461
+   },
+   "path": "festival/pradosh/fest_pradosh__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 180.4,
+   "bytes": 3678890,
+   "sha256": "4c0e85d8c5dc3e76429cbe52c95617faee62dd4694368c8a4b06b8db2b5c6c83",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__pradosh__fest_pradosh__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_purnima__calm",
+   "title": {
+    "en": "The Full Moon",
+    "hi": "पूनम का चंदा"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "vishnu",
+   "situation": "Purnima vrat, Satyanarayan katha",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "tr",
+    "prob": 0.25
+   },
+   "path": "festival/purnima/fest_purnima__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 182.7,
+   "bytes": 3675309,
+   "sha256": "24ba86775fd49b2a00b3a9f86c7b3d7caa75eb7344b881789293bed3fa58bc1e",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__purnima__fest_purnima__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "fest_raksha_bandhan__calm",
    "title": {
     "en": "One Thread, a Hundred Promises",
@@ -1653,6 +2092,32 @@
    "bytes": 3688708,
    "sha256": "855b68d38aa9d16c496a60d1252fbfbd0674f72ef9d4a637f20f57e05472cf4f",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__ram-navami__fest_ram_navami__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_sankashti__calm",
+   "title": {
+    "en": "When the Moon Rises",
+    "hi": "चंदा निकले, व्रत खुले"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "ganesha",
+   "situation": "Sankashti Chaturthi, Angarki Sankashti",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.402
+   },
+   "path": "festival/sankashti-chaturthi/fest_sankashti__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 176.8,
+   "bytes": 3621340,
+   "sha256": "26b8ea19ca34206b90bd4af20d712ed43248a0d70bfbf3c3844febf9f41b8ef1",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__sankashti-chaturthi__fest_sankashti__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
