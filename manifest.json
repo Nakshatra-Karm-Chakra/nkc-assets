@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T05:59:47.908Z",
- "count": 75,
+ "updatedAt": "2026-12-15T06:01:29.521Z",
+ "count": 90,
  "tracks": [
   {
    "id": "jai_ambe_gauri__calm",
@@ -128,6 +128,32 @@
    "tag": null
   },
   {
+   "id": "aarti_kunj_bihari__calm",
+   "title": {
+    "en": "Aarti Kunj Bihari Ki",
+    "hi": "आरती कुंजबिहारी की"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.341
+   },
+   "path": "aarti/krishna/aarti_kunj_bihari__calm.m4a",
+   "release": "audio-aarti",
+   "durationSec": 179.3,
+   "bytes": 3649749,
+   "sha256": "ee17c18466fc430e0e4a660d869fb4512fac4081739c58f48d69ab7a2d7fc531",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__krishna__aarti_kunj_bihari__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "om_jai_lakshmi_mata__calm",
    "title": {
     "en": "Om Jai Lakshmi Mata",
@@ -244,6 +270,84 @@
    "tag": null
   },
   {
+   "id": "maiya_mori_makhan__calm",
+   "title": {
+    "en": "Maiya Mori Main Nahi Makhan Khayo",
+    "hi": "मैया मोरी मैं नहिं माखन खायो"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.477
+   },
+   "path": "bhajan/krishna/maiya_mori_makhan__calm.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 157.4,
+   "bytes": 3187560,
+   "sha256": "addad72d8c6266867fbc2cf442989e15a0feb8dd2baaadd510ca850eb1b75456",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__maiya_mori_makhan__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "mere_to_giridhar_gopal__calm",
+   "title": {
+    "en": "Mere To Giridhar Gopal",
+    "hi": "मेरे तो गिरधर गोपाल, दूसरो न कोई"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.394
+   },
+   "path": "bhajan/krishna/mere_to_giridhar_gopal__calm.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 182,
+   "bytes": 3672935,
+   "sha256": "aa6b25674dacadc4c92fa7b1995decbbb132455abe521389c03b027c6601b566",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__mere_to_giridhar_gopal__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "payo_ji_maine_ram_ratan__calm",
+   "title": {
+    "en": "Payo Ji Maine Ram Ratan Dhan Payo",
+    "hi": "पायो जी मैंने राम रतन धन पायो"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.507
+   },
+   "path": "bhajan/krishna/payo_ji_maine_ram_ratan__calm.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 168.6,
+   "bytes": 3380088,
+   "sha256": "9f765e800fc70c9fe80e34ddbae7c8ece694de8594157485b310d89cd69a2c0b",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__payo_ji_maine_ram_ratan__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "shyam_rang_ranga__calm",
    "title": {
     "en": "Mann Shyam Rang Ranga",
@@ -291,6 +395,58 @@
    "bytes": 3673073,
    "sha256": "c05a30aef8e8de75dc9eedc00f8e6fbe6e92152dd43fae95808915ae4defc9dc",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__ram__aangan_aaye_raghurai__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "raghupati_raghav_dhun__calm",
+   "title": {
+    "en": "Raghupati Raghav Raja Ram (traditional dhun)",
+    "hi": "रघुपति राघव राजा राम (श्रीराम धुन)"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "ram",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.377
+   },
+   "path": "bhajan/ram/raghupati_raghav_dhun__calm.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 181.4,
+   "bytes": 3669064,
+   "sha256": "a6f02a757595bd17ca2ac757eceb58ead81c90880cfaa46172334366f91d980b",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__ram__raghupati_raghav_dhun__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shri_ramchandra_kripalu__calm",
+   "title": {
+    "en": "Shri Ramchandra Kripalu Bhaju Man",
+    "hi": "श्रीरामचन्द्र कृपालु भजु मन"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "ram",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.494
+   },
+   "path": "bhajan/ram/shri_ramchandra_kripalu__calm.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 179.7,
+   "bytes": 3682762,
+   "sha256": "c8629cd7772d8d1bf1e1d0502c8f54ebfbaf2b933c57f45471dbc6e1acd6eb13",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__ram__shri_ramchandra_kripalu__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -1473,6 +1629,84 @@
    "tag": null
   },
   {
+   "id": "hanuman_ashtak__energy",
+   "title": {
+    "en": "Sankat Mochan Hanuman Ashtak",
+    "hi": "संकटमोचन हनुमानाष्टक"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.458
+   },
+   "path": "stotra/hanuman/hanuman_ashtak__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 181.8,
+   "bytes": 3701862,
+   "sha256": "8d5184753bfb9611c46fe067b7f17f267e089afcc4f6f2ce0874c8d068868212",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__hanuman__hanuman_ashtak__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "hanuman_vandana__calm",
+   "title": {
+    "en": "Hanuman Vandana (Atulita Bala Dhamam)",
+    "hi": "हनुमान वन्दना (अतुलितबलधामं)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.421
+   },
+   "path": "stotra/hanuman/hanuman_vandana__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 182.5,
+   "bytes": 3684673,
+   "sha256": "db9960acf417f3be184d1201a23c11feb3c53f6a71ae430561137b1d29fb2dd7",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__hanuman__hanuman_vandana__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "hanuman_vandana__energy",
+   "title": {
+    "en": "Hanuman Vandana (Atulita Bala Dhamam)",
+    "hi": "हनुमान वन्दना (अतुलितबलधामं)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.661
+   },
+   "path": "stotra/hanuman/hanuman_vandana__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 181.2,
+   "bytes": 3684071,
+   "sha256": "e77f4799cdbeef2de1ebc1e72bef41bfd0578e9a28da90751d86471da579adc9",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__hanuman__hanuman_vandana__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "bhaja_govindam__calm",
    "title": {
     "en": "Bhaja Govindam",
@@ -1520,6 +1754,110 @@
    "bytes": 3703462,
    "sha256": "1d12c46d3afedcfe774e93d915f8eba7f35456d3fb537718c508ddadc5e50f9e",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__krishna__bhaja_govindam__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "krishnashtakam__calm",
+   "title": {
+    "en": "Krishnashtakam (Vasudeva Sutam Devam)",
+    "hi": "कृष्णाष्टकम् (वसुदेवसुतं देवं)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "ta",
+    "prob": 0.241
+   },
+   "path": "stotra/krishna/krishnashtakam__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 158.6,
+   "bytes": 3246118,
+   "sha256": "dd1c25c8106d81f6f58232595e71672d4d8e6a02d64e03683e8f3975956fa2fe",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__krishna__krishnashtakam__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "krishnashtakam__energy",
+   "title": {
+    "en": "Krishnashtakam (Vasudeva Sutam Devam)",
+    "hi": "कृष्णाष्टकम् (वसुदेवसुतं देवं)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.586
+   },
+   "path": "stotra/krishna/krishnashtakam__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 174.6,
+   "bytes": 3549675,
+   "sha256": "a3d6b9bc2d0d3bfde3e3e4fd805280d2d5489148adddc8f0924805f79e9b33c9",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__krishna__krishnashtakam__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "madhurashtakam__calm",
+   "title": {
+    "en": "Madhurashtakam",
+    "hi": "मधुराष्टकम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.35
+   },
+   "path": "stotra/krishna/madhurashtakam__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 180.8,
+   "bytes": 3671132,
+   "sha256": "e793de3cf07c4f96c8616d4919d0ae2903d516faf42f54f18ba48c751eaea56b",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__krishna__madhurashtakam__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "madhurashtakam__energy",
+   "title": {
+    "en": "Madhurashtakam",
+    "hi": "मधुराष्टकम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.487
+   },
+   "path": "stotra/krishna/madhurashtakam__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 181.2,
+   "bytes": 3701656,
+   "sha256": "62a565cf332ffbd501a09746fefb00416ba53f2ca58aeaac549a0c54e80ad34b",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__krishna__madhurashtakam__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -1662,6 +2000,58 @@
    "bytes": 3572172,
    "sha256": "aabc33b5617c57aaebeac78e05243b03c5365f2dbb9b7e1f6a1fffdfeb3e0193",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__navagraha__navagraha_stotra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ram_raksha_stotra_select__calm",
+   "title": {
+    "en": "Ram Raksha Stotra (selected verses)",
+    "hi": "रामरक्षा स्तोत्र (चयनित श्लोक)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "ram",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.286
+   },
+   "path": "stotra/ram/ram_raksha_stotra_select__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 179.1,
+   "bytes": 3647194,
+   "sha256": "c199cd329ae5f2864e526a25ef3460a19a328096985632bd54d52c7f82f22191",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__ram__ram_raksha_stotra_select__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ram_raksha_stotra_select__energy",
+   "title": {
+    "en": "Ram Raksha Stotra (selected verses)",
+    "hi": "रामरक्षा स्तोत्र (चयनित श्लोक)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "ram",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.779
+   },
+   "path": "stotra/ram/ram_raksha_stotra_select__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 175.3,
+   "bytes": 3546776,
+   "sha256": "abcdf3a7477e9f4ed37faf2d519da110580e265f0cf9af5b9f1e90f10db8fa71",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__ram__ram_raksha_stotra_select__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
