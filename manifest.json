@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:13:50.228Z",
- "count": 402,
+ "updatedAt": "2026-12-15T07:16:09.151Z",
+ "count": 404,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1930,6 +1930,32 @@
    "tag": null
   },
   {
+   "id": "raghupati_raghav_dhun__energy",
+   "title": {
+    "en": "Raghupati Raghav Raja Ram (traditional dhun)",
+    "hi": "रघुपति राघव राजा राम (श्रीराम धुन)"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "ram",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.54
+   },
+   "path": "bhajan/ram/raghupati_raghav_dhun__energy.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 172.2,
+   "bytes": 3530361,
+   "sha256": "2f717593f523c43b4196cbc3a1c8d3ebe48fdff685fb78b62cbdaf94b7d2832b",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__ram__raghupati_raghav_dhun__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "shri_ramchandra_kripalu__calm",
    "title": {
     "en": "Shri Ramchandra Kripalu Bhaju Man",
@@ -1951,6 +1977,32 @@
    "bytes": 3682762,
    "sha256": "c8629cd7772d8d1bf1e1d0502c8f54ebfbaf2b933c57f45471dbc6e1acd6eb13",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__ram__shri_ramchandra_kripalu__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shri_ramchandra_kripalu__energy",
+   "title": {
+    "en": "Shri Ramchandra Kripalu Bhaju Man",
+    "hi": "श्रीरामचन्द्र कृपालु भजु मन"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "ram",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "te",
+    "prob": 0.302
+   },
+   "path": "bhajan/ram/shri_ramchandra_kripalu__energy.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 179.1,
+   "bytes": 3661748,
+   "sha256": "f0d1a23afc61c2b5810d5f46ab55063e2f8d24a2211d766969842b1f9a78d360",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__ram__shri_ramchandra_kripalu__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
