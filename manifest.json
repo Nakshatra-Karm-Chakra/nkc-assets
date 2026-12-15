@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:03:05.694Z",
- "count": 105,
+ "updatedAt": "2026-12-15T06:04:54.087Z",
+ "count": 120,
  "tracks": [
   {
    "id": "jai_ambe_gauri__calm",
@@ -102,6 +102,32 @@
    "tag": null
   },
   {
+   "id": "om_jai_gange_mata__calm",
+   "title": {
+    "en": "Om Jai Gange Mata",
+    "hi": "ॐ जय गंगे माता (आरती)"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "ganga",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.287
+   },
+   "path": "aarti/ganga/om_jai_gange_mata__calm.m4a",
+   "release": "audio-aarti",
+   "durationSec": 178.8,
+   "bytes": 3653151,
+   "sha256": "047dac786639f77d4bac4787eb1519ea66f3e28ba4d167f057d3e53e581a60eb",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__ganga__om_jai_gange_mata__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "aarti_kije_hanuman_lala_ki__calm",
    "title": {
     "en": "Aarti Kije Hanuman Lala Ki",
@@ -180,6 +206,58 @@
    "tag": null
   },
   {
+   "id": "om_jai_saraswati_mata__calm",
+   "title": {
+    "en": "Om Jai Saraswati Mata",
+    "hi": "ॐ जय सरस्वती माता (आरती)"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "saraswati",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.471
+   },
+   "path": "aarti/saraswati/om_jai_saraswati_mata__calm.m4a",
+   "release": "audio-aarti",
+   "durationSec": 181.8,
+   "bytes": 3682292,
+   "sha256": "6b70ba5f012462c52500b4ff40930cf217fa93c26fe6097e657b8d8a340d0481",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__saraswati__om_jai_saraswati_mata__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shani_aarti__calm",
+   "title": {
+    "en": "Shani Dev Aarti: Jai Jai Shri Shanidev",
+    "hi": "शनिदेव आरती: जय जय श्री शनिदेव"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.418
+   },
+   "path": "aarti/shani/shani_aarti__calm.m4a",
+   "release": "audio-aarti",
+   "durationSec": 173.8,
+   "bytes": 3547174,
+   "sha256": "d4e9006942699f6f7feb02ab940cb4d94e5a2fa4c4ee4a78f7e52d87936a6a5b",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__shani__shani_aarti__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "om_jai_shiv_omkara__calm",
    "title": {
     "en": "Om Jai Shiv Omkara",
@@ -221,6 +299,58 @@
      "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__shiva__om_jai_shiv_omkara__calm__p2of2.m4a"
     }
    ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "surya_aarti_kashyap_nandan__calm",
+   "title": {
+    "en": "Surya Aarti: Jai Kashyap Nandan",
+    "hi": "सूर्य आरती: जय कश्यप नन्दन"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.387
+   },
+   "path": "aarti/surya/surya_aarti_kashyap_nandan__calm.m4a",
+   "release": "audio-aarti",
+   "durationSec": 161.7,
+   "bytes": 3299899,
+   "sha256": "2b4145e5f57310d8b1cdd6eb6b8b4961b131b4f451571fc111e676ee71931c11",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__surya__surya_aarti_kashyap_nandan__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "tulsi_vandana_aarti__calm",
+   "title": {
+    "en": "Tulsi Vandana and Aarti",
+    "hi": "तुलसी वन्दना और आरती (जय जय तुलसी माता)"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "tulsi",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.5
+   },
+   "path": "aarti/tulsi/tulsi_vandana_aarti__calm.m4a",
+   "release": "audio-aarti",
+   "durationSec": 159.3,
+   "bytes": 3247543,
+   "sha256": "97401e3e92fe70271a56541529e5232b1a4a9c834a58c0f63f6e179d174191b6",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__tulsi__tulsi_vandana_aarti__calm.m4a",
+   "parts": null,
    "tier": "main",
    "tag": null
   },
@@ -930,6 +1060,29 @@
    "tag": null
   },
   {
+   "id": "ins_ram_01_ayodhya_wakes",
+   "title": {
+    "en": "Ayodhya Wakes",
+    "hi": "जागी अयोध्या"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "ram",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/ram/ins_ram_01_ayodhya_wakes.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 155.7,
+   "bytes": 3176248,
+   "sha256": "a5cb68b484a4c21bb4211b419b22ae197dcbbf15c62d360947680e67994610dc",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__ram__ins_ram_01_ayodhya_wakes.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "om_dum_durgayai_namah__calm",
    "title": {
     "en": "Om Dum Durgayai Namah",
@@ -1629,6 +1782,32 @@
    "tag": null
   },
   {
+   "id": "argala_stotram_select__energy",
+   "title": {
+    "en": "Argala Stotram (selected verses)",
+    "hi": "अर्गला स्तोत्रम् (चयनित श्लोक)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.601
+   },
+   "path": "stotra/durga/argala_stotram_select__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 161.5,
+   "bytes": 3280906,
+   "sha256": "96d779120abe5a1d7ac4cfafb2702e43abb5387ecd46933ab20acc27ab544f66",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__durga__argala_stotram_select__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "mahishasura_mardini_stotram__calm",
    "title": {
     "en": "Aigiri Nandini (Mahishasura Mardini Stotram)",
@@ -1832,6 +2011,58 @@
    "bytes": 3405296,
    "sha256": "48b0942d04b67efb71672ee2191d3c4ee0383b34e323aa6ff56e11263b052c79",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__ganesha__sankat_nashan_ganesh_stotra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "guru_stotram__calm",
+   "title": {
+    "en": "Guru Stotram (Guru Gita, selected)",
+    "hi": "गुरु स्तोत्रम् (गुरु गीता, चयनित)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "guru",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.365
+   },
+   "path": "stotra/guru/guru_stotram__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 181.7,
+   "bytes": 3677599,
+   "sha256": "f4c467b13bb6c1e504a70aab828e507566d35c4df9ee375fb1640ee204e50a95",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__guru__guru_stotram__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "guru_stotram__energy",
+   "title": {
+    "en": "Guru Stotram (Guru Gita, selected)",
+    "hi": "गुरु स्तोत्रम् (गुरु गीता, चयनित)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "guru",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.302
+   },
+   "path": "stotra/guru/guru_stotram__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 182.5,
+   "bytes": 3700298,
+   "sha256": "e25cb91efc71a9ebac17e185ab985e66e187b5267ee04ccc544dc6adc43502fa",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__guru__guru_stotram__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -2097,6 +2328,110 @@
    "tag": null
   },
   {
+   "id": "kanakadhara_stotram_select__calm",
+   "title": {
+    "en": "Kanakadhara Stotram (selected verses)",
+    "hi": "कनकधारा स्तोत्रम् (चयनित श्लोक)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.239
+   },
+   "path": "stotra/lakshmi/kanakadhara_stotram_select__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 168.1,
+   "bytes": 3393289,
+   "sha256": "c336ea4f26dd83c685e20acdb4f2989f2ba965f6d0c2f74fbf32b49c6b95d9e0",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__lakshmi__kanakadhara_stotram_select__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "kanakadhara_stotram_select__energy",
+   "title": {
+    "en": "Kanakadhara Stotram (selected verses)",
+    "hi": "कनकधारा स्तोत्रम् (चयनित श्लोक)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "te",
+    "prob": 0.421
+   },
+   "path": "stotra/lakshmi/kanakadhara_stotram_select__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 175.2,
+   "bytes": 3589533,
+   "sha256": "19fdc107b690fac5f361ab2432bfb08f4694b75e05665fa14336a04cf1acf044",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__lakshmi__kanakadhara_stotram_select__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "mahalakshmi_ashtakam__calm",
+   "title": {
+    "en": "Mahalakshmi Ashtakam (Namastestu Mahamaye)",
+    "hi": "महालक्ष्म्यष्टकम् (नमस्तेऽस्तु महामाये)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.388
+   },
+   "path": "stotra/lakshmi/mahalakshmi_ashtakam__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 182.3,
+   "bytes": 3677689,
+   "sha256": "a8c0efd2d6ee80688bdbfeeb4c2cedb3968c2390d358e7820dc81d8be3998fa5",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__lakshmi__mahalakshmi_ashtakam__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "mahalakshmi_ashtakam__energy",
+   "title": {
+    "en": "Mahalakshmi Ashtakam (Namastestu Mahamaye)",
+    "hi": "महालक्ष्म्यष्टकम् (नमस्तेऽस्तु महामाये)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.328
+   },
+   "path": "stotra/lakshmi/mahalakshmi_ashtakam__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 180.7,
+   "bytes": 3692043,
+   "sha256": "fb4c225f4d34486e2f9d743f3eaa87f57b5ab3f0c89ec74d799f881b01d3891c",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__lakshmi__mahalakshmi_ashtakam__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "shri_suktam__calm",
    "title": {
     "en": "Shri Suktam",
@@ -2286,6 +2621,58 @@
    "bytes": 3546776,
    "sha256": "abcdf3a7477e9f4ed37faf2d519da110580e265f0cf9af5b9f1e90f10db8fa71",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__ram__ram_raksha_stotra_select__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ya_kundendu_saraswati_vandana__calm",
+   "title": {
+    "en": "Ya Kundendu: Saraswati Vandana",
+    "hi": "या कुन्देन्दु: सरस्वती वन्दना"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "saraswati",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "te",
+    "prob": 0.39
+   },
+   "path": "stotra/saraswati/ya_kundendu_saraswati_vandana__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 157.5,
+   "bytes": 3229102,
+   "sha256": "3b353ee3ca059d2069b891668aaa196bd4fc7c11ffaf8326cd260786244b74cc",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__saraswati__ya_kundendu_saraswati_vandana__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ya_kundendu_saraswati_vandana__energy",
+   "title": {
+    "en": "Ya Kundendu: Saraswati Vandana",
+    "hi": "या कुन्देन्दु: सरस्वती वन्दना"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "saraswati",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.657
+   },
+   "path": "stotra/saraswati/ya_kundendu_saraswati_vandana__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 182.5,
+   "bytes": 3700409,
+   "sha256": "2e96dc3d54833804d4a7412fb4378fcd8048927a401d48253ce69eef78be78ec",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__saraswati__ya_kundendu_saraswati_vandana__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
