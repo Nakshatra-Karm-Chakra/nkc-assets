@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:22:20.582Z",
- "count": 270,
+ "updatedAt": "2026-12-15T06:24:02.836Z",
+ "count": 285,
  "tracks": [
   {
    "id": "jai_ambe_gauri__calm",
@@ -1290,6 +1290,29 @@
    "tag": null
   },
   {
+   "id": "rahu_meditation",
+   "title": {
+    "en": "Rahu Dhyan · Through the Mist",
+    "hi": "राहु ध्यान"
+   },
+   "type": "instrumental*",
+   "group": "instrumental",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/durga/rahu_meditation.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 175.6,
+   "bytes": 3588460,
+   "sha256": "c7bc1a70a8c9855a8155770dee23b79304720872df416ca6e2435b5459d7d434",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__durga__rahu_meditation.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "budh_meditation",
    "title": {
     "en": "Budh Dhyan · Clear Mind",
@@ -1492,6 +1515,29 @@
    "bytes": 3631403,
    "sha256": "391bb3ed9af6b99305150df251a0d7181412889fbb4cc0369e507c311a76a3b7",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__ganesha__ins_study_06_deep_work.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ketu_meditation",
+   "title": {
+    "en": "Ketu Dhyan · Inner Silence",
+    "hi": "केतु ध्यान"
+   },
+   "type": "instrumental*",
+   "group": "instrumental",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/ganesha/ketu_meditation.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 175.4,
+   "bytes": 3579520,
+   "sha256": "92e04f93fc8f7d2f52762ec764a5a29d5d0038f27c5e096dd0cec2a2933e345c",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__ganesha__ketu_meditation.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -2412,6 +2458,29 @@
    "bytes": 3592657,
    "sha256": "913045f18d892d6602b366d32cb85d525ff8a273f38587735e63f3d14193b7df",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__saraswati__ins_study_05_lamp_desk.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shani_meditation",
+   "title": {
+    "en": "Shani Dhyan · Patience",
+    "hi": "शनि ध्यान"
+   },
+   "type": "instrumental*",
+   "group": "instrumental",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/shani/shani_meditation.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 172.1,
+   "bytes": 3517757,
+   "sha256": "52b0eb8070fc00a0c7449fd9ee169d8a211c502a487fd9389d673e5cd0407797",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__shani__shani_meditation.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -4530,6 +4599,84 @@
    "tag": null
   },
   {
+   "id": "ketu_beej_mantra",
+   "title": {
+    "en": "Ketu Beej Mantra",
+    "hi": "केतु बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "loop",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "en",
+    "prob": 0.343
+   },
+   "path": "planets/ketu/ketu_beej_mantra.m4a",
+   "release": "audio-planets",
+   "durationSec": 170.6,
+   "bytes": 3473545,
+   "sha256": "56ed425cad537d6d7c55a6ce62dc6729558701331fcbe0fc96b23fa5f7af90b2",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__ketu__ketu_beej_mantra.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ketu_bhajan_bheetar_ka_diya__calm",
+   "title": {
+    "en": "Bheetar Ka Diya",
+    "hi": "भीतर का दीया"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.563
+   },
+   "path": "planets/ketu/ketu_bhajan_bheetar_ka_diya__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 177,
+   "bytes": 3620485,
+   "sha256": "8391f2f5045b3fa0f80f2e66bb73133f81382c8e90917f081b0c36f1ebe10460",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__ketu__ketu_bhajan_bheetar_ka_diya__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ketu_graha_vandana__calm",
+   "title": {
+    "en": "Ketu Graha Vandana",
+    "hi": "केतु ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "en",
+    "prob": 0.374
+   },
+   "path": "planets/ketu/ketu_graha_vandana__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 174.3,
+   "bytes": 3531225,
+   "sha256": "307a6ef986d0b87413e9f283f76b7fb8ae4063d33c2cae6ca8830347411fb463",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__ketu__ketu_graha_vandana__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "mangal_beej_mantra",
    "title": {
     "en": "Mangal Beej Mantra",
@@ -4660,6 +4807,32 @@
    "tag": null
   },
   {
+   "id": "mangal_vivah_samay_par_khilta__calm",
+   "title": {
+    "en": "Har Phool Samay Par Khilta Hai",
+    "hi": "हर फूल समय पर खिलता है"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.724
+   },
+   "path": "planets/mangal/mangal_vivah_samay_par_khilta__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 178.4,
+   "bytes": 3656709,
+   "sha256": "90d7f61ec507ba1582965a00679f1ba8fc1d05285fa4d4467e5303fb96ba4d91",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__mangal__mangal_vivah_samay_par_khilta__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "wk_tue_jai_bajrangi_mangal_kar_do__calm",
    "title": {
     "en": "Jai Bajrangi, Mangal Kar Do · Tuesday song",
@@ -4738,6 +4911,136 @@
    "tag": null
   },
   {
+   "id": "rahu_beej_mantra",
+   "title": {
+    "en": "Rahu Beej Mantra",
+    "hi": "राहु बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "loop",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.681
+   },
+   "path": "planets/rahu/rahu_beej_mantra.m4a",
+   "release": "audio-planets",
+   "durationSec": 181.2,
+   "bytes": 3682344,
+   "sha256": "2e2693b6d417fdc1fa018124bce066854acd901ca8dbdb4eaa337ba5ff2e2ba8",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__rahu__rahu_beej_mantra.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "rahu_bhajan_chhaya_se_ujala__calm",
+   "title": {
+    "en": "Chhaya Se Ujala",
+    "hi": "छाया से उजाला"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.662
+   },
+   "path": "planets/rahu/rahu_bhajan_chhaya_se_ujala__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 180.6,
+   "bytes": 3697568,
+   "sha256": "e65eaff71d183977349fa72f1e2d6816edbd4f43a7a911ddfd6250ab9cdad41c",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__rahu__rahu_bhajan_chhaya_se_ujala__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "rahu_graha_vandana__calm",
+   "title": {
+    "en": "Rahu Graha Vandana",
+    "hi": "राहु ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.377
+   },
+   "path": "planets/rahu/rahu_graha_vandana__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 177.6,
+   "bytes": 3616469,
+   "sha256": "21e255a66762cb22bcbe544c1247f53fbeeed4f7596a1303019eb9ddc6d8035a",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__rahu__rahu_graha_vandana__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "dhaiya_bajrang_shani_dhun__calm",
+   "title": {
+    "en": "Bajrang Bali, Shanidev · Dhaiya dhun",
+    "hi": "बजरंग बली, शनिदेव धुन"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.473
+   },
+   "path": "planets/shani/dhaiya_bajrang_shani_dhun__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 174.5,
+   "bytes": 3547736,
+   "sha256": "9e679fc19dd1efd08f57932836cb2c6d99845531646f933b66ff1fcde643e9a7",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shani__dhaiya_bajrang_shani_dhun__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "sade_sati_dheere_saath__calm",
+   "title": {
+    "en": "Dheere Dheere, Saath Saath · a Sade Sati song",
+    "hi": "धीरे-धीरे, साथ-साथ"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.581
+   },
+   "path": "planets/shani/sade_sati_dheere_saath__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 178.8,
+   "bytes": 3638705,
+   "sha256": "8d69a4feaf7102a203eb8bf66c9de7d37e7adb92c319a1f1e680757ba1d81ae6",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shani__sade_sati_dheere_saath__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "shani_beej_mantra",
    "title": {
     "en": "Shani Beej Mantra",
@@ -4759,6 +5062,84 @@
    "bytes": 2457989,
    "sha256": "8828bdfcc79465d8a163b47a02785083ade86def6162b4bba31e8b6c55a01d94",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shani__shani_beej_mantra.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shani_beej_mantra__energy",
+   "title": {
+    "en": "Shani Beej Mantra",
+    "hi": "शनि बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "te",
+    "prob": 0.356
+   },
+   "path": "planets/shani/shani_beej_mantra__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 180.7,
+   "bytes": 3674615,
+   "sha256": "47f3ffc3492a838fb2e93c39c5c5781731d1669f1849df974d9d86d330202e1b",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shani__shani_beej_mantra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shani_bhajan_shanaih_shanaih__calm",
+   "title": {
+    "en": "Shanaih Shanaih, Shanidev",
+    "hi": "शनैः शनैः, शनिदेव"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.631
+   },
+   "path": "planets/shani/shani_bhajan_shanaih_shanaih__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 158.4,
+   "bytes": 3234378,
+   "sha256": "0d2a4e479aaff2929c80d6041119a881b04be5e0a3e88f69f41729ed2fee7d20",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shani__shani_bhajan_shanaih_shanaih__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shani_graha_vandana__calm",
+   "title": {
+    "en": "Shani Graha Vandana",
+    "hi": "शनि ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.468
+   },
+   "path": "planets/shani/shani_graha_vandana__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 176.9,
+   "bytes": 3595296,
+   "sha256": "943d5fbfde03be11fcc93102015c18e38f0e9d0059f4766322644fc3575b5d8a",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shani__shani_graha_vandana__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
