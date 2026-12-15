@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:35:55.711Z",
- "count": 413,
+ "updatedAt": "2026-12-15T07:38:04.045Z",
+ "count": 415,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1360,6 +1360,32 @@
    "tag": null
   },
   {
+   "id": "om_jai_saraswati_mata__energy",
+   "title": {
+    "en": "Om Jai Saraswati Mata",
+    "hi": "ॐ जय सरस्वती माता (आरती)"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "saraswati",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.549
+   },
+   "path": "aarti/saraswati/om_jai_saraswati_mata__energy.m4a",
+   "release": "audio-aarti",
+   "durationSec": 180.7,
+   "bytes": 3693188,
+   "sha256": "26a40802763ba7a4a30532df277208f5f11a92b2d8b12a70f054b70123a7fa71",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__saraswati__om_jai_saraswati_mata__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "shani_aarti__calm",
    "title": {
     "en": "Shani Dev Aarti: Jai Jai Shri Shanidev",
@@ -2315,6 +2341,32 @@
    "bytes": 3352633,
    "sha256": "4974fb232cf6866d9ebdbe36a1bf5f1c8ed0955822dc77c378fbb22d3e281e40",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__venkateswara__govinda_namalu__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "govinda_namalu__energy",
+   "title": {
+    "en": "Govinda Namalu (Srinivasa Govinda)",
+    "hi": "गोविन्द नामालु (श्रीनिवासा गोविन्दा)"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "venkateswara",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "te",
+    "prob": 0.343
+   },
+   "path": "bhajan/venkateswara/govinda_namalu__energy.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 174.4,
+   "bytes": 3564866,
+   "sha256": "febf3a4d3506738a9d0c00fd9b6bdce271003aba9ea006663eec29d136d38ffd",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__venkateswara__govinda_namalu__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
