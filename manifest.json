@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T08:00:32.150Z",
- "count": 427,
+ "updatedAt": "2026-12-15T08:02:46.878Z",
+ "count": 428,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -7798,6 +7798,32 @@
    "bytes": 3533727,
    "sha256": "06ffd7ad02f1abd673e6482f87fbd3fc2eace23106898b4c1788c8be386144c4",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__chandra__chandra_bhajan_sheetal_chanda__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "chandra_bhajan_sheetal_chanda__energy",
+   "title": {
+    "en": "Chanda Re, Sheetal Chanda",
+    "hi": "चंदा रे, शीतल चंदा"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.687
+   },
+   "path": "planets/chandra/chandra_bhajan_sheetal_chanda__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 180.6,
+   "bytes": 3691805,
+   "sha256": "0f8f2094aba0ad08eb9105248193de29d46ea034e781fcfd204dcf3ad80ac374",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__chandra__chandra_bhajan_sheetal_chanda__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
