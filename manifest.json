@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:17:17.100Z",
- "count": 225,
+ "updatedAt": "2026-12-15T06:18:58.878Z",
+ "count": 240,
  "tracks": [
   {
    "id": "jai_ambe_gauri__calm",
@@ -2946,6 +2946,29 @@
    "tag": null
   },
   {
+   "id": "surya_meditation",
+   "title": {
+    "en": "Surya Dhyan · Sunrise Meditation",
+    "hi": "सूर्य ध्यान"
+   },
+   "type": "instrumental*",
+   "group": "instrumental",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/surya/surya_meditation.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 177.7,
+   "bytes": 3650248,
+   "sha256": "474c35f3e7e11c5d8e1768bf2368a9281d8a0ca1fc8c1eadd143733f55c4650e",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__surya__surya_meditation.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "ins_brahma_02_tulsi_dew",
    "title": {
     "en": "Dew on the Tulsi",
@@ -3846,6 +3869,32 @@
    "tag": null
   },
   {
+   "id": "chandra_beej_mantra",
+   "title": {
+    "en": "Chandra Beej Mantra",
+    "hi": "चन्द्र बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "loop",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.537
+   },
+   "path": "planets/chandra/chandra_beej_mantra.m4a",
+   "release": "audio-planets",
+   "durationSec": 119.3,
+   "bytes": 2434489,
+   "sha256": "986a3bf3d2613a74f56999e2dcce67f921774eaa6010fd65127fe4d6b39221d9",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__chandra__chandra_beej_mantra.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "wk_mon_hey_shashishekhar__calm",
    "title": {
     "en": "Hey Shashishekhar · Monday song",
@@ -3924,6 +3973,32 @@
    "tag": null
   },
   {
+   "id": "wk_thu_gyan_ka_deepak__calm",
+   "title": {
+    "en": "Gyan Ka Deepak · Thursday song",
+    "hi": "ज्ञान का दीपक"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.628
+   },
+   "path": "planets/guru/wk_thu_gyan_ka_deepak__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 182.3,
+   "bytes": 3680588,
+   "sha256": "e16330fd3c406a04c7c4be804dd715d05c08ab4ebdb506229c6380d99b6a9d0b",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__guru__wk_thu_gyan_ka_deepak__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "wk_thu_om_namo_narayanaya",
    "title": {
     "en": "Om Namo Narayanaya · Thursday japa",
@@ -3945,6 +4020,32 @@
    "bytes": 3677056,
    "sha256": "ca6d9faf26e6dc254cda33148acbc2cc54717c666d6fe9f7fc677d1bebd87112",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__guru__wk_thu_om_namo_narayanaya.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "wk_thu_om_namo_narayanaya__energy",
+   "title": {
+    "en": "Om Namo Narayanaya · Thursday japa",
+    "hi": "ॐ नमो नारायणाय"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "ta",
+    "prob": 0.336
+   },
+   "path": "planets/guru/wk_thu_om_namo_narayanaya__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 170.3,
+   "bytes": 3339751,
+   "sha256": "50b81157c7999e444586de25f152934f00d2a81bcc11e2620c173280e1ebe451",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__guru__wk_thu_om_namo_narayanaya__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -4023,6 +4124,292 @@
    "bytes": 3061888,
    "sha256": "b4683d7e215eeac8aaa1415bdc020dcd381815e7c3f39e95004677eac368d585",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__mangal__wk_tue_om_ham_hanumate_namah__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "wk_sat_om_shri_hanumate_namah",
+   "title": {
+    "en": "Om Shri Hanumate Namah · Saturday japa",
+    "hi": "ॐ श्री हनुमते नमः"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "loop",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "en",
+    "prob": 0.529
+   },
+   "path": "planets/shani/wk_sat_om_shri_hanumate_namah.m4a",
+   "release": "audio-planets",
+   "durationSec": 166.3,
+   "bytes": 3376982,
+   "sha256": "163bc458d0ce2c0725a2bcb621118127f847923c2ba28d2f68c1b0470a0ba0c1",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shani__wk_sat_om_shri_hanumate_namah.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "wk_sat_om_shri_hanumate_namah__energy",
+   "title": {
+    "en": "Om Shri Hanumate Namah · Saturday japa",
+    "hi": "ॐ श्री हनुमते नमः"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.324
+   },
+   "path": "planets/shani/wk_sat_om_shri_hanumate_namah__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 174.7,
+   "bytes": 3559161,
+   "sha256": "e50a01c8edebff9f43378ea0f7ded37e3c6463443c74565a932c033912f34020",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shani__wk_sat_om_shri_hanumate_namah__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "wk_sat_shanidev_bajrangi__calm",
+   "title": {
+    "en": "Jai Shanidev, Jai Bajrangi · Saturday song",
+    "hi": "जय शनिदेव, जय बजरंगी"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.644
+   },
+   "path": "planets/shani/wk_sat_shanidev_bajrangi__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 179.4,
+   "bytes": 3665941,
+   "sha256": "42c082f84a006637b8bf29394b079a65dfb628da3544ca9ba03363d7088996fc",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shani__wk_sat_shanidev_bajrangi__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "wk_fri_deep_jale_ghar_aangan__calm",
+   "title": {
+    "en": "Deep Jale, Ghar Aangan Mahke · Friday song",
+    "hi": "दीप जले, घर-आँगन महके"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.672
+   },
+   "path": "planets/shukra/wk_fri_deep_jale_ghar_aangan__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 178,
+   "bytes": 3638243,
+   "sha256": "6079e06f79b0cd84c5e85a7a24126ef4ff3d4835aeb48e618ef4ad5d33cf232a",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shukra__wk_fri_deep_jale_ghar_aangan__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "wk_fri_navarna_mantra",
+   "title": {
+    "en": "Navarna Mantra · Friday japa",
+    "hi": "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "loop",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "en",
+    "prob": 0.537
+   },
+   "path": "planets/shukra/wk_fri_navarna_mantra.m4a",
+   "release": "audio-planets",
+   "durationSec": 105.6,
+   "bytes": 2114048,
+   "sha256": "a06bd5c067ddcc5311a84284f56d1a34e115f2de2f66c27464a7216f7ca296b6",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shukra__wk_fri_navarna_mantra.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "wk_fri_navarna_mantra__energy",
+   "title": {
+    "en": "Navarna Mantra · Friday japa",
+    "hi": "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.28
+   },
+   "path": "planets/shukra/wk_fri_navarna_mantra__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 178.2,
+   "bytes": 3631188,
+   "sha256": "9b21568030c0c925d8baa4a151c7c17f8bc917b95e3f8518825eaa38cd699838",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shukra__wk_fri_navarna_mantra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "surya_beej_mantra",
+   "title": {
+    "en": "Surya Beej Mantra",
+    "hi": "सूर्य बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "loop",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.266
+   },
+   "path": "planets/surya/surya_beej_mantra.m4a",
+   "release": "audio-planets",
+   "durationSec": 176.5,
+   "bytes": 3554796,
+   "sha256": "72df01df0134336bae834d7c5fae8750298b4f4b3aa784f42b7263e53d3069e8",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__surya__surya_beej_mantra.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "surya_beej_mantra__energy",
+   "title": {
+    "en": "Surya Beej Mantra",
+    "hi": "सूर्य बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "en",
+    "prob": 0.342
+   },
+   "path": "planets/surya/surya_beej_mantra__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 182.2,
+   "bytes": 3686207,
+   "sha256": "98e75bc759aa9232e3a3d592a52f0549ba788aa19292fe95f8461eb111e90f56",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__surya__surya_beej_mantra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "surya_bhajan_uth_ja_man__calm",
+   "title": {
+    "en": "Uth Ja Mere Man, Suraj Aaya",
+    "hi": "उठ जा मेरे मन, सूरज आया"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.497
+   },
+   "path": "planets/surya/surya_bhajan_uth_ja_man__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 182.2,
+   "bytes": 3672968,
+   "sha256": "2c9b3937e2e3216f36e125ffd216eebebaa94d5c3115dd734cb438611c43203c",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__surya__surya_bhajan_uth_ja_man__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "surya_graha_vandana__calm",
+   "title": {
+    "en": "Surya Graha Vandana",
+    "hi": "सूर्य ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.47
+   },
+   "path": "planets/surya/surya_graha_vandana__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 180,
+   "bytes": 3685641,
+   "sha256": "b3e44abb0b336dcaeb59238c4e5dddeb7074e05eb2696fd15cae9922a0aaf748",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__surya__surya_graha_vandana__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "surya_graha_vandana__energy",
+   "title": {
+    "en": "Surya Graha Vandana",
+    "hi": "सूर्य ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.499
+   },
+   "path": "planets/surya/surya_graha_vandana__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 179,
+   "bytes": 3669891,
+   "sha256": "0cc25efe1d4b037228d4bdeca6436761c68ecf351a77ec09d0f3d4acd58649e9",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__surya__surya_graha_vandana__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
