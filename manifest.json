@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:16:09.151Z",
- "count": 404,
+ "updatedAt": "2026-12-15T07:18:28.591Z",
+ "count": 405,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1743,6 +1743,32 @@
    "bytes": 3380088,
    "sha256": "9f765e800fc70c9fe80e34ddbae7c8ece694de8594157485b310d89cd69a2c0b",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__payo_ji_maine_ram_ratan__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "payo_ji_maine_ram_ratan__energy",
+   "title": {
+    "en": "Payo Ji Maine Ram Ratan Dhan Payo",
+    "hi": "पायो जी मैंने राम रतन धन पायो"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.646
+   },
+   "path": "bhajan/krishna/payo_ji_maine_ram_ratan__energy.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 164.5,
+   "bytes": 3356657,
+   "sha256": "dcd39738ae65e35c1cda0253a0534817edbddb586890bf8dfb439440e8e33e58",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__payo_ji_maine_ram_ratan__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
