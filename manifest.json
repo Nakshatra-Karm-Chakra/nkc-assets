@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:46:08.042Z",
- "count": 392,
+ "updatedAt": "2026-12-15T06:50:22.427Z",
+ "count": 393,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1024,6 +1024,32 @@
    "bytes": 3660955,
    "sha256": "603e34615271e54dc1e156c24b244af2b36fc63723774062d2d5b0de53e947b6",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__ganesha__jai_ganesh_deva__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "jai_ganesh_deva__energy",
+   "title": {
+    "en": "Jai Ganesh Deva",
+    "hi": "जय गणेश देवा"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.689
+   },
+   "path": "aarti/ganesha/jai_ganesh_deva__energy.m4a",
+   "release": "audio-aarti",
+   "durationSec": 171.8,
+   "bytes": 3500315,
+   "sha256": "1becdce78a2d2ee3da7f2d5e5f3dfbc5914c7e5df000e2a194228b5b5b75a7d0",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__ganesha__jai_ganesh_deva__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
