@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:38:04.045Z",
- "count": 415,
+ "updatedAt": "2026-12-15T07:40:22.920Z",
+ "count": 416,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1523,6 +1523,32 @@
    "bytes": 3299899,
    "sha256": "2b4145e5f57310d8b1cdd6eb6b8b4961b131b4f451571fc111e676ee71931c11",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__surya__surya_aarti_kashyap_nandan__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "surya_aarti_kashyap_nandan__energy",
+   "title": {
+    "en": "Surya Aarti: Jai Kashyap Nandan",
+    "hi": "सूर्य आरती: जय कश्यप नन्दन"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.359
+   },
+   "path": "aarti/surya/surya_aarti_kashyap_nandan__energy.m4a",
+   "release": "audio-aarti",
+   "durationSec": 182.1,
+   "bytes": 3695737,
+   "sha256": "2cd8234a71fc8de8ac4a9b85ace0ef8a5084e6d1e6c686c6cfda863793a7c49c",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__surya__surya_aarti_kashyap_nandan__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
