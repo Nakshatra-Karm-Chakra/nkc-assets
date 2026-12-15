@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:29:05.271Z",
- "count": 330,
+ "updatedAt": "2026-12-15T06:30:42.850Z",
+ "count": 345,
  "tracks": [
   {
    "id": "jai_ambe_gauri__calm",
@@ -1086,6 +1086,32 @@
    "tag": null
   },
   {
+   "id": "fest_bhai_dooj__calm",
+   "title": {
+    "en": "The Tilak",
+    "hi": "टीका लगा के"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "yamuna",
+   "situation": "Bhai Dooj, Bhau Beej, Bhai Phonta, Chitragupta Puja",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.781
+   },
+   "path": "festival/bhai-dooj/fest_bhai_dooj__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 158.9,
+   "bytes": 3231247,
+   "sha256": "f5082cc03f9a1ff3b9c22284aad6796a1b96f6d1ef8cf096af9a07ff66820546",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__bhai-dooj__fest_bhai_dooj__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "fest_chaitra_navratri__calm",
    "title": {
     "en": "Nine Days, Nine Lamps",
@@ -1107,6 +1133,214 @@
    "bytes": 3341530,
    "sha256": "5426da6a5eb5ea608a6c582727618374ea7b1a2809edc82d6b46d72d1c17e062",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__chaitra-navratri__fest_chaitra_navratri__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_chhath__calm",
+   "title": {
+    "en": "An Offering at the Ghat",
+    "hi": "अरघ दीं सुरुज देव"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "surya",
+   "situation": "Chhath Puja",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.535
+   },
+   "path": "festival/chhath-puja/fest_chhath__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 181.4,
+   "bytes": 3667458,
+   "sha256": "7b4a8424cc8c6a91b1ddabd07a027b19df2dec0203edf6e02dafa6c462b11899",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__chhath-puja__fest_chhath__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_dev_uthani_tulsi_vivah__calm",
+   "title": {
+    "en": "Wake, Narayan",
+    "hi": "जागो नारायण"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "vishnu",
+   "situation": "Dev Uthani Ekadashi, Prabodhini Ekadashi, Tulsi Vivah",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.558
+   },
+   "path": "festival/dev-uthani-ekadashi/fest_dev_uthani_tulsi_vivah__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 167.2,
+   "bytes": 3390457,
+   "sha256": "f65fb5a5a0d79f78c1b4f887340d0c3830b7ef9c3fda732e8f740a28ebc23519",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__dev-uthani-ekadashi__fest_dev_uthani_tulsi_vivah__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_dhanteras__calm",
+   "title": {
+    "en": "Thirteen Lamps",
+    "hi": "तेरह दीये"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "dhanvantari",
+   "situation": "Dhanteras, Dhanvantari Jayanti",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.365
+   },
+   "path": "festival/dhanteras/fest_dhanteras__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 165.3,
+   "bytes": 3341753,
+   "sha256": "2652a8a0cedd45b2af241b26a676ba9dc41f37bc772dfe177ff2adbbe1588d61",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__dhanteras__fest_dhanteras__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_diwali_lakshmi__calm",
+   "title": {
+    "en": "Lamps Lit, the Mother Arrives",
+    "hi": "दीप जले, माँ आएँ"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "lakshmi",
+   "situation": "Diwali, Lakshmi Puja",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.447
+   },
+   "path": "festival/diwali/fest_diwali_lakshmi__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 168.7,
+   "bytes": 3413079,
+   "sha256": "925f7b93cbc28afec7132d4d0e026979353f90e6306a4df51c99679f4e0f3c42",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__diwali__fest_diwali_lakshmi__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_durga_puja_dhak__calm",
+   "title": {
+    "en": "Uma Comes Home",
+    "hi": "आई माँ, उमा घर आई"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "durga",
+   "situation": "Durga Puja, Sandhi Puja, Bijoya Dashami",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.239
+   },
+   "path": "festival/durga-puja/fest_durga_puja_dhak__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 167.6,
+   "bytes": 3385918,
+   "sha256": "c6813afef2a6e7ae8b2bcf1623d583726bf81f106a9ee938c70e386c658316ce",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__durga-puja__fest_durga_puja_dhak__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_dussehra__calm",
+   "title": {
+    "en": "Victory of Truth",
+    "hi": "सत्य की विजय"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "ram",
+   "situation": "Dussehra, Vijayadashami",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.518
+   },
+   "path": "festival/dussehra/fest_dussehra__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 172.7,
+   "bytes": 3521794,
+   "sha256": "ee210fa1595f4c38c6547ea50f945dd7c7baa287d0b60745ae8d8441b147190a",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__dussehra__fest_dussehra__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_ganesh_chaturthi__calm",
+   "title": {
+    "en": "Come Home, Bappa",
+    "hi": "पधारो बप्पा"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "ganesha",
+   "situation": "Ganesh Chaturthi, Anant Chaturdashi",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.526
+   },
+   "path": "festival/ganesh-chaturthi/fest_ganesh_chaturthi__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 178.6,
+   "bytes": 3643235,
+   "sha256": "ad4a247eb9a26e71b724b8c24eb506f0e5467bc17a8d33feee54ffd6cbfb870d",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__ganesh-chaturthi__fest_ganesh_chaturthi__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_govardhan__calm",
+   "title": {
+    "en": "A Mountain on His Finger",
+    "hi": "उँगली पे गोवर्धन"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "krishna",
+   "situation": "Govardhan Puja, Annakut, Bestu Varas",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.582
+   },
+   "path": "festival/govardhan-puja/fest_govardhan__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 166.5,
+   "bytes": 3375225,
+   "sha256": "44a266d24d44e2aea56063410ef4559faba307e558943bbef2dfd374e0f81352",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__govardhan-puja__fest_govardhan__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -1190,6 +1424,58 @@
    "tag": null
   },
   {
+   "id": "fest_janmashtami__calm",
+   "title": {
+    "en": "Kanha Came at Midnight",
+    "hi": "आधी रात को आए कान्हा"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "krishna",
+   "situation": "Krishna Janmashtami",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.394
+   },
+   "path": "festival/janmashtami/fest_janmashtami__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 182,
+   "bytes": 3674412,
+   "sha256": "2b6814a630128a43e77d430812fc2b1b2d98d6b948a17aa44a486ea2acabd9f7",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__janmashtami__fest_janmashtami__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_karva_chauth__calm",
+   "title": {
+    "en": "Come Out, Moon",
+    "hi": "चाँद निकल आ"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "parvati",
+   "situation": "Karva Chauth",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.379
+   },
+   "path": "festival/karva-chauth/fest_karva_chauth__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 179.6,
+   "bytes": 3671166,
+   "sha256": "c3d8149cdae8aec30d98eba336b454d9ef305e622d512d2edd8a406873b103a8",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__karva-chauth__fest_karva_chauth__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "fest_lohri_agni__calm",
    "title": {
     "en": "Lohri's Fire",
@@ -1268,6 +1554,84 @@
    "tag": null
   },
   {
+   "id": "fest_nag_panchami__calm",
+   "title": {
+    "en": "We Bow to You, Naga Devata",
+    "hi": "नाग देवता, तुम्हें नमन"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "shiva",
+   "situation": "Nag Panchami",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.478
+   },
+   "path": "festival/nag-panchami/fest_nag_panchami__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 179.6,
+   "bytes": 3666355,
+   "sha256": "dca891d7d5533db27ebdc60e49000368da1a1bb2fd1559b662fa10d7c1e5a51f",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__nag-panchami__fest_nag_panchami__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_pitru_paksha__calm",
+   "title": {
+    "en": "An Offering to Our Ancestors",
+    "hi": "पुरखों को अंजलि"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "pitru",
+   "situation": "Pitru Paksha, Shraddha, Sarvapitri Amavasya",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.662
+   },
+   "path": "festival/pitru-paksha/fest_pitru_paksha__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 177.4,
+   "bytes": 3634695,
+   "sha256": "3e739318416c60dc884eb76a2dcb567d147b46886eeb6631a6e02ae448e18d49",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__pitru-paksha__fest_pitru_paksha__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_raksha_bandhan__calm",
+   "title": {
+    "en": "One Thread, a Hundred Promises",
+    "hi": "एक धागा, सौ वचन"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "krishna",
+   "situation": "Raksha Bandhan",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.405
+   },
+   "path": "festival/raksha-bandhan/fest_raksha_bandhan__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 182.5,
+   "bytes": 3677466,
+   "sha256": "6964059f215f3154610756e52d05202d4023cccfe1c88ee7129404b264e920fd",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__raksha-bandhan__fest_raksha_bandhan__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "fest_ram_navami__calm",
    "title": {
     "en": "Ram Is Born in Avadh",
@@ -1289,6 +1653,32 @@
    "bytes": 3688708,
    "sha256": "855b68d38aa9d16c496a60d1252fbfbd0674f72ef9d4a637f20f57e05472cf4f",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__ram-navami__fest_ram_navami__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_sharad_navratri_garba__calm",
+   "title": {
+    "en": "Whirl in the Garba",
+    "hi": "घूमो-घूमो, गरबे में घूमो"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "durga",
+   "situation": "Sharad Navratri, garba nights",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.301
+   },
+   "path": "festival/sharad-navratri/fest_sharad_navratri_garba__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 157,
+   "bytes": 3192019,
+   "sha256": "70090d31babf2e8c34c8ca91787964c720ecc662319b8bd8a7478a7ddbe10172",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__sharad-navratri__fest_sharad_navratri_garba__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
