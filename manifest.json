@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T09:45:10.605Z",
- "count": 429,
+ "updatedAt": "2026-12-15T09:47:27.705Z",
+ "count": 430,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -7538,6 +7538,32 @@
    "bytes": 3676617,
    "sha256": "bb7a4a9ab5c79c5141c4e9e39c6b2f17caf77787304baf00a5df9fa96fcfc4d6",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__budh__budh_bhajan_meethi_vani__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "budh_bhajan_meethi_vani__energy",
+   "title": {
+    "en": "Budh Dev, Buddhi Do",
+    "hi": "बुध देव, बुद्धि दो"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.794
+   },
+   "path": "planets/budh/budh_bhajan_meethi_vani__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 224.4,
+   "bytes": 4602772,
+   "sha256": "954cff31dce3fe92703e2b3a04aa71d4dcbeb974db57d1185d259395b7216e1e",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__budh__budh_bhajan_meethi_vani__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
