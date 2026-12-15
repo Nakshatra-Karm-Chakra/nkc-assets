@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:05:05.946Z",
- "count": 398,
+ "updatedAt": "2026-12-15T07:07:30.186Z",
+ "count": 400,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1126,6 +1126,32 @@
    "tag": null
   },
   {
+   "id": "sukhakarta_dukhaharta__energy",
+   "title": {
+    "en": "Sukhakarta Dukhaharta",
+    "hi": "सुखकर्ता दुःखहर्ता"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "te",
+    "prob": 0.274
+   },
+   "path": "aarti/ganesha/sukhakarta_dukhaharta__energy.m4a",
+   "release": "audio-aarti",
+   "durationSec": 161.7,
+   "bytes": 3298516,
+   "sha256": "a6f414a05191cca39e647af58e964a955da2b4459f2db833e5d8da74d85bb2a5",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__ganesha__sukhakarta_dukhaharta__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "om_jai_gange_mata__calm",
    "title": {
     "en": "Om Jai Gange Mata",
@@ -1977,6 +2003,32 @@
    "bytes": 3665776,
    "sha256": "1d983c189ec9742bf1a0b7c4ef0082420cc2d3eaf84821147dd2cb3276dc6e9f",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__vishnu__vaishnav_jan_to__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "vaishnav_jan_to__energy",
+   "title": {
+    "en": "Vaishnav Jan To",
+    "hi": "वैष्णव जन तो"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.428
+   },
+   "path": "bhajan/vishnu/vaishnav_jan_to__energy.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 180,
+   "bytes": 3695291,
+   "sha256": "cbd29ae041332df103f9615cdfceb03f79274c1f0c08859f8df70a6596131ec6",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__vishnu__vaishnav_jan_to__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
