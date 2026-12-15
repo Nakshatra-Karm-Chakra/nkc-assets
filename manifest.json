@@ -1,9 +1,54 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T05:52:22.572Z",
- "count": 30,
+ "updatedAt": "2026-12-15T05:55:58.424Z",
+ "count": 45,
  "tracks": [
+  {
+   "id": "jai_ambe_gauri__calm",
+   "title": {
+    "en": "Jai Ambe Gauri",
+    "hi": "जय अम्बे गौरी"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.455
+   },
+   "path": "aarti/durga/jai_ambe_gauri__calm",
+   "release": "audio-aarti",
+   "durationSec": 343.2,
+   "bytes": 7033746,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "aarti/durga/jai_ambe_gauri__calm__p1of2.m4a",
+     "asset": "aarti__durga__jai_ambe_gauri__calm__p1of2.m4a",
+     "durationSec": 163.3,
+     "bytes": 3351883,
+     "sha256": "d6507dabee404394934a7a2cd79d81f0ab720c07ca6b0ecf0897008dd6a0fc0f",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__durga__jai_ambe_gauri__calm__p1of2.m4a"
+    },
+    {
+     "part": 2,
+     "path": "aarti/durga/jai_ambe_gauri__calm__p2of2.m4a",
+     "asset": "aarti__durga__jai_ambe_gauri__calm__p2of2.m4a",
+     "durationSec": 179.9,
+     "bytes": 3681863,
+     "sha256": "0d01583f162bbcc65b657473d944304bf46db2d629e0b03a3c7fac822f0c6abc",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__durga__jai_ambe_gauri__calm__p2of2.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
   {
    "id": "jai_ganesh_deva__calm",
    "title": {
@@ -26,6 +71,58 @@
    "bytes": 3660955,
    "sha256": "603e34615271e54dc1e156c24b244af2b36fc63723774062d2d5b0de53e947b6",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__ganesha__jai_ganesh_deva__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "aarti_kije_hanuman_lala_ki__calm",
+   "title": {
+    "en": "Aarti Kije Hanuman Lala Ki",
+    "hi": "आरती कीजै हनुमान लला की"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.519
+   },
+   "path": "aarti/hanuman/aarti_kije_hanuman_lala_ki__calm.m4a",
+   "release": "audio-aarti",
+   "durationSec": 170.2,
+   "bytes": 3435696,
+   "sha256": "1e270b587c5c9d91d5abdb1f19106f9106dc211859f3c4ebc3863071ee1e492d",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__hanuman__aarti_kije_hanuman_lala_ki__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_jai_lakshmi_mata__calm",
+   "title": {
+    "en": "Om Jai Lakshmi Mata",
+    "hi": "ॐ जय लक्ष्मी माता"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.473
+   },
+   "path": "aarti/lakshmi/om_jai_lakshmi_mata__calm.m4a",
+   "release": "audio-aarti",
+   "durationSec": 181.4,
+   "bytes": 3679037,
+   "sha256": "b076704f7e71727580d7d61fd3820e37afab6db401dba221f4e939d63552c4ee",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__lakshmi__om_jai_lakshmi_mata__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -956,6 +1053,614 @@
    "sha256": "dcc78547b18d90b932d7fce83f1bb047651d219a3c73a656beb9fee06e33a2dd",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-mantra/mantra__vishnu__om_namo_bhagavate_vasudevaya__energy.m4a",
    "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shri_suktam__calm",
+   "title": {
+    "en": "Shri Suktam",
+    "hi": "श्री सूक्तम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.551
+   },
+   "path": "stotra/lakshmi/shri_suktam__calm",
+   "release": "audio-stotra",
+   "durationSec": 346,
+   "bytes": 7066378,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "stotra/lakshmi/shri_suktam__calm__p1of2.m4a",
+     "asset": "stotra__lakshmi__shri_suktam__calm__p1of2.m4a",
+     "durationSec": 180.5,
+     "bytes": 3679006,
+     "sha256": "08a9cc178801d90836cedb17056f2771f61f5cf343c99b473f212ef49cd01731",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__lakshmi__shri_suktam__calm__p1of2.m4a"
+    },
+    {
+     "part": 2,
+     "path": "stotra/lakshmi/shri_suktam__calm__p2of2.m4a",
+     "asset": "stotra__lakshmi__shri_suktam__calm__p2of2.m4a",
+     "durationSec": 165.5,
+     "bytes": 3387372,
+     "sha256": "35af6f079a535007174b1e5eff445fa0a6a124b29a30e0fe57e697fdf873f09b",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__lakshmi__shri_suktam__calm__p2of2.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shri_suktam__energy",
+   "title": {
+    "en": "Shri Suktam",
+    "hi": "श्री सूक्तम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.584
+   },
+   "path": "stotra/lakshmi/shri_suktam__energy",
+   "release": "audio-stotra",
+   "durationSec": 349.4,
+   "bytes": 7098440,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "stotra/lakshmi/shri_suktam__energy__p1of2.m4a",
+     "asset": "stotra__lakshmi__shri_suktam__energy__p1of2.m4a",
+     "durationSec": 175,
+     "bytes": 3558107,
+     "sha256": "856625511bb557a7ba540e695eb2746ae2c74e1e0692de251e6c8d669d86186b",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__lakshmi__shri_suktam__energy__p1of2.m4a"
+    },
+    {
+     "part": 2,
+     "path": "stotra/lakshmi/shri_suktam__energy__p2of2.m4a",
+     "asset": "stotra__lakshmi__shri_suktam__energy__p2of2.m4a",
+     "durationSec": 174.4,
+     "bytes": 3540333,
+     "sha256": "51fcb628d8924f0283c461e990eb60d3ab7b45b97d337de0d6d4bc16aad078e9",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__lakshmi__shri_suktam__energy__p2of2.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "navagraha_stotra__calm",
+   "title": {
+    "en": "Navagraha Stotra",
+    "hi": "नवग्रह स्तोत्र"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "navagraha",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.296
+   },
+   "path": "stotra/navagraha/navagraha_stotra__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 162.3,
+   "bytes": 3285918,
+   "sha256": "3bdee889409ab403fb81ac13c0cafca418a6648b4b9d3b4e55cc63fe2db81c37",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__navagraha__navagraha_stotra__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "navagraha_stotra__energy",
+   "title": {
+    "en": "Navagraha Stotra",
+    "hi": "नवग्रह स्तोत्र"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "navagraha",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "te",
+    "prob": 0.338
+   },
+   "path": "stotra/navagraha/navagraha_stotra__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 174.4,
+   "bytes": 3572172,
+   "sha256": "aabc33b5617c57aaebeac78e05243b03c5365f2dbb9b7e1f6a1fffdfeb3e0193",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__navagraha__navagraha_stotra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "dashrath_shani_stotra__calm",
+   "title": {
+    "en": "Dashrath Shani Stotra",
+    "hi": "दशरथ कृत शनि स्तोत्र"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.565
+   },
+   "path": "stotra/shani/dashrath_shani_stotra__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 168.6,
+   "bytes": 3449013,
+   "sha256": "e0144bc371d459e950fe9cc8e29273a5e73d556d7a30c53f39f3243500c2cd84",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__shani__dashrath_shani_stotra__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "dashrath_shani_stotra__energy",
+   "title": {
+    "en": "Dashrath Shani Stotra",
+    "hi": "दशरथ कृत शनि स्तोत्र"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.463
+   },
+   "path": "stotra/shani/dashrath_shani_stotra__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 152.4,
+   "bytes": 3127613,
+   "sha256": "d487b8f5b472ebb08462ff4d333a379fb2e3651268f5dfd595d254ba676b3950",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__shani__dashrath_shani_stotra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "rudrashtakam__calm",
+   "title": {
+    "en": "Rudrashtakam",
+    "hi": "रुद्राष्टकम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.275
+   },
+   "path": "stotra/shiva/rudrashtakam__calm",
+   "release": "audio-stotra",
+   "durationSec": 349.6,
+   "bytes": 7076350,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "stotra/shiva/rudrashtakam__calm__p1of2.m4a",
+     "asset": "stotra__shiva__rudrashtakam__calm__p1of2.m4a",
+     "durationSec": 180.3,
+     "bytes": 3667868,
+     "sha256": "30ba9528213d51f20bf89ffe79e9e2bd8c0b51c255bde7fa7fc829a94a20975e",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__shiva__rudrashtakam__calm__p1of2.m4a"
+    },
+    {
+     "part": 2,
+     "path": "stotra/shiva/rudrashtakam__calm__p2of2.m4a",
+     "asset": "stotra__shiva__rudrashtakam__calm__p2of2.m4a",
+     "durationSec": 169.3,
+     "bytes": 3408482,
+     "sha256": "dd32b2a996f3857cab5d9cd6f6d5b533f49a75d5663a49ae2e7d7b04bf9096c9",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__shiva__rudrashtakam__calm__p2of2.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "rudrashtakam__energy",
+   "title": {
+    "en": "Rudrashtakam",
+    "hi": "रुद्राष्टकम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "te",
+    "prob": 0.334
+   },
+   "path": "stotra/shiva/rudrashtakam__energy",
+   "release": "audio-stotra",
+   "durationSec": 362.6,
+   "bytes": 7378904,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "stotra/shiva/rudrashtakam__energy__p1of2.m4a",
+     "asset": "stotra__shiva__rudrashtakam__energy__p1of2.m4a",
+     "durationSec": 181.7,
+     "bytes": 3692723,
+     "sha256": "b79eb407de1b1f36381384684c5ec371b8e766662f8a6991cb9596b19c37cae1",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__shiva__rudrashtakam__energy__p1of2.m4a"
+    },
+    {
+     "part": 2,
+     "path": "stotra/shiva/rudrashtakam__energy__p2of2.m4a",
+     "asset": "stotra__shiva__rudrashtakam__energy__p2of2.m4a",
+     "durationSec": 180.9,
+     "bytes": 3686181,
+     "sha256": "cc48a7de9bfa5f50cc2ca9ace11a5f3b942b944431206835597e9c18633801d0",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__shiva__rudrashtakam__energy__p2of2.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "aditya_hridayam__calm",
+   "title": {
+    "en": "Aditya Hridayam",
+    "hi": "आदित्य हृदयम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.21
+   },
+   "path": "stotra/surya/aditya_hridayam__calm",
+   "release": "audio-stotra",
+   "durationSec": 497.9,
+   "bytes": 10152411,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "stotra/surya/aditya_hridayam__calm__p1of3.m4a",
+     "asset": "stotra__surya__aditya_hridayam__calm__p1of3.m4a",
+     "durationSec": 178.2,
+     "bytes": 3616393,
+     "sha256": "cb17e0c62a9c6a4f74e6f674886275c29e82ee095247b0aee43af67dee739fdb",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__surya__aditya_hridayam__calm__p1of3.m4a"
+    },
+    {
+     "part": 2,
+     "path": "stotra/surya/aditya_hridayam__calm__p2of3.m4a",
+     "asset": "stotra__surya__aditya_hridayam__calm__p2of3.m4a",
+     "durationSec": 159.9,
+     "bytes": 3260456,
+     "sha256": "8d94ddcaaa3aedf75bf74db2e1ae9309e5bbc9df6f2dd4fa6566b2cf57a68deb",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__surya__aditya_hridayam__calm__p2of3.m4a"
+    },
+    {
+     "part": 3,
+     "path": "stotra/surya/aditya_hridayam__calm__p3of3.m4a",
+     "asset": "stotra__surya__aditya_hridayam__calm__p3of3.m4a",
+     "durationSec": 159.8,
+     "bytes": 3275562,
+     "sha256": "5ff3c4d9a3678e13aa5ad2c12780d61093759832176dd4f014d93c319f76624c",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__surya__aditya_hridayam__calm__p3of3.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "aditya_hridayam__energy",
+   "title": {
+    "en": "Aditya Hridayam",
+    "hi": "आदित्य हृदयम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.394
+   },
+   "path": "stotra/surya/aditya_hridayam__energy",
+   "release": "audio-stotra",
+   "durationSec": 528.6,
+   "bytes": 10774124,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "stotra/surya/aditya_hridayam__energy__p1of3.m4a",
+     "asset": "stotra__surya__aditya_hridayam__energy__p1of3.m4a",
+     "durationSec": 175.1,
+     "bytes": 3561313,
+     "sha256": "56696a14a95aaa791af855328221bc1fa9a8b21f39c974168f1e5f8236fff5b5",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__surya__aditya_hridayam__energy__p1of3.m4a"
+    },
+    {
+     "part": 2,
+     "path": "stotra/surya/aditya_hridayam__energy__p2of3.m4a",
+     "asset": "stotra__surya__aditya_hridayam__energy__p2of3.m4a",
+     "durationSec": 172.1,
+     "bytes": 3530730,
+     "sha256": "78098e000a6c92727ce8c7acb7297dc74ca19b3b1391f18365867f40d57b4748",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__surya__aditya_hridayam__energy__p2of3.m4a"
+    },
+    {
+     "part": 3,
+     "path": "stotra/surya/aditya_hridayam__energy__p3of3.m4a",
+     "asset": "stotra__surya__aditya_hridayam__energy__p3of3.m4a",
+     "durationSec": 181.4,
+     "bytes": 3682081,
+     "sha256": "c0e4c4e60121d019a04e670cddf3fdf82cdf152e0f00c535d9b02e1b469265eb",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__surya__aditya_hridayam__energy__p3of3.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "vishnu_sahasranama__calm",
+   "title": {
+    "en": "Vishnu Sahasranama",
+    "hi": "विष्णु सहस्रनाम"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.348
+   },
+   "path": "stotra/vishnu/vishnu_sahasranama__calm",
+   "release": "audio-stotra",
+   "durationSec": 1580.6,
+   "bytes": 32319705,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "stotra/vishnu/vishnu_sahasranama__calm__p1of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__calm__p1of9.m4a",
+     "durationSec": 166.1,
+     "bytes": 3389285,
+     "sha256": "31385b05b7bd4ee7f744d51842079e240b0c1dbe4b207fb611a2234e83a7d3c0",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__calm__p1of9.m4a"
+    },
+    {
+     "part": 2,
+     "path": "stotra/vishnu/vishnu_sahasranama__calm__p2of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__calm__p2of9.m4a",
+     "durationSec": 176.6,
+     "bytes": 3615365,
+     "sha256": "8a914cef0cba0568e6f16e3c131eb7e984e0c15d4e5915c168e79dba84e35198",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__calm__p2of9.m4a"
+    },
+    {
+     "part": 3,
+     "path": "stotra/vishnu/vishnu_sahasranama__calm__p3of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__calm__p3of9.m4a",
+     "durationSec": 178.2,
+     "bytes": 3645689,
+     "sha256": "321a82fa7e903aa3c9ec66cebdd0dd1d63e15ba50cd1f5f297745846ef4040e5",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__calm__p3of9.m4a"
+    },
+    {
+     "part": 4,
+     "path": "stotra/vishnu/vishnu_sahasranama__calm__p4of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__calm__p4of9.m4a",
+     "durationSec": 182.7,
+     "bytes": 3707006,
+     "sha256": "b4d4459360b4e3bd4672f0bd658f83c8b68f64bd4ce8ccfb9ebe07da1f7212b7",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__calm__p4of9.m4a"
+    },
+    {
+     "part": 5,
+     "path": "stotra/vishnu/vishnu_sahasranama__calm__p5of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__calm__p5of9.m4a",
+     "durationSec": 178.7,
+     "bytes": 3673737,
+     "sha256": "dd6e4ae69bc5897297a3a7c79309a9be706ea350910acdb979c999f4a78971c1",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__calm__p5of9.m4a"
+    },
+    {
+     "part": 6,
+     "path": "stotra/vishnu/vishnu_sahasranama__calm__p6of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__calm__p6of9.m4a",
+     "durationSec": 179.8,
+     "bytes": 3693037,
+     "sha256": "0e25d14cd66a0de5312963c722ff67cc59bed88c1bf4f63d380f2fdccc2bbdc4",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__calm__p6of9.m4a"
+    },
+    {
+     "part": 7,
+     "path": "stotra/vishnu/vishnu_sahasranama__calm__p7of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__calm__p7of9.m4a",
+     "durationSec": 175,
+     "bytes": 3585320,
+     "sha256": "35567bcae649f6f120eb0c7d462617ef19d15322643741e562e92620fa84a879",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__calm__p7of9.m4a"
+    },
+    {
+     "part": 8,
+     "path": "stotra/vishnu/vishnu_sahasranama__calm__p8of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__calm__p8of9.m4a",
+     "durationSec": 166.6,
+     "bytes": 3385100,
+     "sha256": "4a8573540bac7b47e2ea4143265cb17e11162b57aef2971e29b110b95388663c",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__calm__p8of9.m4a"
+    },
+    {
+     "part": 9,
+     "path": "stotra/vishnu/vishnu_sahasranama__calm__p9of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__calm__p9of9.m4a",
+     "durationSec": 176.9,
+     "bytes": 3625166,
+     "sha256": "0c3d5893fd2d2854058303b297b0f07c2ac5a7d066e49bfd43526f81f1bd3ed3",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__calm__p9of9.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "vishnu_sahasranama__energy",
+   "title": {
+    "en": "Vishnu Sahasranama",
+    "hi": "विष्णु सहस्रनाम"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.393
+   },
+   "path": "stotra/vishnu/vishnu_sahasranama__energy",
+   "release": "audio-stotra",
+   "durationSec": 1587.7,
+   "bytes": 32416931,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "stotra/vishnu/vishnu_sahasranama__energy__p1of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__energy__p1of9.m4a",
+     "durationSec": 178.8,
+     "bytes": 3659383,
+     "sha256": "401bb034d55f66259ba5940d60250cffd4d2b4e8bdc9ed768617406df30ff1f4",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__energy__p1of9.m4a"
+    },
+    {
+     "part": 2,
+     "path": "stotra/vishnu/vishnu_sahasranama__energy__p2of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__energy__p2of9.m4a",
+     "durationSec": 182,
+     "bytes": 3715820,
+     "sha256": "954ca6eab44326a7fb0e83d4052961324bc08298de1ca82d8e4b6c57f3424c18",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__energy__p2of9.m4a"
+    },
+    {
+     "part": 3,
+     "path": "stotra/vishnu/vishnu_sahasranama__energy__p3of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__energy__p3of9.m4a",
+     "durationSec": 181.1,
+     "bytes": 3676006,
+     "sha256": "0b6784652f966debc8730f26c7a3204656b23fe2fd77697dee7f1aff3799b37d",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__energy__p3of9.m4a"
+    },
+    {
+     "part": 4,
+     "path": "stotra/vishnu/vishnu_sahasranama__energy__p4of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__energy__p4of9.m4a",
+     "durationSec": 174.8,
+     "bytes": 3573413,
+     "sha256": "080976460872f0809c724e08307afea3065cf81d3ef7066ea2d4cec79437ac2b",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__energy__p4of9.m4a"
+    },
+    {
+     "part": 5,
+     "path": "stotra/vishnu/vishnu_sahasranama__energy__p5of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__energy__p5of9.m4a",
+     "durationSec": 181.3,
+     "bytes": 3694126,
+     "sha256": "3c2051efdda1a4c3d7bb7fc2c71227195c48534f6c44ab23a850f723dc121fd6",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__energy__p5of9.m4a"
+    },
+    {
+     "part": 6,
+     "path": "stotra/vishnu/vishnu_sahasranama__energy__p6of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__energy__p6of9.m4a",
+     "durationSec": 167.6,
+     "bytes": 3439548,
+     "sha256": "14157f170d4c95769dad6a9fe592627dc7103e2d0cdb431eacb2eced49f5b90e",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__energy__p6of9.m4a"
+    },
+    {
+     "part": 7,
+     "path": "stotra/vishnu/vishnu_sahasranama__energy__p7of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__energy__p7of9.m4a",
+     "durationSec": 174,
+     "bytes": 3530808,
+     "sha256": "4960c2534c545b3b4b36372dac7f1dffae9bc45303937a7e17235c779512ab96",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__energy__p7of9.m4a"
+    },
+    {
+     "part": 8,
+     "path": "stotra/vishnu/vishnu_sahasranama__energy__p8of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__energy__p8of9.m4a",
+     "durationSec": 175.2,
+     "bytes": 3551191,
+     "sha256": "220f039bfbdff9693c38d585e3b0bace8c5ca11f67eb3600c0911aa15f1117e1",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__energy__p8of9.m4a"
+    },
+    {
+     "part": 9,
+     "path": "stotra/vishnu/vishnu_sahasranama__energy__p9of9.m4a",
+     "asset": "stotra__vishnu__vishnu_sahasranama__energy__p9of9.m4a",
+     "durationSec": 172.9,
+     "bytes": 3576636,
+     "sha256": "0b1009a6a1decb63ad13941f1f1be06740b72a31dd41fda66920c42977ce87ee",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__vishnu__vishnu_sahasranama__energy__p9of9.m4a"
+    }
+   ],
    "tier": "main",
    "tag": null
   }
