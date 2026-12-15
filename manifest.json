@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:12:22.291Z",
- "count": 180,
+ "updatedAt": "2026-12-15T06:14:08.501Z",
+ "count": 195,
  "tracks": [
   {
    "id": "jai_ambe_gauri__calm",
@@ -1060,6 +1060,29 @@
    "tag": null
   },
   {
+   "id": "ins_dhyana_05_trataka",
+   "title": {
+    "en": "The Steady Flame",
+    "hi": "त्राटक"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/durga/ins_dhyana_05_trataka.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 174.7,
+   "bytes": 3553858,
+   "sha256": "06af9387659daceb732d512e61eac058eb5733be0bf8ad783a39137aa47f9f9c",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__durga__ins_dhyana_05_trataka.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "ins_durga_01_shailaputri",
    "title": {
     "en": "Shailaputri, Daughter of the Mountain",
@@ -2095,6 +2118,144 @@
    "tag": null
   },
   {
+   "id": "ins_brahma_03_kapaat",
+   "title": {
+    "en": "The Shrine Door Opens",
+    "hi": "कपाट खुले"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/shiva/ins_brahma_03_kapaat.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 171.8,
+   "bytes": 3496122,
+   "sha256": "3f8660853a81975bf4caf78d0a660933c583b0dbdb1f25b09cfe8b6eeecc03f6",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__shiva__ins_brahma_03_kapaat.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_brahma_05_japa_bed",
+   "title": {
+    "en": "Morning Japa Bed",
+    "hi": "जप की भोर"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/shiva/ins_brahma_05_japa_bed.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 172.9,
+   "bytes": 3503918,
+   "sha256": "2fa07e77a96bddd2551491c1851477bc2c029413a303efbb8cb17cd3d7f183b6",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__shiva__ins_brahma_05_japa_bed.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_dhyana_01_om_naad",
+   "title": {
+    "en": "Om Drone",
+    "hi": "ॐ नाद"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/shiva/ins_dhyana_01_om_naad.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 153.9,
+   "bytes": 3117576,
+   "sha256": "1d4ee875b2283f3de3452fae646a898cdac9e17edc655596b41f632ea74419ac",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__shiva__ins_dhyana_01_om_naad.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_dhyana_02_pranayama",
+   "title": {
+    "en": "Breath at Six",
+    "hi": "प्राणायाम"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/shiva/ins_dhyana_02_pranayama.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 175.3,
+   "bytes": 3553597,
+   "sha256": "cd076998a77f962691b2d25c8e05bcd706188532b341af827a379226c07f3c02",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__shiva__ins_dhyana_02_pranayama.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_dhyana_03_chakra",
+   "title": {
+    "en": "The Seven Wheels",
+    "hi": "षट्चक्र"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/shiva/ins_dhyana_03_chakra.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 174.2,
+   "bytes": 3527878,
+   "sha256": "e3172d415b3db826c4f3d561f6b70e18eb93f24333a11037518ddc6ede2dba1b",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__shiva__ins_dhyana_03_chakra.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_dhyana_04_malkauns",
+   "title": {
+    "en": "Midnight Stillness",
+    "hi": "मालकौंस ध्यान"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/shiva/ins_dhyana_04_malkauns.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 175.7,
+   "bytes": 3559591,
+   "sha256": "810d1f5c0a722cc66c3dd14804b4732d1a2b4ac76e6e8bbca5f3a852c2db7673",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__shiva__ins_dhyana_04_malkauns.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "ins_shiva_01_jyotirlinga",
    "title": {
     "en": "The Pillar of Light",
@@ -2233,6 +2394,52 @@
    "tag": null
   },
   {
+   "id": "ins_brahma_01_first_breath",
+   "title": {
+    "en": "First Breath",
+    "hi": "पहली साँस"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/surya/ins_brahma_01_first_breath.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 170.7,
+   "bytes": 3463486,
+   "sha256": "5df37becaef5161427f42145d213d32be1fd5db171a113dd0ac49db81369a140",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__surya__ins_brahma_01_first_breath.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_brahma_04_surya_namaskar",
+   "title": {
+    "en": "Twelve Salutations",
+    "hi": "सूर्य नमस्कार"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/surya/ins_brahma_04_surya_namaskar.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 172.5,
+   "bytes": 3574127,
+   "sha256": "9d7a26f4f2761bbcfc00192895e849b0c75adeede01fe73e143f7e23186eb045",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__surya__ins_brahma_04_surya_namaskar.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "ins_surya_01_usha",
    "title": {
     "en": "Usha, the Last Star",
@@ -2274,6 +2481,144 @@
    "bytes": 3706914,
    "sha256": "3b31d75381a6f0a420feda5c49458a887c87b453e834fca0f8af0cce59d3002d",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__surya__ins_surya_02_arghya.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_surya_03_rath",
+   "title": {
+    "en": "The Chariot Climbs",
+    "hi": "सप्ताश्व रथ"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/surya/ins_surya_03_rath.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 180,
+   "bytes": 3729404,
+   "sha256": "6e44c4ba43138224ca15fc6ee7f1807adcf6f3dee13f014cdd394bd30abe8bae",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__surya__ins_surya_03_rath.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_surya_04_madhyahna",
+   "title": {
+    "en": "High Noon",
+    "hi": "मध्याह्न"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/surya/ins_surya_04_madhyahna.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 179,
+   "bytes": 3677751,
+   "sha256": "e3c5b10ba150b6baf50f135d9cac777abca8b4d1f9a360f5f78471ad2f1fe22c",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__surya__ins_surya_04_madhyahna.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_surya_05_aparahna",
+   "title": {
+    "en": "The Afternoon Fields",
+    "hi": "अपराह्न"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/surya/ins_surya_05_aparahna.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 175,
+   "bytes": 3583221,
+   "sha256": "c47651bda725fcaa4fdb616cbc7355819ec81a9ddf078be79c608cb55ce93781",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__surya__ins_surya_05_aparahna.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_surya_06_godhuli",
+   "title": {
+    "en": "The Cow-Dust Hour",
+    "hi": "गोधूलि"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/surya/ins_surya_06_godhuli.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 178.4,
+   "bytes": 3673980,
+   "sha256": "d2282562d8d484e153d33a7f618f4aa493e02cc8ec36e3ab4102008f6c25743f",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__surya__ins_surya_06_godhuli.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_surya_07_sandhya_vandan",
+   "title": {
+    "en": "The Sun Bows Out",
+    "hi": "संध्या वंदन"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "surya",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/surya/ins_surya_07_sandhya_vandan.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 178.1,
+   "bytes": 3604662,
+   "sha256": "62d889b90e68eb7b97e9d2f755d0862a42a26c33c9a468fc4da70b1f9d6284b5",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__surya__ins_surya_07_sandhya_vandan.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_brahma_02_tulsi_dew",
+   "title": {
+    "en": "Dew on the Tulsi",
+    "hi": "तुलसी पर ओस"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/vishnu/ins_brahma_02_tulsi_dew.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 177.5,
+   "bytes": 3641543,
+   "sha256": "646f76e824b9eb1e3940629ea79cb7328384ff8291b1ac59c9e2d15dc8cd1de2",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__vishnu__ins_brahma_02_tulsi_dew.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
