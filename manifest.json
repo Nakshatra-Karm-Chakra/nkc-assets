@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:40:22.920Z",
- "count": 416,
+ "updatedAt": "2026-12-15T07:42:32.893Z",
+ "count": 417,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1407,6 +1407,32 @@
    "bytes": 3547174,
    "sha256": "d4e9006942699f6f7feb02ab940cb4d94e5a2fa4c4ee4a78f7e52d87936a6a5b",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__shani__shani_aarti__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shani_aarti__energy",
+   "title": {
+    "en": "Shani Dev Aarti: Jai Jai Shri Shanidev",
+    "hi": "शनिदेव आरती: जय जय श्री शनिदेव"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.69
+   },
+   "path": "aarti/shani/shani_aarti__energy.m4a",
+   "release": "audio-aarti",
+   "durationSec": 182.8,
+   "bytes": 3709814,
+   "sha256": "48f0dd19e7230a4f1eefebbcfed5888e0bd06173af222941f79db1807f34a123",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__shani__shani_aarti__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
