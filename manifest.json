@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:25:45.299Z",
- "count": 300,
+ "updatedAt": "2026-12-15T06:27:23.246Z",
+ "count": 315,
  "tracks": [
   {
    "id": "jai_ambe_gauri__calm",
@@ -3406,6 +3406,32 @@
    "tag": null
   },
   {
+   "id": "life_thehar_ja_man__calm",
+   "title": {
+    "en": "Be Still, My Mind",
+    "hi": "ठहर जा मन"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "shiva",
+   "situation": "Anxiety and overthinking at night",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.488
+   },
+   "path": "life/anxiety/life_thehar_ja_man__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 177.7,
+   "bytes": 3583626,
+   "sha256": "ec628aa19fe9aa99d21f5d05a42dcabedfa322e01a83371a2903c1bfb3300576",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__anxiety__life_thehar_ja_man__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "life_koshish_na_haaroon__calm",
    "title": {
     "en": "Let Me Not Give Up",
@@ -3453,6 +3479,162 @@
    "bytes": 3368886,
    "sha256": "58faf89b1225377f8084abe17d8748f9337dea5100a0a82103c6cb44a0ab4937",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__exams__life_vidya_de_maa__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_neelkanth_bana_de__calm",
+   "title": {
+    "en": "Make Me Like Neelkanth",
+    "hi": "नीलकंठ बना दे"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "shiva",
+   "situation": "Anger and forgiveness",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.486
+   },
+   "path": "life/forgiveness/life_neelkanth_bana_de__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 168.9,
+   "bytes": 3401998,
+   "sha256": "613098366a2832304e15c4873a2e8aea7ab925e459c8b84e357f91ae4772fcc9",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__forgiveness__life_neelkanth_bana_de__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_shanti_se_jaana__calm",
+   "title": {
+    "en": "Go in Peace",
+    "hi": "शांति से जाना"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "vishnu",
+   "situation": "Grief, peace for a departed loved one",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.603
+   },
+   "path": "life/grief/life_shanti_se_jaana__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 180.7,
+   "bytes": 3667166,
+   "sha256": "b35b77ce003a2b17442a9dc8b810f5c4916cfedf9123524c9715ccd97947c9d1",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__grief__life_shanti_se_jaana__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_main_yahin_hoon__calm",
+   "title": {
+    "en": "I'm Right Here",
+    "hi": "मैं यहीं हूँ, माँ"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "durga",
+   "situation": "Hospital waiting room",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.565
+   },
+   "path": "life/hospital/life_main_yahin_hoon__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 180.9,
+   "bytes": 3636233,
+   "sha256": "57f704bdeca63756e4fabc0da17dc71d134fdffc7e864989172a67a93e530293",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__hospital__life_main_yahin_hoon__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_sach_ki_raah__calm",
+   "title": {
+    "en": "On the Path of Truth",
+    "hi": "सच की राह"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "shani",
+   "situation": "Court case or dispute (patience and fair justice)",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.307
+   },
+   "path": "life/justice/life_sach_ki_raah__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 173.9,
+   "bytes": 3537905,
+   "sha256": "c017e955e17f0d285e0808efdd2ae7ccdee8b068fcf496dd7b9e877bd00fb25b",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__justice__life_sach_ki_raah__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_tu_hai_na_kanha__calm",
+   "title": {
+    "en": "You're Here, Kanha",
+    "hi": "तू है ना, कान्हा"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "krishna",
+   "situation": "Loneliness",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.683
+   },
+   "path": "life/loneliness/life_tu_hai_na_kanha__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 165.3,
+   "bytes": 3357011,
+   "sha256": "f9bdac46d655b75fe8c23a17098011ed4035f79213d4d83893d51f12bd8620c1",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__loneliness__life_tu_hai_na_kanha__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_so_ja_kanha__calm",
+   "title": {
+    "en": "Sleep, My Kanha",
+    "hi": "सो जा मेरे कान्हा"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "krishna",
+   "situation": "Children's lullaby (Yashoda's lullaby)",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "jw",
+    "prob": 0.254
+   },
+   "path": "life/lullaby/life_so_ja_kanha__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 171.2,
+   "bytes": 3449689,
+   "sha256": "811f10635771d074b72c624924dc4e3cec66e83cf83ee9437924c9688bba2255",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__lullaby__life_so_ja_kanha__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -3536,6 +3718,32 @@
    "tag": null
   },
   {
+   "id": "life_naye_ghar_padhaaro__calm",
+   "title": {
+    "en": "Come Into Our New Home",
+    "hi": "नए घर में पधारो"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "ganesha",
+   "situation": "Moving into a new home (griha pravesh)",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.628
+   },
+   "path": "life/new-home/life_naye_ghar_padhaaro__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 178.1,
+   "bytes": 3652113,
+   "sha256": "854eee99b53d842673eb47f9c19ec6a47392723988b4cce3c7b214b94561ebf0",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__new-home__life_naye_ghar_padhaaro__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "life_shubh_aarambh__calm",
    "title": {
     "en": "An Auspicious Beginning",
@@ -3557,6 +3765,188 @@
    "bytes": 3685814,
    "sha256": "8c0b21769f579f0285d18fe85a807725a4f73fad0ed2b4efe68883f8f4792dce",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__new-venture__life_shubh_aarambh__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_saath_saath_chalna__calm",
+   "title": {
+    "en": "Walk Together",
+    "hi": "साथ-साथ चलना"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "ram",
+   "situation": "Blessing for newlyweds",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.502
+   },
+   "path": "life/newlyweds/life_saath_saath_chalna__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 180.6,
+   "bytes": 3681358,
+   "sha256": "66707be0b0a018633ff5a9e6d00d7786a376fc4b2396b63899bf043754ffdd88",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__newlyweds__life_saath_saath_chalna__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_aarogya_de__calm",
+   "title": {
+    "en": "Grant Them Health",
+    "hi": "आरोग्य दे, धन्वंतरि"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "dhanvantari",
+   "situation": "Parents' health, healing and recovery",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.585
+   },
+   "path": "life/parents-health/life_aarogya_de__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 164.6,
+   "bytes": 3331584,
+   "sha256": "f869a6bc3b003480b05bda54e2a9449345b49559566e37b6366a90a656239771",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__parents-health__life_aarogya_de__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_aana_dheere_dheere__calm",
+   "title": {
+    "en": "Come Gently, Little One",
+    "hi": "आना धीरे-धीरे"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "krishna",
+   "situation": "Pregnancy and a child's arrival",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.361
+   },
+   "path": "life/pregnancy/life_aana_dheere_dheere__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 184.3,
+   "bytes": 3756381,
+   "sha256": "8b9de87a6897f986aa1b4b317d6d0f5b3ae679ce011e1c31f42c2a47eccf5ab9",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__pregnancy__life_aana_dheere_dheere__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_ksheer_sagar_neend__calm",
+   "title": {
+    "en": "Sleep on the Milk Ocean",
+    "hi": "क्षीरसागर की नींद"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "vishnu",
+   "situation": "Insomnia, a sleep song",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.359
+   },
+   "path": "life/sleep/life_ksheer_sagar_neend__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 177.2,
+   "bytes": 3580877,
+   "sha256": "1dd918966f047777069e63171e1241508e6ad4010e8efc36556b973da2746b31",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__sleep__life_ksheer_sagar_neend__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_phir_se__calm",
+   "title": {
+    "en": "Once More, Stone by Stone",
+    "hi": "फिर से"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "ram",
+   "situation": "Recovering from failure, starting again",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.528
+   },
+   "path": "life/starting-again/life_phir_se__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 176.3,
+   "bytes": 3608238,
+   "sha256": "9b07016f1e9a4c5964b3d003d79250a7ed9d32c06e4dfd03a34650df9b9d0997",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__starting-again__life_phir_se__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_sanjeevani__calm",
+   "title": {
+    "en": "Sanjeevani",
+    "hi": "संजीवनी ले आना"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "hanuman",
+   "situation": "Before surgery",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.824
+   },
+   "path": "life/surgery/life_sanjeevani__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 164.7,
+   "bytes": 3363954,
+   "sha256": "1a18cf42e4cd3061e8974d2f3ad33288db9b2b7a4b7ebdf94224b5952f29f39c",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__surgery__life_sanjeevani__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_raah_mein_rakhna__calm",
+   "title": {
+    "en": "Keep Me on the Road",
+    "hi": "राह में रखना, बजरंगी"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "hanuman",
+   "situation": "Travel and a safe journey",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.661
+   },
+   "path": "life/travel/life_raah_mein_rakhna__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 176.6,
+   "bytes": 3623222,
+   "sha256": "227cd7b68dd650416a53c72f1104f03d0d68e259dc137ae2a90225bdad7267f8",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__travel__life_raah_mein_rakhna__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
