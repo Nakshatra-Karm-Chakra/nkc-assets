@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:33:52.792Z",
- "count": 412,
+ "updatedAt": "2026-12-15T07:35:55.711Z",
+ "count": 413,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1639,6 +1639,32 @@
    "bytes": 3674804,
    "sha256": "8ee56bf5ae976320019052730312283f9c36aa4ffe5ae6f9a2aad8d657fbe479",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__vishnu__satyanarayan_aarti__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "satyanarayan_aarti__energy",
+   "title": {
+    "en": "Satyanarayan Aarti (Om Jai Lakshmi Ramana)",
+    "hi": "सत्यनारायण आरती (ॐ जय लक्ष्मी रमणा)"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.367
+   },
+   "path": "aarti/vishnu/satyanarayan_aarti__energy.m4a",
+   "release": "audio-aarti",
+   "durationSec": 174.7,
+   "bytes": 3570231,
+   "sha256": "bee4125880356802f5991ff9066f673ff2641086d738ffe571b9b10c681b050e",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__vishnu__satyanarayan_aarti__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
