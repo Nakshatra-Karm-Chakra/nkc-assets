@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:39:23.080Z",
- "count": 390,
+ "updatedAt": "2026-12-15T06:43:53.660Z",
+ "count": 391,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1899,6 +1899,60 @@
      "bytes": 3629310,
      "sha256": "bcb4891b3fac78d2c4dcb3b65d8e5cfb976bcf643e71ece15caa383cca10f4d8",
      "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__ganesha__ganesh_chalisa__calm__p3of3.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ganesh_chalisa__energy",
+   "title": {
+    "en": "Ganesh Chalisa",
+    "hi": "गणेश चालीसा"
+   },
+   "type": "chalisa",
+   "group": "chalisa",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.342
+   },
+   "path": "chalisa/ganesha/ganesh_chalisa__energy",
+   "release": "audio-chalisa",
+   "durationSec": 524.5,
+   "bytes": 10747933,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "chalisa/ganesha/ganesh_chalisa__energy__p1of3.m4a",
+     "asset": "chalisa__ganesha__ganesh_chalisa__energy__p1of3.m4a",
+     "durationSec": 167.8,
+     "bytes": 3455028,
+     "sha256": "565033fce84a592f3084fe5d8b8d6a5cedd1ab3377f8966f2b451c10f4fad671",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__ganesha__ganesh_chalisa__energy__p1of3.m4a"
+    },
+    {
+     "part": 2,
+     "path": "chalisa/ganesha/ganesh_chalisa__energy__p2of3.m4a",
+     "asset": "chalisa__ganesha__ganesh_chalisa__energy__p2of3.m4a",
+     "durationSec": 180.8,
+     "bytes": 3706865,
+     "sha256": "c1cd638dc36f526ea3cd6b12510bc766cba7a0cf8ff09e874a3ed3b132bfb1f4",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__ganesha__ganesh_chalisa__energy__p2of3.m4a"
+    },
+    {
+     "part": 3,
+     "path": "chalisa/ganesha/ganesh_chalisa__energy__p3of3.m4a",
+     "asset": "chalisa__ganesha__ganesh_chalisa__energy__p3of3.m4a",
+     "durationSec": 175.9,
+     "bytes": 3586040,
+     "sha256": "f5817f1374e2df1e30426e4fb1724bc3c3941ebe8e1c497a4760da5688588854",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__ganesha__ganesh_chalisa__energy__p3of3.m4a"
     }
    ],
    "tier": "main",
