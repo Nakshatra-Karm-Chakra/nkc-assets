@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:53:43.724Z",
- "count": 423,
+ "updatedAt": "2026-12-15T07:56:02.450Z",
+ "count": 424,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -8162,6 +8162,32 @@
    "bytes": 3680588,
    "sha256": "e16330fd3c406a04c7c4be804dd715d05c08ab4ebdb506229c6380d99b6a9d0b",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__guru__wk_thu_gyan_ka_deepak__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "wk_thu_gyan_ka_deepak__energy",
+   "title": {
+    "en": "Gyan Ka Deepak · Thursday song",
+    "hi": "ज्ञान का दीपक"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.572
+   },
+   "path": "planets/guru/wk_thu_gyan_ka_deepak__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 180.5,
+   "bytes": 3700393,
+   "sha256": "ca88813c064dd2295d78c8118d921f4873e42516d21941359e3bb8b18eb1635b",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__guru__wk_thu_gyan_ka_deepak__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
