@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:58:50.292Z",
- "count": 396,
+ "updatedAt": "2026-12-15T07:02:53.135Z",
+ "count": 397,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1173,6 +1173,32 @@
    "bytes": 3435696,
    "sha256": "1e270b587c5c9d91d5abdb1f19106f9106dc211859f3c4ebc3863071ee1e492d",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__hanuman__aarti_kije_hanuman_lala_ki__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "aarti_kije_hanuman_lala_ki__energy",
+   "title": {
+    "en": "Aarti Kije Hanuman Lala Ki",
+    "hi": "आरती कीजै हनुमान लला की"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.453
+   },
+   "path": "aarti/hanuman/aarti_kije_hanuman_lala_ki__energy.m4a",
+   "release": "audio-aarti",
+   "durationSec": 180.4,
+   "bytes": 3661389,
+   "sha256": "39e20552c3c484b079986a993df81a653e517817ae89a3da8bed41ba4e7f87cb",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__hanuman__aarti_kije_hanuman_lala_ki__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
