@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:56:02.450Z",
- "count": 424,
+ "updatedAt": "2026-12-15T07:58:09.186Z",
+ "count": 425,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -9306,6 +9306,32 @@
    "bytes": 3638243,
    "sha256": "6079e06f79b0cd84c5e85a7a24126ef4ff3d4835aeb48e618ef4ad5d33cf232a",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shukra__wk_fri_deep_jale_ghar_aangan__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "wk_fri_deep_jale_ghar_aangan__energy",
+   "title": {
+    "en": "Deep Jale, Ghar Aangan Mahke · Friday song",
+    "hi": "दीप जले, घर-आँगन महके"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.882
+   },
+   "path": "planets/shukra/wk_fri_deep_jale_ghar_aangan__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 178.5,
+   "bytes": 3678937,
+   "sha256": "31792edf786992758684cb8c1a4ed9ea4dc0196bf4520eb650841f21df850657",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shukra__wk_fri_deep_jale_ghar_aangan__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
