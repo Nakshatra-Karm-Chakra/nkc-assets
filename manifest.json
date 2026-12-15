@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:27:25.459Z",
- "count": 409,
+ "updatedAt": "2026-12-15T07:29:36.860Z",
+ "count": 411,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1670,6 +1670,32 @@
    "tag": null
   },
   {
+   "id": "govind_bolo_hari_gopal_bolo__energy",
+   "title": {
+    "en": "Govind Bolo Hari Gopal Bolo",
+    "hi": "गोविन्द बोलो हरि गोपाल बोलो"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "ta",
+    "prob": 0.25
+   },
+   "path": "bhajan/krishna/govind_bolo_hari_gopal_bolo__energy.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 169.1,
+   "bytes": 3459632,
+   "sha256": "c33584cb0d4ed8be7b98a6d43eed5c823a05a1b7d67df39e424557b761a6d16c",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__govind_bolo_hari_gopal_bolo__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "khatu_shyam_naam_dhun__calm",
    "title": {
     "en": "Jai Shri Shyam: Khatu Naam Dhun",
@@ -1873,6 +1899,32 @@
    "bytes": 3605161,
    "sha256": "43a5c7a13bc8a2186b1994fc11c3fb35bd1d698dfa00eb31857b66361e16a168",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__radhe_krishna_naam_dhun__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "radhe_krishna_naam_dhun__energy",
+   "title": {
+    "en": "Radhe Krishna Radhe Shyam Dhun",
+    "hi": "राधे कृष्ण राधे श्याम धुन"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.733
+   },
+   "path": "bhajan/krishna/radhe_krishna_naam_dhun__energy.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 166.4,
+   "bytes": 3382484,
+   "sha256": "253071c52257a02e9beb99a97b1c726abcee5cb8ec4cc2aae1f4341391d3b8b1",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__radhe_krishna_naam_dhun__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
