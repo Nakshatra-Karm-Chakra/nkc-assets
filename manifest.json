@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:46:57.724Z",
- "count": 420,
+ "updatedAt": "2026-12-15T07:49:21.119Z",
+ "count": 422,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -7881,6 +7881,32 @@
    "tag": null
   },
   {
+   "id": "wk_mon_hey_shashishekhar__energy",
+   "title": {
+    "en": "Hey Shashishekhar · Monday song",
+    "hi": "हे शशिशेखर"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.761
+   },
+   "path": "planets/chandra/wk_mon_hey_shashishekhar__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 181.2,
+   "bytes": 3676821,
+   "sha256": "151fcd2b9904d1a6d7c7175cc9f0e650d4a1ef808388ee08d9fdfa70909c51e3",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__chandra__wk_mon_hey_shashishekhar__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "wk_mon_om_chandrashekharaya_namah",
    "title": {
     "en": "Om Chandrashekharaya Namah · Monday japa",
@@ -8500,6 +8526,32 @@
    "bytes": 3689622,
    "sha256": "8b3764db4102d194737c51923c651747d67780466b9192b584ca399a530f1023",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__mangal__wk_tue_jai_bajrangi_mangal_kar_do__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "wk_tue_jai_bajrangi_mangal_kar_do__energy",
+   "title": {
+    "en": "Jai Bajrangi, Mangal Kar Do · Tuesday song",
+    "hi": "जय बजरंगी, मंगल कर दो"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.467
+   },
+   "path": "planets/mangal/wk_tue_jai_bajrangi_mangal_kar_do__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 179.9,
+   "bytes": 3686636,
+   "sha256": "72ae9aff7d015aebae77df4cb7409f50f26fe6ac8caa49468e59b8d11654af77",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__mangal__wk_tue_jai_bajrangi_mangal_kar_do__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
