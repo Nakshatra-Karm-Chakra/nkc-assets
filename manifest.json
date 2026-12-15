@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T05:55:58.424Z",
- "count": 45,
+ "updatedAt": "2026-12-15T05:58:00.362Z",
+ "count": 60,
  "tracks": [
   {
    "id": "jai_ambe_gauri__calm",
@@ -71,6 +71,32 @@
    "bytes": 3660955,
    "sha256": "603e34615271e54dc1e156c24b244af2b36fc63723774062d2d5b0de53e947b6",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__ganesha__jai_ganesh_deva__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "sukhakarta_dukhaharta__calm",
+   "title": {
+    "en": "Sukhakarta Dukhaharta",
+    "hi": "सुखकर्ता दुःखहर्ता"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.291
+   },
+   "path": "aarti/ganesha/sukhakarta_dukhaharta__calm.m4a",
+   "release": "audio-aarti",
+   "durationSec": 160.5,
+   "bytes": 3276988,
+   "sha256": "e2fc0451ed30ef425a0a17abedc230a2e68c8bebdeaa06c87f2e74cf73c661ca",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__ganesha__sukhakarta_dukhaharta__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -214,6 +240,58 @@
      "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__vishnu__om_jai_jagdish_hare__calm__p2of2.m4a"
     }
    ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shyam_rang_ranga__calm",
+   "title": {
+    "en": "Mann Shyam Rang Ranga",
+    "hi": "मन श्याम रंग रँगा"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.596
+   },
+   "path": "bhajan/krishna/shyam_rang_ranga__calm.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 151.9,
+   "bytes": 3102397,
+   "sha256": "4762a67de232142e051b235584cad4d49309ee59382da8c1cc13bcf9ef7ca8de",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__shyam_rang_ranga__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "vaishnav_jan_to__calm",
+   "title": {
+    "en": "Vaishnav Jan To",
+    "hi": "वैष्णव जन तो"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "pa",
+    "prob": 0.444
+   },
+   "path": "bhajan/vishnu/vaishnav_jan_to__calm.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 178.5,
+   "bytes": 3665776,
+   "sha256": "1d983c189ec9742bf1a0b7c4ef0082420cc2d3eaf84821147dd2cb3276dc6e9f",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__vishnu__vaishnav_jan_to__calm.m4a",
+   "parts": null,
    "tier": "main",
    "tag": null
   },
@@ -1057,6 +1135,214 @@
    "tag": null
   },
   {
+   "id": "ganesh_puja_vidhi__calm",
+   "title": {
+    "en": "Ganesh Puja Vidhi",
+    "hi": "गणेश पूजा विधि"
+   },
+   "type": "puja",
+   "group": "puja",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.421
+   },
+   "path": "puja/ganesha/ganesh_puja_vidhi__calm.m4a",
+   "release": "audio-puja",
+   "durationSec": 156.6,
+   "bytes": 3240694,
+   "sha256": "a18547bf97d2fb44b52430e721152866054344ac048f05a74aa59b49a900d57e",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-puja/puja__ganesha__ganesh_puja_vidhi__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ganesh_puja_vidhi__energy",
+   "title": {
+    "en": "Ganesh Puja Vidhi",
+    "hi": "गणेश पूजा विधि"
+   },
+   "type": "puja",
+   "group": "puja",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.427
+   },
+   "path": "puja/ganesha/ganesh_puja_vidhi__energy.m4a",
+   "release": "audio-puja",
+   "durationSec": 180.2,
+   "bytes": 3687198,
+   "sha256": "f7a29db4d3f14ee70108d6a2fdda25e3f2193f12cf5c1fdce0a589abb2ae7b28",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-puja/puja__ganesha__ganesh_puja_vidhi__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "lakshmi_puja_vidhi__calm",
+   "title": {
+    "en": "Lakshmi Puja Vidhi",
+    "hi": "लक्ष्मी पूजा विधि"
+   },
+   "type": "puja",
+   "group": "puja",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.363
+   },
+   "path": "puja/lakshmi/lakshmi_puja_vidhi__calm.m4a",
+   "release": "audio-puja",
+   "durationSec": 178.7,
+   "bytes": 3644930,
+   "sha256": "60a64f493fb696eaa8ea8ac44106053d46ca98f7ebdba7a281120b2e623a23e5",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-puja/puja__lakshmi__lakshmi_puja_vidhi__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "lakshmi_puja_vidhi__energy",
+   "title": {
+    "en": "Lakshmi Puja Vidhi",
+    "hi": "लक्ष्मी पूजा विधि"
+   },
+   "type": "puja",
+   "group": "puja",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.264
+   },
+   "path": "puja/lakshmi/lakshmi_puja_vidhi__energy.m4a",
+   "release": "audio-puja",
+   "durationSec": 181.2,
+   "bytes": 3700903,
+   "sha256": "2f7aa862ddf53eb4cc5eb69d21a184d55b597f24f7355169b41cb123cbe124ac",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-puja/puja__lakshmi__lakshmi_puja_vidhi__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "mahishasura_mardini_stotram__calm",
+   "title": {
+    "en": "Aigiri Nandini (Mahishasura Mardini Stotram)",
+    "hi": "अयि गिरिनन्दिनि"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "te",
+    "prob": 0.276
+   },
+   "path": "stotra/durga/mahishasura_mardini_stotram__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 181.4,
+   "bytes": 3698618,
+   "sha256": "817c254f8f7729416819dc178b2e5841840d3c27d7a597fb5587dbbfa5e5375f",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__durga__mahishasura_mardini_stotram__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "mahishasura_mardini_stotram__energy",
+   "title": {
+    "en": "Aigiri Nandini (Mahishasura Mardini Stotram)",
+    "hi": "अयि गिरिनन्दिनि"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.476
+   },
+   "path": "stotra/durga/mahishasura_mardini_stotram__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 180.9,
+   "bytes": 3677521,
+   "sha256": "0e56b01906e848ab807270b5ec5deaae7367baf11066ec7bfb08d06ff9922a5b",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__durga__mahishasura_mardini_stotram__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "bhaja_govindam__calm",
+   "title": {
+    "en": "Bhaja Govindam",
+    "hi": "भज गोविन्दम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "te",
+    "prob": 0.26
+   },
+   "path": "stotra/krishna/bhaja_govindam__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 169.7,
+   "bytes": 3438342,
+   "sha256": "ddf1a4a5c0883fcdfcad43708e299c3a1f6be86bcad07d650a54a79ad1a9fed2",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__krishna__bhaja_govindam__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "bhaja_govindam__energy",
+   "title": {
+    "en": "Bhaja Govindam",
+    "hi": "भज गोविन्दम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.458
+   },
+   "path": "stotra/krishna/bhaja_govindam__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 182.4,
+   "bytes": 3703462,
+   "sha256": "1d12c46d3afedcfe774e93d915f8eba7f35456d3fb537718c508ddadc5e50f9e",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__krishna__bhaja_govindam__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "shri_suktam__calm",
    "title": {
     "en": "Shri Suktam",
@@ -1341,6 +1627,58 @@
    "tag": null
   },
   {
+   "id": "shiva_tandava_stotram__calm",
+   "title": {
+    "en": "Shiva Tandava Stotram",
+    "hi": "शिव ताण्डव स्तोत्रम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.235
+   },
+   "path": "stotra/shiva/shiva_tandava_stotram__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 180.5,
+   "bytes": 3671615,
+   "sha256": "4451dbb9b580a23aa3a9db3f7726205f8be45bab337026181ecbe57bb8d2cc5a",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__shiva__shiva_tandava_stotram__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shiva_tandava_stotram__energy",
+   "title": {
+    "en": "Shiva Tandava Stotram",
+    "hi": "शिव ताण्डव स्तोत्रम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.433
+   },
+   "path": "stotra/shiva/shiva_tandava_stotram__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 171.4,
+   "bytes": 3488339,
+   "sha256": "307b2b6967f26d47b3c6f35f8d5ca69486176fae1f010fe352a3d0416af82424",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__shiva__shiva_tandava_stotram__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "aditya_hridayam__calm",
    "title": {
     "en": "Aditya Hridayam",
@@ -1445,6 +1783,58 @@
      "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__surya__aditya_hridayam__energy__p3of3.m4a"
     }
    ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "venkatesa_suprabhatam__calm",
+   "title": {
+    "en": "Venkatesa Suprabhatam",
+    "hi": "वेङ्कटेश सुप्रभातम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "venkateswara",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.325
+   },
+   "path": "stotra/venkateswara/venkatesa_suprabhatam__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 161,
+   "bytes": 3302863,
+   "sha256": "15895c4884186c5a82a2415b481cac0adeb243d3b54029a71f21752e962070be",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__venkateswara__venkatesa_suprabhatam__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "venkatesa_suprabhatam__energy",
+   "title": {
+    "en": "Venkatesa Suprabhatam",
+    "hi": "वेङ्कटेश सुप्रभातम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "venkateswara",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "te",
+    "prob": 0.335
+   },
+   "path": "stotra/venkateswara/venkatesa_suprabhatam__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 182.2,
+   "bytes": 3711615,
+   "sha256": "6fb7c87d07c8232331e853cf90c1e14d125afb278bc98bcb5d14861659a878a7",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__venkateswara__venkatesa_suprabhatam__energy.m4a",
+   "parts": null,
    "tier": "main",
    "tag": null
   },
