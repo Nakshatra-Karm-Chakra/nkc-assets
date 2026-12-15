@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:43:53.660Z",
- "count": 391,
+ "updatedAt": "2026-12-15T06:46:08.042Z",
+ "count": 392,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1347,6 +1347,51 @@
      "bytes": 3272912,
      "sha256": "5cf7b78acdf13149d2fc32722c62607d2a258fba6243afcb2f16676c9f53e1ad",
      "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__vishnu__om_jai_jagdish_hare__calm__p2of2.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_jai_jagdish_hare__energy",
+   "title": {
+    "en": "Om Jai Jagdish Hare",
+    "hi": "ॐ जय जगदीश हरे"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.795
+   },
+   "path": "aarti/vishnu/om_jai_jagdish_hare__energy",
+   "release": "audio-aarti",
+   "durationSec": 357.6,
+   "bytes": 7327783,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "aarti/vishnu/om_jai_jagdish_hare__energy__p1of2.m4a",
+     "asset": "aarti__vishnu__om_jai_jagdish_hare__energy__p1of2.m4a",
+     "durationSec": 177.8,
+     "bytes": 3645966,
+     "sha256": "70f912e1d482f3d165d54471b81674865e6b771684123fbbaecb445e4839f268",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__vishnu__om_jai_jagdish_hare__energy__p1of2.m4a"
+    },
+    {
+     "part": 2,
+     "path": "aarti/vishnu/om_jai_jagdish_hare__energy__p2of2.m4a",
+     "asset": "aarti__vishnu__om_jai_jagdish_hare__energy__p2of2.m4a",
+     "durationSec": 179.8,
+     "bytes": 3681817,
+     "sha256": "4a43e4976c23a31366e90f17874a45509152a53a9ed053b7b140a45a084a3ce5",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__vishnu__om_jai_jagdish_hare__energy__p2of2.m4a"
     }
    ],
    "tier": "main",
