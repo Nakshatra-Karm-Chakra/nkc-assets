@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:35:57.091Z",
- "count": 381,
+ "updatedAt": "2026-12-15T06:39:23.080Z",
+ "count": 390,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1797,6 +1797,60 @@
    "tag": null
   },
   {
+   "id": "durga_chalisa__energy",
+   "title": {
+    "en": "Durga Chalisa",
+    "hi": "दुर्गा चालीसा"
+   },
+   "type": "chalisa",
+   "group": "chalisa",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.337
+   },
+   "path": "chalisa/durga/durga_chalisa__energy",
+   "release": "audio-chalisa",
+   "durationSec": 497.1,
+   "bytes": 10116184,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "chalisa/durga/durga_chalisa__energy__p1of3.m4a",
+     "asset": "chalisa__durga__durga_chalisa__energy__p1of3.m4a",
+     "durationSec": 175.1,
+     "bytes": 3565379,
+     "sha256": "7a07f65e60ca589d4e735e3d84c53567daadcdfb0cc7fd0cfaa1d8314c869f5c",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__durga__durga_chalisa__energy__p1of3.m4a"
+    },
+    {
+     "part": 2,
+     "path": "chalisa/durga/durga_chalisa__energy__p2of3.m4a",
+     "asset": "chalisa__durga__durga_chalisa__energy__p2of3.m4a",
+     "durationSec": 169.8,
+     "bytes": 3477786,
+     "sha256": "e1a03766166cecfbc542b8982d160bb458819d9ce737f7ad1eaf05dd12d3cf34",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__durga__durga_chalisa__energy__p2of3.m4a"
+    },
+    {
+     "part": 3,
+     "path": "chalisa/durga/durga_chalisa__energy__p3of3.m4a",
+     "asset": "chalisa__durga__durga_chalisa__energy__p3of3.m4a",
+     "durationSec": 152.2,
+     "bytes": 3073019,
+     "sha256": "a88952994a91fe7382cd693dcd8216a5d0e5330734485615a7a6bc88b216f538",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__durga__durga_chalisa__energy__p3of3.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "ganesh_chalisa__calm",
    "title": {
     "en": "Ganesh Chalisa",
@@ -1905,6 +1959,60 @@
    "tag": null
   },
   {
+   "id": "hanuman_chalisa__energy",
+   "title": {
+    "en": "Hanuman Chalisa",
+    "hi": "हनुमान चालीसा"
+   },
+   "type": "chalisa",
+   "group": "chalisa",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.36
+   },
+   "path": "chalisa/hanuman/hanuman_chalisa__energy",
+   "release": "audio-chalisa",
+   "durationSec": 517.3,
+   "bytes": 10540749,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "chalisa/hanuman/hanuman_chalisa__energy__p1of3.m4a",
+     "asset": "chalisa__hanuman__hanuman_chalisa__energy__p1of3.m4a",
+     "durationSec": 162.8,
+     "bytes": 3301051,
+     "sha256": "ee889466f5423d0b2b9ef6923ac6fdb62067983e8cb2b5473cc38ca34a249d63",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__hanuman__hanuman_chalisa__energy__p1of3.m4a"
+    },
+    {
+     "part": 2,
+     "path": "chalisa/hanuman/hanuman_chalisa__energy__p2of3.m4a",
+     "asset": "chalisa__hanuman__hanuman_chalisa__energy__p2of3.m4a",
+     "durationSec": 182.3,
+     "bytes": 3705879,
+     "sha256": "40af3935ca370f71d5bf1a48464fe255d7a2fb953eccda339b740864872cf5fb",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__hanuman__hanuman_chalisa__energy__p2of3.m4a"
+    },
+    {
+     "part": 3,
+     "path": "chalisa/hanuman/hanuman_chalisa__energy__p3of3.m4a",
+     "asset": "chalisa__hanuman__hanuman_chalisa__energy__p3of3.m4a",
+     "durationSec": 172.2,
+     "bytes": 3533819,
+     "sha256": "0800a81bd4cd1420255d3062bb99c37fb7dcc171f139f22d83933008e271ac18",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__hanuman__hanuman_chalisa__energy__p3of3.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "shani_chalisa__calm",
    "title": {
     "en": "Shani Chalisa",
@@ -1959,6 +2067,60 @@
    "tag": null
   },
   {
+   "id": "shani_chalisa__energy",
+   "title": {
+    "en": "Shani Chalisa",
+    "hi": "शनि चालीसा"
+   },
+   "type": "chalisa",
+   "group": "chalisa",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.68
+   },
+   "path": "chalisa/shani/shani_chalisa__energy",
+   "release": "audio-chalisa",
+   "durationSec": 535,
+   "bytes": 10887431,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "chalisa/shani/shani_chalisa__energy__p1of3.m4a",
+     "asset": "chalisa__shani__shani_chalisa__energy__p1of3.m4a",
+     "durationSec": 181.4,
+     "bytes": 3696852,
+     "sha256": "c646efb2f8dc88712f4295bbd201209c13dd4a98d1bc88849521bd85cd78d165",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__shani__shani_chalisa__energy__p1of3.m4a"
+    },
+    {
+     "part": 2,
+     "path": "chalisa/shani/shani_chalisa__energy__p2of3.m4a",
+     "asset": "chalisa__shani__shani_chalisa__energy__p2of3.m4a",
+     "durationSec": 178.5,
+     "bytes": 3642481,
+     "sha256": "63435ae6fd7b1f574477ebfa439ae0c060ad13d0c65ea54bf8ea3ed3ea23c46a",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__shani__shani_chalisa__energy__p2of3.m4a"
+    },
+    {
+     "part": 3,
+     "path": "chalisa/shani/shani_chalisa__energy__p3of3.m4a",
+     "asset": "chalisa__shani__shani_chalisa__energy__p3of3.m4a",
+     "durationSec": 175.1,
+     "bytes": 3548098,
+     "sha256": "369e6fd2e57ba17917c24e7f1cbad36df3c82147c44ad529d48688ed79d0ee86",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__shani__shani_chalisa__energy__p3of3.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "shiv_chalisa__calm",
    "title": {
     "en": "Shiv Chalisa",
@@ -2007,6 +2169,60 @@
      "bytes": 3676251,
      "sha256": "d094680f8cf11911bba378990df7425ebf0f41e6aa4d9228f25b4307e120f597",
      "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__shiva__shiv_chalisa__calm__p3of3.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shiv_chalisa__energy",
+   "title": {
+    "en": "Shiv Chalisa",
+    "hi": "शिव चालीसा"
+   },
+   "type": "chalisa",
+   "group": "chalisa",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.603
+   },
+   "path": "chalisa/shiva/shiv_chalisa__energy",
+   "release": "audio-chalisa",
+   "durationSec": 522.6,
+   "bytes": 10688837,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "chalisa/shiva/shiv_chalisa__energy__p1of3.m4a",
+     "asset": "chalisa__shiva__shiv_chalisa__energy__p1of3.m4a",
+     "durationSec": 171,
+     "bytes": 3493310,
+     "sha256": "2fc0dd342695cb5d93ad3cafd2012f19f85baa2648e0b8260957155802d7b294",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__shiva__shiv_chalisa__energy__p1of3.m4a"
+    },
+    {
+     "part": 2,
+     "path": "chalisa/shiva/shiv_chalisa__energy__p2of3.m4a",
+     "asset": "chalisa__shiva__shiv_chalisa__energy__p2of3.m4a",
+     "durationSec": 180.2,
+     "bytes": 3671879,
+     "sha256": "e1c890cbda8cf486b9b26cba860fc7cb89870562cc2f9a41370185fa05535f77",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__shiva__shiv_chalisa__energy__p2of3.m4a"
+    },
+    {
+     "part": 3,
+     "path": "chalisa/shiva/shiv_chalisa__energy__p3of3.m4a",
+     "asset": "chalisa__shiva__shiv_chalisa__energy__p3of3.m4a",
+     "durationSec": 171.4,
+     "bytes": 3523648,
+     "sha256": "b6d70385b5135dceb3220cbcf54aeaca069a986034b8c709892c6816ff4c6578",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__shiva__shiv_chalisa__energy__p3of3.m4a"
     }
    ],
    "tier": "main",
@@ -7138,6 +7354,32 @@
    "tag": null
   },
   {
+   "id": "ketu_beej_mantra__energy",
+   "title": {
+    "en": "Ketu Beej Mantra",
+    "hi": "केतु बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.372
+   },
+   "path": "planets/ketu/ketu_beej_mantra__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 181.9,
+   "bytes": 3698947,
+   "sha256": "1c34bf45b9de2f92f9960a08ab1c3eb57e717759aebbb604a6dc91a8cc133c57",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__ketu__ketu_beej_mantra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "ketu_bhajan_bheetar_ka_diya__calm",
    "title": {
     "en": "Bheetar Ka Diya",
@@ -7211,6 +7453,32 @@
    "bytes": 3531225,
    "sha256": "307a6ef986d0b87413e9f283f76b7fb8ae4063d33c2cae6ca8830347411fb463",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__ketu__ketu_graha_vandana__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ketu_graha_vandana__energy",
+   "title": {
+    "en": "Ketu Graha Vandana",
+    "hi": "केतु ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.62
+   },
+   "path": "planets/ketu/ketu_graha_vandana__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 179.4,
+   "bytes": 3688415,
+   "sha256": "7c4460dfc33fc6defd37c23f7b4dacac63645e54266ab40e604255f22c0223df",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__ketu__ketu_graha_vandana__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -7528,6 +7796,32 @@
    "tag": null
   },
   {
+   "id": "rahu_beej_mantra__energy",
+   "title": {
+    "en": "Rahu Beej Mantra",
+    "hi": "राहु बीज मंत्र"
+   },
+   "type": "mantra",
+   "group": "planets",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.442
+   },
+   "path": "planets/rahu/rahu_beej_mantra__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 171.9,
+   "bytes": 3475848,
+   "sha256": "95586135dd02cfe7a88f692597bf63b9769d5d52d0f0c4d33803fc5e328fc4dc",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__rahu__rahu_beej_mantra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "rahu_bhajan_chhaya_se_ujala__calm",
    "title": {
     "en": "Chhaya Se Ujala",
@@ -7601,6 +7895,32 @@
    "bytes": 3616469,
    "sha256": "21e255a66762cb22bcbe544c1247f53fbeeed4f7596a1303019eb9ddc6d8035a",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__rahu__rahu_graha_vandana__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "rahu_graha_vandana__energy",
+   "title": {
+    "en": "Rahu Graha Vandana",
+    "hi": "राहु ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.392
+   },
+   "path": "planets/rahu/rahu_graha_vandana__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 179.4,
+   "bytes": 3675064,
+   "sha256": "658226cc8c512921a2c49400f1b3192f29ebe88fa33e422b5c26dc46e171e337",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__rahu__rahu_graha_vandana__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -7783,6 +8103,32 @@
    "bytes": 3595296,
    "sha256": "943d5fbfde03be11fcc93102015c18e38f0e9d0059f4766322644fc3575b5d8a",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shani__shani_graha_vandana__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shani_graha_vandana__energy",
+   "title": {
+    "en": "Shani Graha Vandana",
+    "hi": "शनि ग्रह वंदना"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.371
+   },
+   "path": "planets/shani/shani_graha_vandana__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 182.1,
+   "bytes": 3710438,
+   "sha256": "dbb202b83dd3e8840e5226e993c03255c332d001b96b0f5998d4a5b31769fcb9",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shani__shani_graha_vandana__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
