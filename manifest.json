@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T05:58:00.362Z",
- "count": 60,
+ "updatedAt": "2026-12-15T05:59:47.908Z",
+ "count": 75,
  "tracks": [
   {
    "id": "jai_ambe_gauri__calm",
@@ -265,6 +265,58 @@
    "bytes": 3102397,
    "sha256": "4762a67de232142e051b235584cad4d49309ee59382da8c1cc13bcf9ef7ca8de",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__shyam_rang_ranga__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "aangan_aaye_raghurai__calm",
+   "title": {
+    "en": "Aangan Aaye Raghurai",
+    "hi": "आँगन आए रघुराई"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "ram",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.812
+   },
+   "path": "bhajan/ram/aangan_aaye_raghurai__calm.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 180.1,
+   "bytes": 3673073,
+   "sha256": "c05a30aef8e8de75dc9eedc00f8e6fbe6e92152dd43fae95808915ae4defc9dc",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__ram__aangan_aaye_raghurai__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_namah_shivay_dhun__calm",
+   "title": {
+    "en": "Om Namah Shivay Dhun",
+    "hi": "ॐ नमः शिवाय धुन"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.41
+   },
+   "path": "bhajan/shiva/om_namah_shivay_dhun__calm.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 179.7,
+   "bytes": 3666754,
+   "sha256": "b612d18abd1d4bb06293151424830516f1d8c3b9c1688b304be15c338049b913",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__shiva__om_namah_shivay_dhun__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -1291,6 +1343,136 @@
    "tag": null
   },
   {
+   "id": "ganesh_pancharatnam__calm",
+   "title": {
+    "en": "Ganesh Pancharatnam (Mudakaratta Modakam)",
+    "hi": "गणेश पञ्चरत्नम् (मुदाकरात्तमोदकं)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "te",
+    "prob": 0.293
+   },
+   "path": "stotra/ganesha/ganesh_pancharatnam__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 179.8,
+   "bytes": 3686723,
+   "sha256": "ae7edfb544af5e423a7b3b87be01b03745c0d4672c80b286adc6ed9a93c72384",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__ganesha__ganesh_pancharatnam__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ganesh_pancharatnam__energy",
+   "title": {
+    "en": "Ganesh Pancharatnam (Mudakaratta Modakam)",
+    "hi": "गणेश पञ्चरत्नम् (मुदाकरात्तमोदकं)"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.586
+   },
+   "path": "stotra/ganesha/ganesh_pancharatnam__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 181.2,
+   "bytes": 3695116,
+   "sha256": "45095bc4d2a46e74cee2b7163d418fc1af685735a6aff5726e91bcd9ce0858f5",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__ganesha__ganesh_pancharatnam__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "sankat_nashan_ganesh_stotra__calm",
+   "title": {
+    "en": "Sankat Nashan Ganesh Stotra",
+    "hi": "सङ्कटनाशन गणेश स्तोत्र"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.492
+   },
+   "path": "stotra/ganesha/sankat_nashan_ganesh_stotra__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 181.9,
+   "bytes": 3689176,
+   "sha256": "f9073d06f48e66624ac3e5c70c4201e4d3306bf5aa3204185c4fea56fe2e5db2",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__ganesha__sankat_nashan_ganesh_stotra__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "sankat_nashan_ganesh_stotra__energy",
+   "title": {
+    "en": "Sankat Nashan Ganesh Stotra",
+    "hi": "सङ्कटनाशन गणेश स्तोत्र"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.531
+   },
+   "path": "stotra/ganesha/sankat_nashan_ganesh_stotra__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 166.2,
+   "bytes": 3405296,
+   "sha256": "48b0942d04b67efb71672ee2191d3c4ee0383b34e323aa6ff56e11263b052c79",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__ganesha__sankat_nashan_ganesh_stotra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "hanuman_ashtak__calm",
+   "title": {
+    "en": "Sankat Mochan Hanuman Ashtak",
+    "hi": "संकटमोचन हनुमानाष्टक"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "hanuman",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.656
+   },
+   "path": "stotra/hanuman/hanuman_ashtak__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 177.7,
+   "bytes": 3634773,
+   "sha256": "d609124723626d6cbe6570a35e6802c4395619352cc30f0de12ac8d12b7aab8f",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__hanuman__hanuman_ashtak__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "bhaja_govindam__calm",
    "title": {
     "en": "Bhaja Govindam",
@@ -1537,6 +1719,110 @@
    "tag": null
   },
   {
+   "id": "kalabhairava_ashtakam__calm",
+   "title": {
+    "en": "Kalabhairava Ashtakam",
+    "hi": "कालभैरवाष्टकम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.326
+   },
+   "path": "stotra/shiva/kalabhairava_ashtakam__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 174.1,
+   "bytes": 3514778,
+   "sha256": "8db519f4bc3cd8305789a61518901eb73ab9cb47f36f37b3e011ef7797e0bcc9",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__shiva__kalabhairava_ashtakam__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "kalabhairava_ashtakam__energy",
+   "title": {
+    "en": "Kalabhairava Ashtakam",
+    "hi": "कालभैरवाष्टकम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.488
+   },
+   "path": "stotra/shiva/kalabhairava_ashtakam__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 181.6,
+   "bytes": 3682323,
+   "sha256": "08b69f9dc9d43b75b55052fb46e42057c8c23aa18d804c71f07cf15088c9e8d6",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__shiva__kalabhairava_ashtakam__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "lingashtakam__calm",
+   "title": {
+    "en": "Lingashtakam",
+    "hi": "लिङ्गाष्टकम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "te",
+    "prob": 0.312
+   },
+   "path": "stotra/shiva/lingashtakam__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 179.7,
+   "bytes": 3685019,
+   "sha256": "2a934d25186d52e8d8d932c339cf2732428abd114d0a0f855e86eca8d06dce12",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__shiva__lingashtakam__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "lingashtakam__energy",
+   "title": {
+    "en": "Lingashtakam",
+    "hi": "लिङ्गाष्टकम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "te",
+    "prob": 0.302
+   },
+   "path": "stotra/shiva/lingashtakam__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 182.5,
+   "bytes": 3699153,
+   "sha256": "582c65e4c50b06166546532799f348f113f7ec1f0551410d5662318c84cbc075",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__shiva__lingashtakam__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "rudrashtakam__calm",
    "title": {
     "en": "Rudrashtakam",
@@ -1623,6 +1909,110 @@
      "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__shiva__rudrashtakam__energy__p2of2.m4a"
     }
    ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shiv_panchakshara_stotram__calm",
+   "title": {
+    "en": "Shiv Panchakshara Stotram",
+    "hi": "शिव पञ्चाक्षर स्तोत्रम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.314
+   },
+   "path": "stotra/shiva/shiv_panchakshara_stotram__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 181.3,
+   "bytes": 3665126,
+   "sha256": "36bdef23685da77d159451e86c53258d4bb5e9eb7d664b1bed360e75c84ab432",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__shiva__shiv_panchakshara_stotram__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shiv_panchakshara_stotram__energy",
+   "title": {
+    "en": "Shiv Panchakshara Stotram",
+    "hi": "शिव पञ्चाक्षर स्तोत्रम्"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.411
+   },
+   "path": "stotra/shiva/shiv_panchakshara_stotram__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 182.8,
+   "bytes": 3707103,
+   "sha256": "61ec8615c4b353aef2896f61129897b5a390cc3c5fbaa11532f067f8f82dfafb",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__shiva__shiv_panchakshara_stotram__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shiva_manas_puja__calm",
+   "title": {
+    "en": "Shiva Manas Puja",
+    "hi": "शिव मानस पूजा"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.359
+   },
+   "path": "stotra/shiva/shiva_manas_puja__calm.m4a",
+   "release": "audio-stotra",
+   "durationSec": 178.4,
+   "bytes": 3651079,
+   "sha256": "87266a1a2b25779449eb24c663b538f308b86fecd9245f61e72694539542fdb3",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__shiva__shiva_manas_puja__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shiva_manas_puja__energy",
+   "title": {
+    "en": "Shiva Manas Puja",
+    "hi": "शिव मानस पूजा"
+   },
+   "type": "stotra",
+   "group": "stotra",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.341
+   },
+   "path": "stotra/shiva/shiva_manas_puja__energy.m4a",
+   "release": "audio-stotra",
+   "durationSec": 174,
+   "bytes": 3537375,
+   "sha256": "bf99821dd26b5a7fb1c1d3163085620b3f6be6d6f79fcf71cde357566747d79a",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-stotra/stotra__shiva__shiva_manas_puja__energy.m4a",
+   "parts": null,
    "tier": "main",
    "tag": null
   },
