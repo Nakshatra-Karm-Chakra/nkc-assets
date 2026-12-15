@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:20:38.976Z",
- "count": 407,
+ "updatedAt": "2026-12-15T07:25:08.979Z",
+ "count": 408,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1251,6 +1251,32 @@
    "bytes": 3649749,
    "sha256": "ee17c18466fc430e0e4a660d869fb4512fac4081739c58f48d69ab7a2d7fc531",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__krishna__aarti_kunj_bihari__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "aarti_kunj_bihari__energy",
+   "title": {
+    "en": "Aarti Kunj Bihari Ki",
+    "hi": "आरती कुंजबिहारी की"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.619
+   },
+   "path": "aarti/krishna/aarti_kunj_bihari__energy.m4a",
+   "release": "audio-aarti",
+   "durationSec": 181.8,
+   "bytes": 3687564,
+   "sha256": "86a944867920d1b80a1a133bb358f32bb8216eeb6cbd812096d4acfb943d1a10",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__krishna__aarti_kunj_bihari__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
