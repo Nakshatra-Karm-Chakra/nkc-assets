@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:49:21.119Z",
- "count": 422,
+ "updatedAt": "2026-12-15T07:53:43.724Z",
+ "count": 423,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -7642,6 +7642,32 @@
    "bytes": 3687089,
    "sha256": "2421e9dbdd3175e3b3c69dc43ae3a513915ebaf690d90378abab150a783344c1",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__budh__wk_wed_ganpati_buddhi_vidhata__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "wk_wed_ganpati_buddhi_vidhata__energy",
+   "title": {
+    "en": "Ganpati Deva, Buddhi Vidhata · Wednesday song",
+    "hi": "गणपति देवा, बुद्धि-विधाता"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.63
+   },
+   "path": "planets/budh/wk_wed_ganpati_buddhi_vidhata__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 173.9,
+   "bytes": 3539064,
+   "sha256": "94aa34bab2f03ac168318238a2111e8281b15db4c1ddfb025ed73b4dea819280",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__budh__wk_wed_ganpati_buddhi_vidhata__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
