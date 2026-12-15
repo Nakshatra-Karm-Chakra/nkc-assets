@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:34:54.007Z",
- "count": 375,
+ "updatedAt": "2026-12-15T06:35:57.091Z",
+ "count": 381,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -380,6 +380,114 @@
    "tag": "band-style"
   },
   {
+   "id": "shani_chalisa__energy",
+   "title": {
+    "en": "Shani Chalisa",
+    "hi": "शनि चालीसा"
+   },
+   "type": "chalisa",
+   "group": "chalisa",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.718
+   },
+   "path": "band-style/chalisa/shani/shani_chalisa__energy",
+   "release": "audio-band-style",
+   "durationSec": 531.1,
+   "bytes": 10753326,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "band-style/chalisa/shani/shani_chalisa__energy__p1of3.m4a",
+     "asset": "band-style__chalisa__shani__shani_chalisa__energy__p1of3.m4a",
+     "durationSec": 180.9,
+     "bytes": 3674563,
+     "sha256": "dee207321fb24631969ef67c5861cdd23847d50d6414426e3780ce78cdea4163",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__chalisa__shani__shani_chalisa__energy__p1of3.m4a"
+    },
+    {
+     "part": 2,
+     "path": "band-style/chalisa/shani/shani_chalisa__energy__p2of3.m4a",
+     "asset": "band-style__chalisa__shani__shani_chalisa__energy__p2of3.m4a",
+     "durationSec": 175.6,
+     "bytes": 3542124,
+     "sha256": "eae5c8b45e7ea6bc95b27c4d0a9edae9cd2e1cd6f534a10a6f6ae4dcd68d6e3d",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__chalisa__shani__shani_chalisa__energy__p2of3.m4a"
+    },
+    {
+     "part": 3,
+     "path": "band-style/chalisa/shani/shani_chalisa__energy__p3of3.m4a",
+     "asset": "band-style__chalisa__shani__shani_chalisa__energy__p3of3.m4a",
+     "durationSec": 174.6,
+     "bytes": 3536639,
+     "sha256": "6f26e1a19144789eab953b2a189e66ed9695ee5b07ffe1d57f15147a78d17312",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__chalisa__shani__shani_chalisa__energy__p3of3.m4a"
+    }
+   ],
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "shiv_chalisa__energy",
+   "title": {
+    "en": "Shiv Chalisa",
+    "hi": "शिव चालीसा"
+   },
+   "type": "chalisa",
+   "group": "chalisa",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.731
+   },
+   "path": "band-style/chalisa/shiva/shiv_chalisa__energy",
+   "release": "audio-band-style",
+   "durationSec": 493.6,
+   "bytes": 10059637,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "band-style/chalisa/shiva/shiv_chalisa__energy__p1of3.m4a",
+     "asset": "band-style__chalisa__shiva__shiv_chalisa__energy__p1of3.m4a",
+     "durationSec": 161.8,
+     "bytes": 3308635,
+     "sha256": "fffd5ae213ba12bee6cf989414d5a4394180a720b8cf2e2885a1bb1370b37926",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__chalisa__shiva__shiv_chalisa__energy__p1of3.m4a"
+    },
+    {
+     "part": 2,
+     "path": "band-style/chalisa/shiva/shiv_chalisa__energy__p2of3.m4a",
+     "asset": "band-style__chalisa__shiva__shiv_chalisa__energy__p2of3.m4a",
+     "durationSec": 180.5,
+     "bytes": 3675275,
+     "sha256": "e9b3157cef3a50c2651280402510442ae80ed84fe0f8ae33dc52b339e560ab8b",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__chalisa__shiva__shiv_chalisa__energy__p2of3.m4a"
+    },
+    {
+     "part": 3,
+     "path": "band-style/chalisa/shiva/shiv_chalisa__energy__p3of3.m4a",
+     "asset": "band-style__chalisa__shiva__shiv_chalisa__energy__p3of3.m4a",
+     "durationSec": 151.3,
+     "bytes": 3075727,
+     "sha256": "f544f82d9893c95fbcf9a88afcafe3cf1ce79f09b486353af7dc3dfd6bc37067",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__chalisa__shiva__shiv_chalisa__energy__p3of3.m4a"
+    }
+   ],
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
    "id": "ins_durga_06_katyayani",
    "title": {
     "en": "Katyayani, the Warrior Daughter",
@@ -642,6 +750,84 @@
    "tag": "band-style"
   },
   {
+   "id": "om_shreem_mahalakshmyai_namah__energy",
+   "title": {
+    "en": "Om Shreem Mahalakshmyai Namah",
+    "hi": "ॐ श्रीं महालक्ष्म्यै नमः"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "lakshmi",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "zh",
+    "prob": 0.606
+   },
+   "path": "band-style/mantra/lakshmi/om_shreem_mahalakshmyai_namah__energy.m4a",
+   "release": "audio-band-style",
+   "durationSec": 180.6,
+   "bytes": 3682548,
+   "sha256": "29293afc7539e953fac5515dfad1de07dc52f1dce8116b35238e21a213762709",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__mantra__lakshmi__om_shreem_mahalakshmyai_namah__energy.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "shri_ram_jai_ram__energy",
+   "title": {
+    "en": "Shri Ram Jai Ram",
+    "hi": "श्री राम जय राम"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "ram",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.541
+   },
+   "path": "band-style/mantra/ram/shri_ram_jai_ram__energy.m4a",
+   "release": "audio-band-style",
+   "durationSec": 176.1,
+   "bytes": 3583864,
+   "sha256": "646427c626ebaf25a847bf54b8050094cfdf1fce8515df9a63ba04b7371a1fb2",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__mantra__ram__shri_ram_jai_ram__energy.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "om_shan_shanaishcharaya_namah__energy",
+   "title": {
+    "en": "Om Shan Shanaishcharaya Namah",
+    "hi": "ॐ शं शनैश्चराय नमः"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.694
+   },
+   "path": "band-style/mantra/shani/om_shan_shanaishcharaya_namah__energy.m4a",
+   "release": "audio-band-style",
+   "durationSec": 182,
+   "bytes": 3667068,
+   "sha256": "a774713c9b9fc4a7ea9ec0a2417bd45527fed079d2afdd5a74e96cfe34cfdf0c",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__mantra__shani__om_shan_shanaishcharaya_namah__energy.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
    "id": "mahamrityunjaya_mantra__energy",
    "title": {
     "en": "Mahamrityunjaya Mantra",
@@ -741,6 +927,32 @@
    "bytes": 3341783,
    "sha256": "222e25c81f99140bcce0798fb081d9af5207b8d7d92667e5efd6e27c13c102c6",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__mantra__surya__om_ghrini_suryaya_namah__energy.m4a",
+   "parts": null,
+   "tier": "low",
+   "tag": "band-style"
+  },
+  {
+   "id": "om_namo_bhagavate_vasudevaya__energy",
+   "title": {
+    "en": "Om Namo Bhagavate Vasudevaya",
+    "hi": "ॐ नमो भगवते वासुदेवाय"
+   },
+   "type": "mantra",
+   "group": "mantra",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.48
+   },
+   "path": "band-style/mantra/vishnu/om_namo_bhagavate_vasudevaya__energy.m4a",
+   "release": "audio-band-style",
+   "durationSec": 163.9,
+   "bytes": 3344880,
+   "sha256": "57707bd3931aca799a0f3a7162aaa719aaf423946d8d89993c4a09d098998685",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-band-style/band-style__mantra__vishnu__om_namo_bhagavate_vasudevaya__energy.m4a",
    "parts": null,
    "tier": "low",
    "tag": "band-style"
