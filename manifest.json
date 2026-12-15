@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:50:22.427Z",
- "count": 393,
+ "updatedAt": "2026-12-15T06:52:28.818Z",
+ "count": 394,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1276,6 +1276,51 @@
      "bytes": 3669053,
      "sha256": "a857d6665ec1ec69bc252612143fd54933e8d47f7bc85526c908168eaaf5fcc4",
      "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__shiva__om_jai_shiv_omkara__calm__p2of2.m4a"
+    }
+   ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "om_jai_shiv_omkara__energy",
+   "title": {
+    "en": "Om Jai Shiv Omkara",
+    "hi": "ॐ जय शिव ओंकारा"
+   },
+   "type": "aarti",
+   "group": "aarti",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.678
+   },
+   "path": "aarti/shiva/om_jai_shiv_omkara__energy",
+   "release": "audio-aarti",
+   "durationSec": 362.8,
+   "bytes": 7401038,
+   "sha256": null,
+   "url": null,
+   "parts": [
+    {
+     "part": 1,
+     "path": "aarti/shiva/om_jai_shiv_omkara__energy__p1of2.m4a",
+     "asset": "aarti__shiva__om_jai_shiv_omkara__energy__p1of2.m4a",
+     "durationSec": 182.1,
+     "bytes": 3692125,
+     "sha256": "42fd4e95d8b8b8df84a8a714b56f1aac99748f31f5312bd5dce52d0215ca7302",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__shiva__om_jai_shiv_omkara__energy__p1of2.m4a"
+    },
+    {
+     "part": 2,
+     "path": "aarti/shiva/om_jai_shiv_omkara__energy__p2of2.m4a",
+     "asset": "aarti__shiva__om_jai_shiv_omkara__energy__p2of2.m4a",
+     "durationSec": 180.7,
+     "bytes": 3708913,
+     "sha256": "6eefa49cffef8ec1506fdd2ae28999ed253de9009dc0ba158c67f54ceca71703",
+     "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-aarti/aarti__shiva__om_jai_shiv_omkara__energy__p2of2.m4a"
     }
    ],
    "tier": "main",
