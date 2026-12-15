@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:14:08.501Z",
- "count": 195,
+ "updatedAt": "2026-12-15T06:15:39.625Z",
+ "count": 210,
  "tracks": [
   {
    "id": "jai_ambe_gauri__calm",
@@ -1267,6 +1267,29 @@
    "tag": null
   },
   {
+   "id": "ins_sleep_04_maa_ki_lori",
+   "title": {
+    "en": "Mother's Lullaby",
+    "hi": "माँ की लोरी"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/durga/ins_sleep_04_maa_ki_lori.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 178.5,
+   "bytes": 3611305,
+   "sha256": "c8815486d218e424baa0f7f987f5d66d0aad5f6dc9cf46ec93dfa981ff6d7538",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__durga__ins_sleep_04_maa_ki_lori.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "ins_ganesha_01_turmeric",
    "title": {
     "en": "Shaped from Turmeric",
@@ -1400,6 +1423,52 @@
    "bytes": 3632902,
    "sha256": "fa533add91afb4de3730956b2e315fc6384f48eae51a123c1abfbbefbd952e6b",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__ganesha__ins_ganesha_06_visarjan.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_study_04_before_exam",
+   "title": {
+    "en": "Before the Exam",
+    "hi": "परीक्षा से पहले"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/ganesha/ins_study_04_before_exam.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 175.6,
+   "bytes": 3608345,
+   "sha256": "f90374a92a84d1102e2420dfef37be7bcbc949905ed2f2841efdc95beb5552e6",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__ganesha__ins_study_04_before_exam.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_study_06_deep_work",
+   "title": {
+    "en": "Deep Work",
+    "hi": "एकाग्र"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/ganesha/ins_study_06_deep_work.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 175.8,
+   "bytes": 3631403,
+   "sha256": "391bb3ed9af6b99305150df251a0d7181412889fbb4cc0369e507c311a76a3b7",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__ganesha__ins_study_06_deep_work.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -1676,6 +1745,75 @@
    "bytes": 3613665,
    "sha256": "c8806e08f46568f177c7e573a3889a208a6729d1bebc9ae184c61af0faeb8f29",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__krishna__ins_krishna_08_gita.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_sleep_01_lamp_low",
+   "title": {
+    "en": "Lamp Turned Low",
+    "hi": "मद्धम दीप"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/krishna/ins_sleep_01_lamp_low.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 168.5,
+   "bytes": 3419235,
+   "sha256": "877cc2e1ba7cd61f2580810d25478c7fb23d41cd43e66950c50dd4dee9c6c21d",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__krishna__ins_sleep_01_lamp_low.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_sleep_05_aangan_rain",
+   "title": {
+    "en": "Rain on the Courtyard",
+    "hi": "आँगन में बारिश"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/krishna/ins_sleep_05_aangan_rain.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 164.7,
+   "bytes": 3337760,
+   "sha256": "c6284393ceaff92ccb5e7d78d744726b9586178e0cb05d89a881d281c5a1d730",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__krishna__ins_sleep_05_aangan_rain.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_temple_04_nidhivan",
+   "title": {
+    "en": "The Vrindavan Grove",
+    "hi": "निधिवन"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/krishna/ins_temple_04_nidhivan.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 175,
+   "bytes": 3548757,
+   "sha256": "4296f4f8b53ec48ad83bc08048bf314478b02c45e97709e078ba95accb276be5",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__krishna__ins_temple_04_nidhivan.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -2118,6 +2256,98 @@
    "tag": null
   },
   {
+   "id": "ins_study_01_morning_revision",
+   "title": {
+    "en": "Morning Revision",
+    "hi": "सुबह का पाठ"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "saraswati",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/saraswati/ins_study_01_morning_revision.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 177.3,
+   "bytes": 3678426,
+   "sha256": "27466475f44344fcb9d79add9a1abd6e232b4662445f7aa10b71221684cdf924",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__saraswati__ins_study_01_morning_revision.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_study_02_ink_paper",
+   "title": {
+    "en": "Ink and Paper",
+    "hi": "स्याही और कागज़"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "saraswati",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/saraswati/ins_study_02_ink_paper.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 174.5,
+   "bytes": 3567549,
+   "sha256": "cd1fad3892af792ac46bb6507b836f5fb2141cee433f724c3aaa6c1cbb5c6f98",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__saraswati__ins_study_02_ink_paper.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_study_03_afternoon_library",
+   "title": {
+    "en": "The Afternoon Library",
+    "hi": "दोपहर का पुस्तकालय"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "saraswati",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/saraswati/ins_study_03_afternoon_library.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 156.5,
+   "bytes": 3215789,
+   "sha256": "ddfefd6ed572687ca5d47111e4730739c9c3d1bc7155cb0f075aa37ed60579a8",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__saraswati__ins_study_03_afternoon_library.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_study_05_lamp_desk",
+   "title": {
+    "en": "The Lamp-Lit Desk",
+    "hi": "दीपक वाली मेज़"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "saraswati",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/saraswati/ins_study_05_lamp_desk.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 175.5,
+   "bytes": 3592657,
+   "sha256": "913045f18d892d6602b366d32cb85d525ff8a273f38587735e63f3d14193b7df",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__saraswati__ins_study_05_lamp_desk.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "ins_brahma_03_kapaat",
    "title": {
     "en": "The Shrine Door Opens",
@@ -2394,6 +2624,75 @@
    "tag": null
   },
   {
+   "id": "ins_sleep_03_kailash_stars",
+   "title": {
+    "en": "Stars Over Kailash",
+    "hi": "कैलाश पर तारे"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/shiva/ins_sleep_03_kailash_stars.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 154,
+   "bytes": 3114066,
+   "sha256": "be42a6054d8dc704f6ca6e8043c77f249ac29576f30548af78a3ec1875b0368d",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__shiva__ins_sleep_03_kailash_stars.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_temple_01_ghat_dawn",
+   "title": {
+    "en": "Ghat at Dawn",
+    "hi": "काशी घाट"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/shiva/ins_temple_01_ghat_dawn.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 178.9,
+   "bytes": 3626310,
+   "sha256": "8d31f8595aecca8489d68e7dbb4f5fa0078e3869b7517b9de52e75e169e02fbb",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__shiva__ins_temple_01_ghat_dawn.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_temple_02_kailash_wind",
+   "title": {
+    "en": "Wind on Kailash",
+    "hi": "कैलाश की हवा"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/shiva/ins_temple_02_kailash_wind.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 173.9,
+   "bytes": 3532158,
+   "sha256": "c0835a1309663cb3dfabf0c0dd2cb0c90e02d95870bfb4c1471e4e12d510918d",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__shiva__ins_temple_02_kailash_wind.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "ins_brahma_01_first_breath",
    "title": {
     "en": "First Breath",
@@ -2619,6 +2918,52 @@
    "bytes": 3641543,
    "sha256": "646f76e824b9eb1e3940629ea79cb7328384ff8291b1ac59c9e2d15dc8cd1de2",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__vishnu__ins_brahma_02_tulsi_dew.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_sleep_02_night_river",
+   "title": {
+    "en": "The Deep Night River",
+    "hi": "गहरी रात की नदी"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/vishnu/ins_sleep_02_night_river.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 164.2,
+   "bytes": 3326998,
+   "sha256": "90e90cb1bd68e5d2393caeb932b4e725f081c726021152430450215031b4c190",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__vishnu__ins_sleep_02_night_river.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ins_temple_03_sandhya_bells",
+   "title": {
+    "en": "Evening Bells",
+    "hi": "संध्या घंटियाँ"
+   },
+   "type": "instrumental",
+   "group": "instrumental",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "instrumental",
+   "lyricsBy": null,
+   "lang": null,
+   "path": "instrumental/vishnu/ins_temple_03_sandhya_bells.m4a",
+   "release": "audio-instrumental",
+   "durationSec": 178.2,
+   "bytes": 3648785,
+   "sha256": "cd2a91a8fc51668333641ad73710bdc147402e85fbb3121db584e71708544c61",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-instrumental/instrumental__vishnu__ins_temple_03_sandhya_bells.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
