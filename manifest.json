@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:27:23.246Z",
- "count": 315,
+ "updatedAt": "2026-12-15T06:29:05.271Z",
+ "count": 330,
  "tracks": [
   {
    "id": "jai_ambe_gauri__calm",
@@ -1056,6 +1056,266 @@
      "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-chalisa/chalisa__shiva__shiv_chalisa__calm__p3of3.m4a"
     }
    ],
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_akshaya_tritiya__calm",
+   "title": {
+    "en": "What Is Given Never Runs Out",
+    "hi": "जो दिया, वो अक्षय"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "lakshmi",
+   "situation": "Akshaya Tritiya, Parashurama Jayanti",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.458
+   },
+   "path": "festival/akshaya-tritiya/fest_akshaya_tritiya__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 153.4,
+   "bytes": 3135517,
+   "sha256": "443e99b13c4a656ad3da2fc64438ab4b51d126ca1285e93847577265b9208f56",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__akshaya-tritiya__fest_akshaya_tritiya__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_chaitra_navratri__calm",
+   "title": {
+    "en": "Nine Days, Nine Lamps",
+    "hi": "नौ दिन, नौ दीप"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "durga",
+   "situation": "Chaitra Navratri, Gudi Padwa, Ugadi",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.428
+   },
+   "path": "festival/chaitra-navratri/fest_chaitra_navratri__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 163.7,
+   "bytes": 3341530,
+   "sha256": "5426da6a5eb5ea608a6c582727618374ea7b1a2809edc82d6b46d72d1c17e062",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__chaitra-navratri__fest_chaitra_navratri__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_guru_purnima__calm",
+   "title": {
+    "en": "The Guru's Lamp",
+    "hi": "गुरु का दीपक"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "guru",
+   "situation": "Guru Purnima, Vyasa Purnima",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.645
+   },
+   "path": "festival/guru-purnima/fest_guru_purnima__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 166.1,
+   "bytes": 3400051,
+   "sha256": "ed2172b452d2b2f5ac7979375c16acda40f7a7b01f8e660f423f3db48377410f",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__guru-purnima__fest_guru_purnima__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_hanuman_jayanti__calm",
+   "title": {
+    "en": "The Red Sun He Took for a Fruit",
+    "hi": "जय हो पवनपुत्र"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "hanuman",
+   "situation": "Hanuman Jayanti",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.423
+   },
+   "path": "festival/hanuman-jayanti/fest_hanuman_jayanti__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 179.7,
+   "bytes": 3633596,
+   "sha256": "da3c936e26a33fdd7aa9c2b47ebd7d0333f7606436c769941f6ec7b4adc369c1",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__hanuman-jayanti__fest_hanuman_jayanti__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_holi_rang__calm",
+   "title": {
+    "en": "Colour Me, Kanha",
+    "hi": "रंग लगा दे, कान्हा"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "krishna",
+   "situation": "Holi, Holika Dahan",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.469
+   },
+   "path": "festival/holi/fest_holi_rang__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 182.6,
+   "bytes": 3675002,
+   "sha256": "04139a6e794ac394bd10aea329b710f429960404536af12d9d846e02d1a70487",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__holi__fest_holi_rang__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_lohri_agni__calm",
+   "title": {
+    "en": "Lohri's Fire",
+    "hi": "लोहड़ी दी अग्नि"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "agni",
+   "situation": "Lohri",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.664
+   },
+   "path": "festival/lohri/fest_lohri_agni__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 160.8,
+   "bytes": 3279634,
+   "sha256": "5720f46cf6a9f81d5a674f30d20639cc37e00d51c62a65fe468add95cf7eecc2",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__lohri__fest_lohri_agni__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_mahashivratri__calm",
+   "title": {
+    "en": "The Night of Four Prahars",
+    "hi": "जागो रे, शिवरात्रि आई"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "shiva",
+   "situation": "Maha Shivaratri",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.628
+   },
+   "path": "festival/maha-shivaratri/fest_mahashivratri__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 162.4,
+   "bytes": 3269258,
+   "sha256": "d397094f11ff50405802c61071f61a32cce0ec2db373d73b8861b7b1d69557f8",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__maha-shivaratri__fest_mahashivratri__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_makar_sankranti__calm",
+   "title": {
+    "en": "Dawn of Uttarayan",
+    "hi": "उत्तरायण की भोर"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "surya",
+   "situation": "Makar Sankranti, Pongal, Uttarayan, Bihu, Khichdi",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.608
+   },
+   "path": "festival/makar-sankranti/fest_makar_sankranti__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 180.4,
+   "bytes": 3678573,
+   "sha256": "23591000aa5ae32fa0e5c8ebbee1539ce3e734561b058a4c9add6eff5152c80c",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__makar-sankranti__fest_makar_sankranti__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_ram_navami__calm",
+   "title": {
+    "en": "Ram Is Born in Avadh",
+    "hi": "अवध में जन्मे राम"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "ram",
+   "situation": "Ram Navami",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.47
+   },
+   "path": "festival/ram-navami/fest_ram_navami__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 180.3,
+   "bytes": 3688708,
+   "sha256": "855b68d38aa9d16c496a60d1252fbfbd0674f72ef9d4a637f20f57e05472cf4f",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__ram-navami__fest_ram_navami__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "fest_vasant_panchami__calm",
+   "title": {
+    "en": "Yellow Mustard, White Saraswati",
+    "hi": "जय जय सरस्वती"
+   },
+   "type": "bhajan",
+   "group": "festival",
+   "deity": "saraswati",
+   "situation": "Vasant Panchami",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.609
+   },
+   "path": "festival/vasant-panchami/fest_vasant_panchami__calm.m4a",
+   "release": "audio-festival",
+   "durationSec": 178.6,
+   "bytes": 3647802,
+   "sha256": "6046007f910577e586508762c14ff8c89cf4c295df9a4308a5decf17a5f4bf66",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-festival/festival__vasant-panchami__fest_vasant_panchami__calm.m4a",
+   "parts": null,
    "tier": "main",
    "tag": null
   },
@@ -3458,6 +3718,84 @@
    "tag": null
   },
   {
+   "id": "life_pardes_sang_rehna__calm",
+   "title": {
+    "en": "Stay With My Child Abroad",
+    "hi": "परदेस में तू संग रहना माँ"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "durga",
+   "situation": "Protection for a child going abroad",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.434
+   },
+   "path": "life/child-abroad/life_pardes_sang_rehna__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 168.1,
+   "bytes": 3398879,
+   "sha256": "386420c7b898d81f753fadddd81d0913f71dd90f07b0e2d9931b47a219b9deed",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__child-abroad__life_pardes_sang_rehna__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_mata_pita_teerth__calm",
+   "title": {
+    "en": "Parents Are My Pilgrimage",
+    "hi": "माता-पिता ही तीरथ मेरे"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "ganesha",
+   "situation": "Elders' blessing",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.616
+   },
+   "path": "life/elders/life_mata_pita_teerth__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 166.2,
+   "bytes": 3412135,
+   "sha256": "880b08d6289c40243fe87e4723ee7f5f022fbf5f2e918414d4c0fbef22c610a4",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__elders__life_mata_pita_teerth__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_din_dhala_dhanyavaad__calm",
+   "title": {
+    "en": "The Day Is Done, Thank You",
+    "hi": "दिन ढला, धन्यवाद"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "vishnu",
+   "situation": "Gratitude at day's end (sandhya)",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.362
+   },
+   "path": "life/evening-gratitude/life_din_dhala_dhanyavaad__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 176.1,
+   "bytes": 3593620,
+   "sha256": "d9e70294d3218cfa4c9fb002c6c8551be8c35caf66ac9fffeae4e3bbdbc8b582",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__evening-gratitude__life_din_dhala_dhanyavaad__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "life_vidya_de_maa__calm",
    "title": {
     "en": "Give Me Learning, Mother",
@@ -3484,6 +3822,32 @@
    "tag": null
   },
   {
+   "id": "life_ghar_ki_aarti__calm",
+   "title": {
+    "en": "Our Home's Aarti",
+    "hi": "आरती करें हम, मिल के सारे"
+   },
+   "type": "aarti",
+   "group": "life",
+   "deity": "all",
+   "situation": "Evening family aarti (any day, no festival)",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.715
+   },
+   "path": "life/family-aarti/life_ghar_ki_aarti__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 179.3,
+   "bytes": 3654980,
+   "sha256": "814a2a80c0fd066cfb8502cbcb94be6158014f552d90a71c0b614a320153cdb2",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__family-aarti__life_ghar_ki_aarti__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "life_neelkanth_bana_de__calm",
    "title": {
     "en": "Make Me Like Neelkanth",
@@ -3505,6 +3869,32 @@
    "bytes": 3401998,
    "sha256": "613098366a2832304e15c4873a2e8aea7ab925e459c8b84e357f91ae4772fcc9",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__forgiveness__life_neelkanth_bana_de__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_sakha_re__calm",
+   "title": {
+    "en": "Come Back, Friend",
+    "hi": "आ गले लग जा, सखा"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "krishna",
+   "situation": "Friendship and reconciliation",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.707
+   },
+   "path": "life/friendship/life_sakha_re__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 160.9,
+   "bytes": 3280610,
+   "sha256": "0874e3998dec2d8358d8076b8fcf7d4669adbc085aa793935a49d7d4690b1d73",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__friendship__life_sakha_re__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
