@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:25:08.979Z",
- "count": 408,
+ "updatedAt": "2026-12-15T07:27:25.459Z",
+ "count": 409,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1899,6 +1899,32 @@
    "bytes": 3682810,
    "sha256": "9ba5995d2494586219940c163a1379b625389a45eb45a484050bea6d3295af3a",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__shri_krishna_govinda_dhun__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shri_krishna_govinda_dhun__energy",
+   "title": {
+    "en": "Shri Krishna Govinda Hare Murare",
+    "hi": "श्री कृष्ण गोविन्द हरे मुरारे"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.26
+   },
+   "path": "bhajan/krishna/shri_krishna_govinda_dhun__energy.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 181.8,
+   "bytes": 3684658,
+   "sha256": "4367193ccb21c0bd36167c542e5957469822e57c8f141e08cb25ffd28410105b",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__shri_krishna_govinda_dhun__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
