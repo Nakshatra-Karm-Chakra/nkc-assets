@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T06:24:02.836Z",
- "count": 285,
+ "updatedAt": "2026-12-15T06:25:45.299Z",
+ "count": 300,
  "tracks": [
   {
    "id": "jai_ambe_gauri__calm",
@@ -3406,6 +3406,162 @@
    "tag": null
   },
   {
+   "id": "life_koshish_na_haaroon__calm",
+   "title": {
+    "en": "Let Me Not Give Up",
+    "hi": "कोशिश ना हारूँ"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "hanuman",
+   "situation": "Job search and career growth",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.764
+   },
+   "path": "life/career/life_koshish_na_haaroon__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 176.1,
+   "bytes": 3604844,
+   "sha256": "368ef39b4a02dc7d25a051c912d951788c660e041d3a73d4f70c326b0fd0dbaa",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__career__life_koshish_na_haaroon__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_vidya_de_maa__calm",
+   "title": {
+    "en": "Give Me Learning, Mother",
+    "hi": "विद्या दे माँ"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "saraswati",
+   "situation": "Before exams and study",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.334
+   },
+   "path": "life/exams/life_vidya_de_maa__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 165,
+   "bytes": 3368886,
+   "sha256": "58faf89b1225377f8084abe17d8748f9337dea5100a0a82103c6cb44a0ab4937",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__exams__life_vidya_de_maa__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_gauri_sa_dheeraj__calm",
+   "title": {
+    "en": "Patience Like Gauri's",
+    "hi": "गौरी, तेरे जैसा धीरज"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "parvati",
+   "situation": "Marriage delays, finding a life partner",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.52
+   },
+   "path": "life/marriage/life_gauri_sa_dheeraj__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 162.7,
+   "bytes": 3293227,
+   "sha256": "ca09d4946582c86deb32d2a63a654f1ec2341c1f2d238b7972899a4895a6ee8b",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__marriage__life_gauri_sa_dheeraj__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_thehro_maa_lakshmi__calm",
+   "title": {
+    "en": "Stay With Us, Mother Lakshmi",
+    "hi": "ठहरो माँ लक्ष्मी"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "lakshmi",
+   "situation": "Money worries and debt",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.782
+   },
+   "path": "life/money/life_thehro_maa_lakshmi__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 166.3,
+   "bytes": 3386540,
+   "sha256": "e07b10c3959fdb1abf684a3bce42017d9618ae8e813f8b2ae9c0505d89090952",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__money__life_thehro_maa_lakshmi__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_bhor_dhanyavaad__calm",
+   "title": {
+    "en": "Thank You for This Morning",
+    "hi": "भोर भई, धन्यवाद"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "surya",
+   "situation": "Waking up, gratitude at sunrise",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.656
+   },
+   "path": "life/morning/life_bhor_dhanyavaad__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 178.4,
+   "bytes": 3632901,
+   "sha256": "116dc3ea41cc9b3a6c37713cd73d322ad81e091b667282553efc57a6d6f0f3d0",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__morning__life_bhor_dhanyavaad__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "life_shubh_aarambh__calm",
+   "title": {
+    "en": "An Auspicious Beginning",
+    "hi": "शुभ आरंभ"
+   },
+   "type": "bhajan",
+   "group": "life",
+   "deity": "ganesha",
+   "situation": "Starting a new business or venture",
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "sa",
+    "prob": 0.34
+   },
+   "path": "life/new-venture/life_shubh_aarambh__calm.m4a",
+   "release": "audio-life",
+   "durationSec": 179.9,
+   "bytes": 3685814,
+   "sha256": "8c0b21769f579f0285d18fe85a807725a4f73fad0ed2b4efe68883f8f4792dce",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-life/life__new-venture__life_shubh_aarambh__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "om_dum_durgayai_namah__calm",
    "title": {
     "en": "Om Dum Durgayai Namah",
@@ -4105,6 +4261,32 @@
    "tag": null
   },
   {
+   "id": "budh_vakri_soch_ke_bolun__calm",
+   "title": {
+    "en": "Soch Ke Bolun",
+    "hi": "सोच के बोलूँ"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.57
+   },
+   "path": "planets/budh/budh_vakri_soch_ke_bolun__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 155.8,
+   "bytes": 3192878,
+   "sha256": "195887b8481b23860c3d7a889b84892f712d9880c610026d9f63c7878c80ff76",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__budh__budh_vakri_soch_ke_bolun__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "wk_wed_ganpati_buddhi_vidhata__calm",
    "title": {
     "en": "Ganpati Deva, Buddhi Vidhata · Wednesday song",
@@ -4313,6 +4495,32 @@
    "tag": null
   },
   {
+   "id": "chandra_neend_lori",
+   "title": {
+    "en": "So Ja Man · Moon Lullaby",
+    "hi": "सो जा मन"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.451
+   },
+   "path": "planets/chandra/chandra_neend_lori.m4a",
+   "release": "audio-planets",
+   "durationSec": 179.1,
+   "bytes": 3645286,
+   "sha256": "bcd42dd9ffeb88c0f5fde5138b2dc4e3c5ae91826566b7042067a504505ccff9",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__chandra__chandra_neend_lori.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "wk_mon_hey_shashishekhar__calm",
    "title": {
     "en": "Hey Shashishekhar · Monday song",
@@ -4464,6 +4672,32 @@
    "bytes": 3766876,
    "sha256": "98798cdd8a84a334a659b3fceb40e0e98057d6b284d3f20473898261341e9592",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__guru__guru_bhajan_gurudev_gyan_do__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "guru_chandal_sachchi_raah__calm",
+   "title": {
+    "en": "Sachchi Raah Dikha Do",
+    "hi": "सच्ची राह दिखा दो"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.798
+   },
+   "path": "planets/guru/guru_chandal_sachchi_raah__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 179,
+   "bytes": 3654010,
+   "sha256": "2b4c4cd64704bf2226e05edacee8be40981c329b330d6e98f71159823d74d168",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__guru__guru_chandal_sachchi_raah__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -4646,6 +4880,32 @@
    "bytes": 3620485,
    "sha256": "8391f2f5045b3fa0f80f2e66bb73133f81382c8e90917f081b0c36f1ebe10460",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__ketu__ketu_bhajan_bheetar_ka_diya__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "ketu_dasha_bheetar_ki_yatra__calm",
+   "title": {
+    "en": "Apne Bheetar Laut Chalun",
+    "hi": "अपने भीतर लौट चलूँ"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "ganesha",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.802
+   },
+   "path": "planets/ketu/ketu_dasha_bheetar_ki_yatra__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 174.8,
+   "bytes": 3562073,
+   "sha256": "40798852c7f17259f0662c8cbd06d58cf383acc37352740770d476ea1dfd274a",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__ketu__ketu_dasha_bheetar_ki_yatra__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -4911,6 +5171,58 @@
    "tag": null
   },
   {
+   "id": "grahan_shanti_japa",
+   "title": {
+    "en": "Grahan Kaal Japa",
+    "hi": "ग्रहण काल जप"
+   },
+   "type": "stotra",
+   "group": "planets",
+   "deity": "navagraha",
+   "situation": null,
+   "flavour": "loop",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "en",
+    "prob": 0.387
+   },
+   "path": "planets/rahu/grahan_shanti_japa.m4a",
+   "release": "audio-planets",
+   "durationSec": 166.3,
+   "bytes": 3393300,
+   "sha256": "caaa97ca5e211bf96fddcaa25cd059719590d0dfa34f6ec41617c93d24cfd103",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__rahu__grahan_shanti_japa.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "kaal_sarp_naag_bhi_shringar__calm",
+   "title": {
+    "en": "Naag Bhi Tera Shringar",
+    "hi": "नाग भी तेरा शृंगार"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "shiva",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.371
+   },
+   "path": "planets/rahu/kaal_sarp_naag_bhi_shringar__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 179.5,
+   "bytes": 3652386,
+   "sha256": "2863bc3e230f6bf8f31460df3b9359d4f0855bd1e2b54d3477da5ee1d816b0c3",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__rahu__kaal_sarp_naag_bhi_shringar__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
    "id": "rahu_beej_mantra",
    "title": {
     "en": "Rahu Beej Mantra",
@@ -4958,6 +5270,32 @@
    "bytes": 3697568,
    "sha256": "e65eaff71d183977349fa72f1e2d6816edbd4f43a7a911ddfd6250ab9cdad41c",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__rahu__rahu_bhajan_chhaya_se_ujala__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "rahu_dasha_dhundh_ke_paar__calm",
+   "title": {
+    "en": "Dhundh Ke Paar",
+    "hi": "धुंध के पार"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "durga",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.509
+   },
+   "path": "planets/rahu/rahu_dasha_dhundh_ke_paar__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 178.2,
+   "bytes": 3625009,
+   "sha256": "c55d9d0a3feed1451d19d309ecf8be0b53a40a2fccb08839d32eacbcfd74bd1e",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__rahu__rahu_dasha_dhundh_ke_paar__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -5114,6 +5452,32 @@
    "bytes": 3234378,
    "sha256": "0d2a4e479aaff2929c80d6041119a881b04be5e0a3e88f69f41729ed2fee7d20",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shani__shani_bhajan_shanaih_shanaih__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shani_dasha_mehnat_ka_diya__calm",
+   "title": {
+    "en": "Mehnat Ka Diya",
+    "hi": "मेहनत का दीया"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "shani",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.591
+   },
+   "path": "planets/shani/shani_dasha_mehnat_ka_diya__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 160.5,
+   "bytes": 3273315,
+   "sha256": "ae43bb2d5d984899ff20e75ef38aa7e0b2ea0707a9c44a3a157efe927c09516d",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shani__shani_dasha_mehnat_ka_diya__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
@@ -5426,6 +5790,32 @@
    "bytes": 3631188,
    "sha256": "9b21568030c0c925d8baa4a151c7c17f8bc917b95e3f8518825eaa38cd699838",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__shukra__wk_fri_navarna_mantra__energy.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "pitru_purkhon_ko_pranam__calm",
+   "title": {
+    "en": "Purkhon Ko Pranam",
+    "hi": "पुरखों को प्रणाम"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "calm",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.637
+   },
+   "path": "planets/surya/pitru_purkhon_ko_pranam__calm.m4a",
+   "release": "audio-planets",
+   "durationSec": 167.7,
+   "bytes": 3368469,
+   "sha256": "f765483d50efcc0065832731f9f72e177833c6089511cffdb9809f8a5e62ce64",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__surya__pitru_purkhon_ko_pranam__calm.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
