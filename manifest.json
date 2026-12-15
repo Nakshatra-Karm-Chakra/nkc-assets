@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T09:47:27.705Z",
- "count": 430,
+ "updatedAt": "2026-12-15T09:49:34.874Z",
+ "count": 431,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -8110,6 +8110,32 @@
    "bytes": 3766876,
    "sha256": "98798cdd8a84a334a659b3fceb40e0e98057d6b284d3f20473898261341e9592",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__guru__guru_bhajan_gurudev_gyan_do__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "guru_bhajan_gurudev_gyan_do__energy",
+   "title": {
+    "en": "Gurudev, Gyan Do",
+    "hi": "गुरुदेव, ज्ञान दो"
+   },
+   "type": "bhajan",
+   "group": "planets",
+   "deity": "vishnu",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "flow",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.81
+   },
+   "path": "planets/guru/guru_bhajan_gurudev_gyan_do__energy.m4a",
+   "release": "audio-planets",
+   "durationSec": 240.2,
+   "bytes": 5008370,
+   "sha256": "784fbb222e7fae0dbbd06fbfd25d93ad356844559177301e7873728e007a8fed",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-planets/planets__guru__guru_bhajan_gurudev_gyan_do__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
