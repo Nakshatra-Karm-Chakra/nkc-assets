@@ -1,8 +1,8 @@
 {
  "version": 1,
  "repo": "Nakshatra-Karm-Chakra/nkc-assets",
- "updatedAt": "2026-12-15T07:02:53.135Z",
- "count": 397,
+ "updatedAt": "2026-12-15T07:05:05.946Z",
+ "count": 398,
  "tracks": [
   {
    "id": "jai_ambe_gauri__energy",
@@ -1795,6 +1795,32 @@
    "bytes": 3102397,
    "sha256": "4762a67de232142e051b235584cad4d49309ee59382da8c1cc13bcf9ef7ca8de",
    "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__shyam_rang_ranga__calm.m4a",
+   "parts": null,
+   "tier": "main",
+   "tag": null
+  },
+  {
+   "id": "shyam_rang_ranga__energy",
+   "title": {
+    "en": "Mann Shyam Rang Ranga",
+    "hi": "मन श्याम रंग रँगा"
+   },
+   "type": "bhajan",
+   "group": "bhajan",
+   "deity": "krishna",
+   "situation": null,
+   "flavour": "energy",
+   "lyricsBy": "ours",
+   "lang": {
+    "lang": "hi",
+    "prob": 0.736
+   },
+   "path": "bhajan/krishna/shyam_rang_ranga__energy.m4a",
+   "release": "audio-bhajan",
+   "durationSec": 181.7,
+   "bytes": 3703149,
+   "sha256": "2cc38c01787c659a64f6fb739e9dfab396226e9faf3514c318424e18c5604577",
+   "url": "https://github.com/Nakshatra-Karm-Chakra/nkc-assets/releases/download/audio-bhajan/bhajan__krishna__shyam_rang_ranga__energy.m4a",
    "parts": null,
    "tier": "main",
    "tag": null
